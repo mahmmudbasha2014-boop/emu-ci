@@ -82,8 +82,32 @@ jobs:
           set -euo pipefail
           mkdir -p /tmp/apk shots
           if [ "$PRIVATE_SOURCE" = "true" ]; then
-            echo "source: private repo, auth header from the APK_TOKEN secret"
-            curl -fL --retry 3 --retry-delay 3 -H "Authorization: Bearer $APK_TOKEN" -o /tmp/apk/app.apk "$APK_URL"
+            echo "source: private repo, auth via the APK_TOKEN secret"
+            # A private release asset is only served by the API asset endpoint;
+            # the /releases/download/ URL returns 404 even with a token.
+            # Accept either form and resolve the asset id when needed.
+            case "$APK_URL" in
+              https://api.github.com/*)
+                DL_URL="$APK_URL" ;;
+              https://github.com/*/releases/download/*)
+                rest="${APK_URL#https://github.com/}"
+                OWNER="${rest%%/*}"; rest="${rest#*/}"
+                REPO="${rest%%/*}"; rest="${rest#*/}"
+                rest="${rest#releases/download/}"
+                TAG="${rest%%/*}"; ASSET="${rest#*/}"
+                AID="$(curl -fsS -H "Authorization: Bearer $APK_TOKEN" -H "Accept: application/vnd.github+json" \
+                  "https://api.github.com/repos/$OWNER/$REPO/releases/tags/$TAG" \
+                  | jq -r --arg n "$ASSET" '.assets[] | select(.name==$n) | .id' | head -1)"
+                if [ -z "$AID" ] || [ "$AID" = "null" ]; then
+                  echo "asset '$ASSET' not found in $OWNER/$REPO tag $TAG"; exit 1
+                fi
+                echo "resolved private asset id=$AID"
+                DL_URL="https://api.github.com/repos/$OWNER/$REPO/releases/assets/$AID" ;;
+              *)
+                DL_URL="$APK_URL" ;;
+            esac
+            curl -fL --retry 3 --retry-delay 3 -H "Authorization: Bearer $APK_TOKEN" \
+              -H "Accept: application/octet-stream" -o /tmp/apk/app.apk "$DL_URL"
           else
             curl -fL --retry 3 --retry-delay 3 -o /tmp/apk/app.apk "$APK_URL"
           fi
