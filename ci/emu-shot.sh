@@ -131,6 +131,13 @@ if [ "${PROBE:-true}" = "true" ]; then
     echo "could not pull the installed apk" | tee -a "$P"
   fi
 
+  echo "## tagged log (MUSHAFPACK) and a grep over the whole buffer"
+  timeout 30 adb logcat -d -s MUSHAFPACK:V > "$OUT/${NAME}-${RUN}-taglog.txt" 2>&1 || true
+  wc -l "$OUT/${NAME}-${RUN}-taglog.txt" || true
+  cat "$OUT/${NAME}-${RUN}-taglog.txt" || true
+  timeout 30 adb logcat -d 2>/dev/null | grep -i 'MUSHAFPACK\|copyAsset\|part1.bin\|part2.bin' > "$OUT/${NAME}-${RUN}-grep.txt" 2>&1 || true
+  echo "-- grep hits: $(wc -l < "$OUT/${NAME}-${RUN}-grep.txt" 2>/dev/null || echo 0)"
+  head -40 "$OUT/${NAME}-${RUN}-grep.txt" || true
   echo "## app log, filtered by pid"
   PID="$(timeout 20 adb shell pidof "$PKG" | tr -d '\r')"
   echo "pid=$PID"
