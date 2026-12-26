@@ -33,6 +33,10 @@ on:
         description: 'Seconds to wait after launch before the screenshot'
         required: false
         default: '12'
+      second_wait:
+        description: 'Extra seconds, then a second screenshot (-02_later.png). 0 = off'
+        required: false
+        default: '0'
       api_level:
         description: 'Android API level of the emulator (35 runs arm64-only apps via translation)'
         required: false
@@ -57,6 +61,7 @@ jobs:
       IN_PKG: ${{ github.event.inputs.package }}
       IN_ACT: ${{ github.event.inputs.activity }}
       WAIT_SECONDS: ${{ github.event.inputs.wait_seconds }}
+      SECOND_WAIT: ${{ github.event.inputs.second_wait }}
       SHOT_NAME: ${{ github.event.inputs.shot_name }}
     steps:
       - uses: actions/checkout@v4

@@ -61,6 +61,14 @@ if ! file "$SHOT" | grep -q "PNG image data"; then
 fi
 
 # text on screen: uiautomator dump, retry once, pull the file
+SECOND="${SECOND_WAIT:-0}"
+if [ "$SECOND" -gt 0 ] 2>/dev/null; then
+  echo "== second shot after ${SECOND}s"
+  sleep "$SECOND"
+  timeout 40 adb exec-out screencap -p > "$OUT/${NAME}-${RUN}-02_later.png"
+  file "$OUT/${NAME}-${RUN}-02_later.png" | head -1
+fi
+
 timeout 60 adb shell uiautomator dump /sdcard/ui.xml > /tmp/uiauto.txt 2>&1 || true
 tail -2 /tmp/uiauto.txt
 if ! timeout 20 adb pull /sdcard/ui.xml "$OUT/${NAME}-${RUN}-ui.xml" > /dev/null 2>&1; then
