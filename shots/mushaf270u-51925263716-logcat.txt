@@ -1,0 +1,620 @@
+--------- beginning of system
+12-26 09:05:11.770   473  1667 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-26 09:05:11.770   473  1667 D PackageManager: Clear ephemeral installer activity
+12-26 09:05:11.775   473   507 W Looper  : Drained
+12-26 09:05:11.777   473   875 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-26 09:05:11.777   473   875 D PackageManager: Clear ephemeral installer activity
+12-26 09:05:11.777   473   875 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-26 09:05:11.777   473   875 D PackageManager: Clear ephemeral installer activity
+--------- beginning of main
+12-26 09:05:11.778  1341  3160 W Backup  : [ComponentEnablerUtil] Unable to set component 'com.google.android.gms.backup.component.RestoreSessionV0Service' to enabled=true
+12-26 09:05:11.778   473   875 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-26 09:05:11.778   473   875 D PackageManager: Clear ephemeral installer activity
+12-26 09:05:11.780   473   875 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-26 09:05:11.780   473   875 D PackageManager: Clear ephemeral installer activity
+12-26 09:05:11.781   473   875 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-26 09:05:11.781   473   875 D PackageManager: Clear ephemeral installer activity
+12-26 09:05:11.781  1341  3160 W Backup  : [ComponentEnablerUtil] Unable to set component 'com.google.android.gms.backup.component.D2dMigrateFlowActivity' to enabled=false
+12-26 09:05:11.828  1126  1375 I NearbySharing: Fast Initiation Scanning has started [CONTEXT service_id=194 ]
+12-26 09:05:11.828  1126  1375 I NearbySharing: Dismissing HUN as there's no device nearby. [CONTEXT service_id=194 ]
+12-26 09:05:11.828  1126  1375 I NearbySharing: Cancelling in use notification [CONTEXT service_id=194 ]
+12-26 09:05:11.850  1341  3160 V Backup  : [GmsBackupScheduler] Disabled, not scheduling.
+12-26 09:05:11.859  1341  3160 V Backup  : [ClearcutLoggerWithVerifier] Logging to Clearcut eventCode: 30, event: # dirw@b5357b6b
+12-26 09:05:11.892  1569  1996 I KeywordsRequiringContentDownload: KeywordsRequiringContentDownload.writeToDisk():103 Successfully wrote set of 0 keywords requiring update to disk
+12-26 09:05:11.892  1569  1996 I ContentDownloadTask: ContentDownloadTask.lambda$updateMappingWithDownloadedImagesTransform$10():492 Successfully downloaded 307 of 307 images
+12-26 09:05:11.922  1569  1996 I ContentMappingManager: ContentMappingManager.writeKeywordMappingsToDisk():51 Successfully wrote keyword mappings to disk
+12-26 09:05:11.927  1569  1569 I JobSchedulerImpl: JobSchedulerImpl$TaskRunnerJobService$Callback.onSuccess():379 Task: ContentDownload successes.
+12-26 09:05:11.953  2738  2945 I RcsClientLib: com.google.android.rcs.client.profile.RcsProfileService connected
+12-26 09:05:11.954  2738  2945 I BugleRcs: com.google.android.rcs.client.profile.RcsProfileService RCS service connected
+12-26 09:05:11.959  2738  2945 I RcsClientLib: com.google.android.rcs.client.businessinfo.BusinessInfoService connected
+12-26 09:05:11.959  2738  2945 I BugleRcs: com.google.android.rcs.client.businessinfo.BusinessInfoService RCS service connected
+12-26 09:05:11.961  2738  2945 I RcsClientLib: com.google.android.rcs.client.messaging.RcsMessagingService connected
+12-26 09:05:11.962  2738  2945 I BugleRcs: com.google.android.rcs.client.messaging.RcsMessagingService RCS service connected
+12-26 09:05:11.967  2738  2945 I RcsClientLib: com.google.android.rcs.client.transportcontrol.TransportControlService connected
+12-26 09:05:11.968  2738  2945 I BugleRcs: com.google.android.rcs.client.transportcontrol.TransportControlService RCS service connected
+12-26 09:05:11.980  1341  1341 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-26 09:05:11.980  1341  1341 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-26 09:05:11.981  1341  1358 I FastPair: ServiceBindHelper.onSlicePinned, pin slice, uri = content://com.google.android.gms.nearby.fastpair/method_bind_service_for_discovery_item?is_bind=false
+12-26 09:05:12.036  1126  1392 I NearbySharing: A new client has bound to the NearbySharingService ClientBridge for calling package com.google.android.gms [CONTEXT service_id=194 ]
+12-26 09:05:12.091  1341  3378 I GmsModuleFndr: Beginning GMS chimera module scan
+12-26 09:05:12.092  1341  3378 I ModuleSetMgr: Computing pending module set with APKs: [[AdsFdrDynamite.integ:231004600100000], [Cronetdynamite:231818190800], [Dynamiteloader:231818190000], [Dynamitemodulesa:231818190000], [Dynamitemodulesc:231818190000], [Googlecertificates:231818190000], [Mapsdynamite:231818190000], [Measurementdynamite:231818190000]]
+12-26 09:05:12.094  1341  3378 I ModuleSetMgr: Download of container feature antifingerprinting is disabled.
+12-26 09:05:12.094  1341  3378 I ModuleSetMgr: Download of container feature appsearch_dynamite_impl is disabled.
+12-26 09:05:12.094  1341  3378 I ModuleSetMgr: Download of container feature brella_dynamite is disabled.
+12-26 09:05:12.094  1341  3378 I ModuleSetMgr: Download of container feature cameraconnectivity_impl is disabled.
+12-26 09:05:12.094  1341  3378 I ModuleSetMgr: Download of container feature dck_management is disabled.
+12-26 09:05:12.095  1341  3378 I ModuleSetMgr: Download of container feature easyunlock is disabled.
+12-26 09:05:12.095  1341  3378 I ModuleSetMgr: Download of container feature enterprise is disabled.
+12-26 09:05:12.095  1341  3378 I ModuleSetMgr: Download of container feature enterprise_zt_mp_complete is disabled.
+12-26 09:05:12.095  1341  3378 I ModuleSetMgr: Download of container feature fast_pair is disabled.
+12-26 09:05:12.095  1341  3378 I ModuleSetMgr: Download of container feature game_platform is disabled.
+12-26 09:05:12.095  1341  3378 I ModuleSetMgr: Download of container feature games is disabled.
+12-26 09:05:12.095  1341  3378 I ModuleSetMgr: Download of container feature growth_upgradeparty is disabled.
+12-26 09:05:12.095  1341  3378 I ModuleSetMgr: Download of container feature tflite_dynamite is disabled.
+12-26 09:05:12.095  1341  3378 I ModuleSetMgr: Download of container feature homegraph is disabled.
+12-26 09:05:12.095  1341  3378 I ModuleSetMgr: Download of container feature magictether is disabled.
+12-26 09:05:12.095  1341  3378 I ModuleSetMgr: Download of container feature maps_core is disabled.
+12-26 09:05:12.095  1341  3378 I ModuleSetMgr: Download of container feature mlkit.docscan.crop is disabled.
+12-26 09:05:12.095  1341  3378 I ModuleSetMgr: Download of container feature mlkit.docscan.enhance is disabled.
+12-26 09:05:12.095  1341  3378 I ModuleSetMgr: Download of container feature multipackage_debug is disabled.
+12-26 09:05:12.095  1341  3378 I ModuleSetMgr: Download of container feature payse is disabled.
+12-26 09:05:12.095  1341  3378 I ModuleSetMgr: Download of container feature permissions_debug is disabled.
+12-26 09:05:12.095  1341  3378 I ModuleSetMgr: Download of container feature play_cloud_search is disabled.
+12-26 09:05:12.095  1341  3378 I ModuleSetMgr: Download of container feature semanticlocation_debug is disabled.
+12-26 09:05:12.095  1341  3378 I ModuleSetMgr: Download of container feature tflite_delegate_edgetpu is disabled.
+12-26 09:05:12.095  1341  3378 I ModuleSetMgr: Download of container feature tflite_delegate_test is disabled.
+12-26 09:05:12.095  1341  3378 I ModuleSetMgr: Download of container feature tflite_gpu_dynamite is disabled.
+12-26 09:05:12.095  1341  3378 I ModuleSetMgr: Download of container feature userstatus_impl is disabled.
+12-26 09:05:12.095  1341  3378 I ModuleSetMgr: Download of container feature usonia_iam is disabled.
+12-26 09:05:12.095  1341  3378 I ModuleSetMgr: Download of container feature vision.face is disabled.
+12-26 09:05:12.096  1341  3378 I ModuleSetMgr: Download of container feature vision.ica is disabled.
+12-26 09:05:12.096  1341  3378 I ModuleSetMgr: Download of container feature vision.ocr is disabled.
+12-26 09:05:12.096  1341  3378 I ModuleSetMgr: Pending container module APKs: []
+12-26 09:05:12.096  1341  3378 I ModuleSetMgr: Pending non-container module APKs: []
+12-26 09:05:12.101  1341  3378 W PackageParser: Unknown element under <manifest>: queries at /data/user_de/0/com.google.android.gms/app_chimera/m/00000000/AdsDynamite.apk Binary XML file line #15
+12-26 09:05:12.124  1341  2408 W Icing   : Failed to get Lockbox signed-in status: java.util.concurrent.TimeoutException: Timed out waiting for Task
+12-26 09:05:12.152  1670  2737 I SP.AiAi : Scheduling: job start ({W:b:u:l, bg}), 2 started, 1 paused, 0 scheduled, 5 pending: manifests:webref-2-en-us-19071200 {m:b:u:l, bg}, manifests:spelling_correction-21080420 {W:b:I:l, bg}, manifests:actions-ranking-table-211005 @ {W:b:u:l, bg}, captions_i18n_v0_mandatory:sound_recognition_v1 @ * {W:b:u:l, bg}, captions_i18n_v0_en-US:asr_en-US_v3003 @ * {W:b:u:l, bg}
+12-26 09:05:12.152  1670  1670 W ogle.android.as: Long monitor contention with owner superpacks-control-0 (2159) at void jam.e(jas, iuu, jap, long, java.lang.String)(PG:72) waiters=1 in void izn.d(ist) for 1.592s
+12-26 09:05:12.152  1670  1670 I SP.AiAi : Pausing download captions_i18n_v0_en-US:asr_en-US_v3003, reason: JOB_STOPPED
+12-26 09:05:12.152  1670  1670 I SP.AiAi : Pausing download captions_i18n_v0_mandatory:sound_recognition_v1, reason: JOB_STOPPED
+12-26 09:05:12.153  1670  2737 I SP.AiAi : Requesting download of URL https://storage.googleapis.com/captions/sound_recognition_v1.zip to sound_recognition_v1.zip.fetched (constraints: W:b:u:l)
+12-26 09:05:12.158  1670  2737 I SP.AiAi : Requesting download of URL https://storage.googleapis.com/captions/aiai-en-US-v3003.zip to asr_en-US_v3003.zip.fetched (constraints: W:b:u:l)
+12-26 09:05:12.161  1670  2737 I SP.AiAi : Download stopped: manifests:actions-ranking-table-211005, succeeded paused, size: 396
+12-26 09:05:12.169  1670  2157 D SharedPreferencesImpl: Time required to fsync /data/user/0/com.google.android.as/shared_prefs/gms_icing_mdd_shared_files.xml: [<1: 0, <2: 0, <4: 0, <8: 0, <16: 0, <32: 0, <64: 0, <128: 0, <256: 0, <512: 0, <1024: 1, <2048: 0, <4096: 0, <8192: 0, <16384: 0, >=16384: 0]
+12-26 09:05:12.180  1670  3235 I AstreaHttpConnection: Started download from url='https://storage.googleapis.com/captions/sound_recognition_v1.zip'
+12-26 09:05:12.214   473  1159 W JobScheduler: Job didn't exist in JobStore: 4000bee #u0a116/8 com.google.android.as/com.google.android.apps.miphone.aiai.common.superpacks.impl.AiAiPersistentDownloadJobService
+12-26 09:05:12.215  1670  1670 I SP.AiAi : ====> Starting job {W:b:u:l, bg}
+12-26 09:05:12.279  1341  2408 W Icing   : getSignedInAccountName: Falling back to default value
+12-26 09:05:12.283  1341  1341 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-26 09:05:12.310  2738  2961 I BugleDataModel: FixupMessageStatusOnStartupAction: sendFailedCnt: 0, downloadFailedCnt: 0, partsProcessingFailedCnt: 0
+12-26 09:05:12.336  2738  2945 I WM-WorkerWrapper: Worker result SUCCESS for Work [ id=273dad6e-da35-441b-a99e-7816f4769020, tags={ com.google.android.apps.messaging.shared.datamodel.workqueue.WorkQueueWorkerShim, vendor_ims_call- } ]
+12-26 09:05:12.359  3242  3294 D EGL_emulation: app_time_stats: avg=39.72ms min=13.65ms max=96.89ms count=24
+12-26 09:05:12.433  1044  1076 I s.nexuslauncher: Background young concurrent copying GC freed 65740(2528KB) AllocSpace objects, 41(3732KB) LOS objects, 44% free, 7433KB/13MB, paused 30us,15us total 1.236s
+12-26 09:05:12.492  1126  3747 W .gms.persistent: Long monitor contention with owner lowpool[1] (1421) at android.content.IContentProvider android.app.ActivityThread.acquireExistingProvider(android.content.Context, java.lang.String, int, boolean)(ActivityThread.java:7213) waiters=0 in boolean android.app.ActivityThread.releaseProvider(android.content.IContentProvider, boolean) for 417ms
+12-26 09:05:12.501  1126  1392 W .gms.persistent: Long monitor contention with owner lowpool[1] (1421) at android.content.IContentProvider android.app.ActivityThread.acquireExistingProvider(android.content.Context, java.lang.String, int, boolean)(ActivityThread.java:7213) waiters=1 in android.content.IContentProvider android.app.ActivityThread.acquireExistingProvider(android.content.Context, java.lang.String, int, boolean) for 287ms
+12-26 09:05:12.527  1126  1375 E WakeLock: wake:CollectionChimeraSvc ** IS FORCE-RELEASED ON TIMEOUT **
+12-26 09:05:12.577   805   805 I Choreographer: Skipped 93 frames!  The application may be doing too much work on its main thread.
+12-26 09:05:12.614  1341  3160 D CompatibilityChangeReporter: Compat change id reported: 194532703; UID 10120; state: ENABLED
+12-26 09:05:12.615   473  2183 D CompatibilityChangeReporter: Compat change id reported: 194532703; UID 10120; state: ENABLED
+12-26 09:05:12.622   473  2183 D ConnectivityService: requestNetwork for uid/pid:1000/473 asUid: 10120 activeRequest: null callbackRequest: 95 [NetworkRequest [ REQUEST id=96, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10120 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-26 09:05:12.629   805   871 D EGL_emulation: app_time_stats: avg=2443.71ms min=486.15ms max=4401.27ms count=2
+12-26 09:05:12.650  2738  3620 I BugleRcsEngine: [94] bgrh.b: Deleted transfers file: false
+12-26 09:05:12.651  2193  2208 I .apps.wallpaper: Background young concurrent copying GC freed 15970(372KB) AllocSpace objects, 0(0B) LOS objects, 0% free, 4745KB/4745KB, paused 24us,28us total 2.221s
+12-26 09:05:12.680  1670  2737 I SP.AiAi : Scheduling job with delay of 0s for {m:b:u:l, bg}, 1 candidates
+12-26 09:05:12.747   473   735 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=96, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10120 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-26 09:05:12.747   473   735 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=96, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10120 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-26 09:05:12.748   473   735 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=96, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10120 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-26 09:05:12.748   473   735 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=96, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10120 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]
+12-26 09:05:12.748   473   744 D ConnectivityService: NetReassign [96 : null → 100] [c 0] [a 0] [i 56]
+12-26 09:05:12.779  1670  2159 I SP.AiAi : Successfully got manifest for kg_collections_table-manifest: manifests:kg_collections_table-21051103
+12-26 09:05:12.823   473  2098 D CompatibilityChangeReporter: Compat change id reported: 161252188; UID 10150; state: DISABLED
+12-26 09:05:12.826   473  2098 D CompatibilityChangeReporter: Compat change id reported: 135634846; UID 10150; state: DISABLED
+12-26 09:05:12.826   473  2098 D CompatibilityChangeReporter: Compat change id reported: 177438394; UID 10150; state: DISABLED
+12-26 09:05:12.827   473  2098 D CompatibilityChangeReporter: Compat change id reported: 135772972; UID 10150; state: DISABLED
+12-26 09:05:12.829   473  2098 D CompatibilityChangeReporter: Compat change id reported: 135754954; UID 10150; state: ENABLED
+12-26 09:05:12.831   473   519 D CompatibilityChangeReporter: Compat change id reported: 143937733; UID 10150; state: ENABLED
+12-26 09:05:12.842   286   286 D Zygote  : Forked child process 3874
+12-26 09:05:12.849  1341  2408 W Icing   : Failed to get Lockbox signed-in status: java.util.concurrent.TimeoutException: Timed out waiting for Task
+12-26 09:05:12.865  1341  2408 W Icing   : getSignedInAccountName: Falling back to default value
+12-26 09:05:12.867  1593  2282 W WellbeingSettingsProvid: Call failed: get_actions
+12-26 09:05:12.867  1593  2282 W WellbeingSettingsProvid: java.util.concurrent.TimeoutException: Waited 5000 milliseconds (plus 14 milliseconds, 615567 nanoseconds delay) for let@3fb9376[status=PENDING, setFuture=[lea@c4fed77[status=PENDING, info=[inputFuture=[leu@96c8de4[status=PENDING, info=[inputFuture=[leu@8cc124d[status=PENDING, info=[inputFuture=[lfp@1057102[status=PENDING, info=[futures=[leu@14bea13[status=PENDING, info=[inputFuture=[leu@c56a450[status=PENDING, info=[inputFuture=[lgo@cd48649[status=PENDING, info=[delegate=[lht@cdd9b4e[status=PENDING, info=[task=[running=[NOT STARTED YET], propagating=[bwa@c01146f]]]]]]]], function=[propagating=[bvg@d89b57c]]]]], function=[propagating=[cvu@2d63e05]]]]]]]], function=[propagating=[ddo@6c34844]]]]], function=[propagating=[bvx@8fc1e5a]]]]], exceptionType=[class java.lang.Throwable], fallback=[propagating=[bvt@675a262]]]]]]
+12-26 09:05:12.867  1593  2282 W WellbeingSettingsProvid: 	at ler.get(PG:47)
+12-26 09:05:12.867  1593  2282 W WellbeingSettingsProvid: 	at lgg.get(PG:2)
+12-26 09:05:12.867  1593  2282 W WellbeingSettingsProvid: 	at com.google.android.apps.wellbeing.api.impl.WellbeingSettingsProvider.i(PG:1)
+12-26 09:05:12.867  1593  2282 W WellbeingSettingsProvid: 	at com.google.android.apps.wellbeing.api.impl.WellbeingSettingsProvider.call(PG:9)
+12-26 09:05:12.867  1593  2282 W WellbeingSettingsProvid: 	at android.content.ContentProvider.call(ContentProvider.java:2511)
+12-26 09:05:12.867  1593  2282 W WellbeingSettingsProvid: 	at android.content.ContentProvider$Transport.call(ContentProvider.java:525)
+12-26 09:05:12.867  1593  2282 W WellbeingSettingsProvid: 	at android.content.ContentProviderNative.onTransact(ContentProviderNative.java:295)
+12-26 09:05:12.867  1593  2282 W WellbeingSettingsProvid: 	at android.os.Binder.execTransactInternal(Binder.java:1280)
+12-26 09:05:12.867  1593  2282 W WellbeingSettingsProvid: 	at android.os.Binder.execTransact(Binder.java:1244)
+12-26 09:05:12.880   473   600 I InputReader: Reconfiguring input devices, changes=KEYBOARD_LAYOUTS | 
+12-26 09:05:12.898   473   588 I RoleService: Granting default roles...
+12-26 09:05:12.908  1003  1003 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-26 09:05:12.926  1003  1003 D MediaPlayerList: Name of package changed: com.google.android.gms
+12-26 09:05:12.927   473   519 W ActivityManager: Slow operation: 101ms so far, now at startProcess: done updating battery stats
+12-26 09:05:12.927   473   519 W ActivityManager: Slow operation: 101ms so far, now at startProcess: building log message
+12-26 09:05:12.927   473   519 I ActivityManager: Start proc 3874:com.android.remoteprovisioner/u0a150 for service {com.android.remoteprovisioner/com.android.remoteprovisioner.service.GenerateRkpKeyService}
+12-26 09:05:12.927   473   519 W ActivityManager: Slow operation: 101ms so far, now at startProcess: starting to update pids map
+12-26 09:05:12.927   473   519 W ActivityManager: Slow operation: 101ms so far, now at startProcess: done updating pids map
+12-26 09:05:12.929   806  3801 I PermissionControllerServiceImpl: Updating user sensitive for uid 10120
+12-26 09:05:12.932   473   473 I Telecom : DefaultDialerCache: Refreshing default dialer for user 0: now com.google.android.dialer: DDC.oR@ATQ
+12-26 09:05:12.947  1341  3551 I PeopleGalProvider: Gal directories started.
+12-26 09:05:12.948  1341  3551 I PeopleGalProvider: Method 1 completed.
+12-26 09:05:12.948  1341  3551 I PeopleGalProvider: Method 1 finished successfully.
+12-26 09:05:12.948  3874  3874 I moteprovisioner: Using CollectorTypeCC GC.
+12-26 09:05:12.950  3874  3874 W moteprovisioner: Unexpected CPU variant for x86: x86_64.
+12-26 09:05:12.950  3874  3874 W moteprovisioner: Known variants: atom, sandybridge, silvermont, kabylake, default
+12-26 09:05:12.953  1341  1395 W gle.android.gms: Long monitor contention with owner highpool[1] (2408) at arkh arkj.f(java.lang.String)(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0) waiters=1 in java.lang.Object byyt.a() for 398ms
+12-26 09:05:12.975  1126  1126 I AlarmManager: set [name: SystemMemoryCache type: 2 triggerAtMillis: 315360149784 windowMillis: -1 intervalMillis: 0]
+12-26 09:05:13.005  1126  3676 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-26 09:05:13.036  1041  1041 D CarrierSvcBindHelper: onPackageModified: com.google.android.gms
+12-26 09:05:13.036  1041  1041 D CarrierSvcBindHelper: No carrier app for: 0
+12-26 09:05:13.037  1041  1041 D ImsResolver: maybeAddedImsService, packageName: com.google.android.gms
+12-26 09:05:13.037   473   517 E system_server: No package ID 7f found for ID 0x7f0806ce.
+12-26 09:05:13.045  1126  1126 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.auth.proximity.devicesyncservice.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentBoundBrokerService }
+12-26 09:05:13.045  1126  1126 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.auth.proximity.devicesyncservice.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentBoundBrokerService }
+12-26 09:05:13.048   805   805 D ControlsListingControllerImpl: ServiceConfig reloaded, count: 0
+12-26 09:05:13.049  1126  1375 I NearbySharing: Not allowed to auto turn on device settings. [CONTEXT service_id=194 ]
+12-26 09:05:13.050  1126  1375 I NearbySharing: A ReceiveSurface(BACKGROUND) has been registered [CONTEXT service_id=194 ]
+12-26 09:05:13.050  1126  1375 I NearbySharing: Stopping advertising because Nearby Sharing is disabled. [CONTEXT service_id=194 ]
+12-26 09:05:13.051  1126  1126 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.auth.account.workaccount.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-26 09:05:13.051  1126  1375 I NearbySharing: Failed to scan for fast initiation because we're already scanning with isHighPowerAllowed=false. [CONTEXT service_id=194 ]
+12-26 09:05:13.052  1126  1375 I NearbySharing: Dismissing HUN as there's no device nearby. [CONTEXT service_id=194 ]
+12-26 09:05:13.052  1126  1375 I NearbySharing: Cancelling in use notification [CONTEXT service_id=194 ]
+12-26 09:05:13.052  1126  1375 I NearbySharing: Broadcasting NearbySharing state change. [CONTEXT service_id=194 ]
+12-26 09:05:13.053  1126  1375 I NearbySharing: Not allowed to auto turn on device settings. [CONTEXT service_id=194 ]
+12-26 09:05:13.053  1126  1375 W NearbySharing: Cannot get discovered share targets on DisabledNearbySharingProvider. [CONTEXT service_id=194 ]
+12-26 09:05:13.053  1126  1375 I NearbySharing: A SendSurface(BACKGROUND) has been registered [CONTEXT service_id=194 ]
+12-26 09:05:13.053  1126  1375 I NearbySharing: Stopping scanning because Nearby Sharing is disabled. [CONTEXT service_id=194 ]
+12-26 09:05:13.053  1126  1375 I NearbySharing: Failed to stop scanning because we're not scanning. [CONTEXT service_id=194 ]
+12-26 09:05:13.054  1126  1375 I NearbySharing: Can't stop advertising FastInitiation. Not advertising. [CONTEXT service_id=194 ]
+12-26 09:05:13.054  1126  1375 I NearbySharing: Stopping Fast Init advertisement because we're not scanning in the foreground. [CONTEXT service_id=194 ]
+12-26 09:05:13.054  1126  1375 I NearbySharing: Stopping advertising because Nearby Sharing is disabled. [CONTEXT service_id=194 ]
+12-26 09:05:13.061  1126  1375 I NearbySharing: Failed to scan for fast initiation because we're already scanning with isHighPowerAllowed=false. [CONTEXT service_id=194 ]
+12-26 09:05:13.062  1126  1375 I NearbySharing: Dismissing HUN as there's no device nearby. [CONTEXT service_id=194 ]
+12-26 09:05:13.062  1126  1375 I NearbySharing: Cancelling in use notification [CONTEXT service_id=194 ]
+12-26 09:05:13.067   395   404 I adbd    : jdwp connection from 3874
+12-26 09:05:13.072   805  2994 I OpenGLRenderer: Davey! duration=2849ms; Flags=0, FrameTimelineVsyncId=13046, IntendedVsync=146584318557, Vsync=147484318521, InputEventId=0, HandleInputStart=147490359927, AnimationStart=147490360674, PerformTraversalsStart=148485250024, DrawStart=149368150486, FrameDeadline=146600985223, FrameInterval=147490244226, FrameStartTime=16666666, SyncQueued=149368205249, SyncStart=149387669097, IssueDrawCommandsStart=149387731393, SwapBuffers=149402252718, FrameCompleted=149452854082, DequeueBufferDuration=3684, QueueBufferDuration=270610, GpuCompleted=149452854082, SwapBuffersCompleted=149442770467, DisplayPresentTime=0, CommandSubmissionCompleted=149402252718, 
+12-26 09:05:13.080  2738  3620 I RcsProvisioning: Failed to read config: no config found /data/user/0/com.google.android.apps.messaging/files/rcsconfig: open failed: ENOENT (No such file or directory)
+12-26 09:05:13.100   473  2183 D CompatibilityChangeReporter: Compat change id reported: 168419799; UID 10150; state: DISABLED
+12-26 09:05:13.100   473  2183 D CompatibilityChangeReporter: Compat change id reported: 273564678; UID 10150; state: DISABLED
+12-26 09:05:13.106   473   517 E system_server: No package ID 7f found for ID 0x7f140b31.
+12-26 09:05:13.111  1126  3676 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-26 09:05:13.117  1126  3676 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package: flg=0x45000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-26 09:05:13.123  1126  1126 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.auth.proximity.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentBoundBrokerService }
+12-26 09:05:13.123  1126  1126 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.auth.proximity.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentBoundBrokerService }
+12-26 09:05:13.130   473   608 W JobScheduler: Job didn't exist in JobStore: 9ac6695 #u0a112/1004 com.google.android.apps.messaging/androidx.work.impl.background.systemjob.SystemJobService
+12-26 09:05:13.132  1126  1375 I NearbySharing: Broadcasting NearbySharing state change. [CONTEXT service_id=194 ]
+12-26 09:05:13.132   473   517 E system_server: No package ID 7f found for ID 0x7f0806cc.
+12-26 09:05:13.132   473   517 E system_server: No package ID 7f found for ID 0x7f140af3.
+12-26 09:05:13.136  1670  3634 I AiAiTextClassifier: [ResourceDownloaderImpl]: downloadResource(): Successfully loaded embedded superpacks manifest for 'kg_collections_table' (download version 21051103), starting to download superpack.
+12-26 09:05:13.152  1670  2159 I SP.AiAi : Successfully got manifest for actions-ranking-table-manifest: manifests:actions-ranking-table-211005
+12-26 09:05:13.154   473   517 E system_server: No package ID 7f found for ID 0x7f0806d0.
+12-26 09:05:13.154   473   517 E system_server: No package ID 7f found for ID 0x7f140c3f.
+12-26 09:05:13.154   473   517 E system_server: No package ID 7f found for ID 0x7f0806ca.
+12-26 09:05:13.154   473   517 E system_server: No package ID 7f found for ID 0x7f140422.
+12-26 09:05:13.166  1670  3634 I AiAiTextClassifier: [ResourceDownloaderImpl]: downloadResource(): Successfully loaded embedded superpacks manifest for 'actions-ranking-table' (download version 211005), starting to download superpack.
+12-26 09:05:13.185   283   323 I netd    : tetherGetStats() -> {[]} <0.59ms>
+12-26 09:05:13.200  2738  2947 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of atsi@11c14b6
+12-26 09:05:13.231   283   323 I netd    : bandwidthSetGlobalAlert(2097152) <0.12ms>
+12-26 09:05:13.270  1670  2737 I SP.AiAi : Scheduling job with delay of 0s for {W:b:I:l, bg}, 1 candidates
+12-26 09:05:13.272   805  2994 I OpenGLRenderer: Davey! duration=2182ms; Flags=0, FrameTimelineVsyncId=13394, IntendedVsync=147834318507, Vsync=149384318445, InputEventId=0, HandleInputStart=149391015605, AnimationStart=149391016098, PerformTraversalsStart=149391180070, DrawStart=149391226379, FrameDeadline=149484318441, FrameInterval=149390970108, FrameStartTime=16666666, SyncQueued=149391318872, SyncStart=149442800972, IssueDrawCommandsStart=149442867228, SwapBuffers=149887054174, FrameCompleted=150067812286, DequeueBufferDuration=3498, QueueBufferDuration=194786, GpuCompleted=150067812286, SwapBuffersCompleted=150054950962, DisplayPresentTime=0, CommandSubmissionCompleted=149887054174, 
+12-26 09:05:13.373  3242  3294 D EGL_emulation: app_time_stats: avg=41.97ms min=13.62ms max=168.79ms count=23
+12-26 09:05:13.380  1670  2157 D SharedPreferencesImpl: Time required to fsync /data/user/0/com.google.android.as/shared_prefs/gms_icing_mdd_manager_metadata.xml: [<1: 0, <2: 0, <4: 0, <8: 0, <16: 0, <32: 0, <64: 0, <128: 0, <256: 0, <512: 0, <1024: 1, <2048: 0, <4096: 0, <8192: 0, <16384: 0, >=16384: 0]
+12-26 09:05:13.384   805   881 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-26 09:05:13.416   805   881 D LocalImageResolver: Couldn't use ImageDecoder for drawable, falling back to non-resized load.
+12-26 09:05:13.432   473   588 E RoleControllerManager: Error calling grantDefaultRoles()
+12-26 09:05:13.432   473   588 E RoleControllerManager: java.util.concurrent.TimeoutException
+12-26 09:05:13.432   473   588 E RoleControllerManager: 	at com.android.permission.jarjar.com.android.internal.infra.AndroidFuture.triggerTimeout(AndroidFuture.java:289)
+12-26 09:05:13.432   473   588 E RoleControllerManager: 	at com.android.permission.jarjar.com.android.internal.infra.AndroidFuture$$ExternalSyntheticLambda2.run(Unknown Source:2)
+12-26 09:05:13.432   473   588 E RoleControllerManager: 	at android.os.Handler.handleCallback(Handler.java:942)
+12-26 09:05:13.432   473   588 E RoleControllerManager: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-26 09:05:13.432   473   588 E RoleControllerManager: 	at android.os.Looper.loopOnce(Looper.java:201)
+12-26 09:05:13.432   473   588 E RoleControllerManager: 	at android.os.Looper.loop(Looper.java:288)
+12-26 09:05:13.432   473   588 E RoleControllerManager: 	at com.android.server.SystemServer.run(SystemServer.java:962)
+12-26 09:05:13.432   473   588 E RoleControllerManager: 	at com.android.server.SystemServer.main(SystemServer.java:647)
+12-26 09:05:13.432   473   588 E RoleControllerManager: 	at java.lang.reflect.Method.invoke(Native Method)
+12-26 09:05:13.432   473   588 E RoleControllerManager: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:548)
+12-26 09:05:13.432   473   588 E RoleControllerManager: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:914)
+12-26 09:05:13.468  1341  1395 W Icing   : Failed to get Lockbox signed-in status: java.util.concurrent.TimeoutException: Timed out waiting for Task
+12-26 09:05:13.468  1341  1395 W Icing   : getSignedInAccountName: Falling back to default value
+12-26 09:05:13.502  1341  3378 W PackageParser: Unknown element under <manifest>: queries at /data/user_de/0/com.google.android.gms/app_chimera/m/00000004/DynamiteModulesC.apk Binary XML file line #15
+12-26 09:05:13.550  2738  3621 I BugleJobs: Starts to observe table change.
+12-26 09:05:13.565  2738  3625 V AssistantIntegClient: #getAssistantConfig()
+12-26 09:05:13.741  1670  2737 I SP.AiAi : Scheduling: download stopped, 0 started, 2 paused, 2 scheduled, 4 pending: manifests:webref-2-en-us-19071200 * {m:b:u:l, bg}, manifests:spelling_correction-21080420 * {W:b:I:l, bg}, captions_i18n_v0_mandatory:sound_recognition_v1 @ {W:b:u:l, bg}, captions_i18n_v0_en-US:asr_en-US_v3003 @ {W:b:u:l, bg}
+12-26 09:05:13.742  1670  2737 I SP.AiAi : Scheduling job with delay of 0s for {m:b:u:l, bg}, 1 candidates
+12-26 09:05:13.743  1670  2737 I SP.AiAi : Scheduling job with delay of 0s for {W:b:I:l, bg}, 1 candidates
+12-26 09:05:13.745  1670  2737 I SP.AiAi : Scheduling: job start ({W:b:u:l, bg}), 0 started, 2 paused, 2 scheduled, 4 pending: manifests:webref-2-en-us-19071200 * {m:b:u:l, bg}, manifests:spelling_correction-21080420 * {W:b:I:l, bg}, captions_i18n_v0_mandatory:sound_recognition_v1 @ {W:b:u:l, bg}, captions_i18n_v0_en-US:asr_en-US_v3003 @ {W:b:u:l, bg}
+12-26 09:05:13.746  3874  3874 D CompatibilityChangeReporter: Compat change id reported: 171979766; UID 10150; state: ENABLED
+12-26 09:05:13.747  1670  2159 I SP.AiAi : Syncing kg_collections_table (21051103) with slices: [collections_table_main_21980965fbd997111d89f86c16e9e090], metadata: false
+12-26 09:05:13.843  1670  2159 I SP.AiAi : Scheduling job with delay of 0s for {m:b:u:l, bg}, 1 candidates
+12-26 09:05:13.843  1670  2737 I SP.AiAi : Requesting download of URL https://gstatic.com/matchmaker/kg_collections_table/21051103/collections_table_main_21980965fbd997111d89f86c16e9e090.zip to collections_table_main_21980965fbd997111d89f86c16e9e090.zip.fetched (constraints: W:b:u:l)
+12-26 09:05:13.847  3092  3122 E GenerateRkpKey: Binder object is null; failed to bind to GenerateRkpKeyService.
+12-26 09:05:13.847  3092  3123 E GenerateRkpKey: Binder object is null; failed to bind to GenerateRkpKeyService.
+12-26 09:05:13.881  1670  2159 I SP.AiAi : Scheduling job with delay of 0s for {W:b:I:l, bg}, 1 candidates
+12-26 09:05:13.934   805   871 D EGL_emulation: app_time_stats: avg=652.51ms min=612.17ms max=692.85ms count=2
+12-26 09:05:13.969  1341  1395 W Icing   : Failed to get Lockbox signed-in status: java.util.concurrent.TimeoutException: Timed out waiting for Task
+12-26 09:05:13.974  1341  1395 W Icing   : getSignedInAccountName: Falling back to default value
+12-26 09:05:13.982  1670  2159 I SP.AiAi : Scheduling: download registered, 1 started, 2 paused, 2 scheduled, 5 pending: manifests:webref-2-en-us-19071200 * {m:b:u:l, bg}, manifests:spelling_correction-21080420 * {W:b:I:l, bg}, captions_i18n_v0_mandatory:sound_recognition_v1 @ {W:b:u:l, bg}, captions_i18n_v0_en-US:asr_en-US_v3003 @ {W:b:u:l, bg}, kg_collections_table:collections_table_main_21980965fbd997111d89f86c16e9e090 @ * {W:b:u:l, bg}
+12-26 09:05:13.983  1670  2159 I SP.AiAi : Syncing actions-ranking-table (211005) with slices: [table_5f787033cc44fc7a8804e0030b2bf848], metadata: false
+12-26 09:05:14.104  2193  2208 I .apps.wallpaper: Background concurrent copying GC freed 67467(1521KB) AllocSpace objects, 0(0B) LOS objects, 49% free, 4007KB/8014KB, paused 977us,37us total 1.450s
+12-26 09:05:14.224   473  3064 W system_server: Long monitor contention with owner binder:473_5 (608) at android.util.Pair com.android.server.am.ProcessList.getNumForegroundServices()(ProcessList.java:5159) waiters=1 in android.content.Intent com.android.server.am.ActivityManagerService.registerReceiverWithFeature(android.app.IApplicationThread, java.lang.String, java.lang.String, java.lang.String, android.content.IIntentReceiver, android.content.IntentFilter, java.lang.String, int, int) for 655ms
+12-26 09:05:14.224   473  2323 W system_server: Long monitor contention with owner binder:473_5 (608) at android.util.Pair com.android.server.am.ProcessList.getNumForegroundServices()(ProcessList.java:5159) waiters=2 in android.content.ComponentName com.android.server.am.ActivityManagerService.startService(android.app.IApplicationThread, android.content.Intent, java.lang.String, boolean, java.lang.String, java.lang.String, int) for 647ms
+12-26 09:05:14.225   473  2425 W system_server: Long monitor contention with owner binder:473_5 (608) at android.util.Pair com.android.server.am.ProcessList.getNumForegroundServices()(ProcessList.java:5159) waiters=4 in boolean com.android.server.am.ActivityManagerService.unbindService(android.app.IServiceConnection) for 378ms
+12-26 09:05:14.226   473  3068 W system_server: Long monitor contention with owner binder:473_5 (608) at android.util.Pair com.android.server.am.ProcessList.getNumForegroundServices()(ProcessList.java:5159) waiters=5 in boolean com.android.server.am.ActivityManagerService.unbindService(android.app.IServiceConnection) for 379ms
+12-26 09:05:14.247   473   570 W system_server: Long monitor contention with owner binder:473_5 (608) at android.util.Pair com.android.server.am.ProcessList.getNumForegroundServices()(ProcessList.java:5159) waiters=3 in android.app.ContentProviderHolder com.android.server.am.ContentProviderHelper.getContentProviderImpl(android.app.IApplicationThread, java.lang.String, android.os.IBinder, int, java.lang.String, java.lang.String, boolean, int) for 501ms
+12-26 09:05:14.254  1126  3298 W WakeLock: wake:CollectionChimeraSvc counter does not exist
+12-26 09:05:14.265  1341  1353 E FA-SVC  : Failed to get app instance id. appId: com.google.android.apps.youtube.music, java.util.concurrent.TimeoutException: azoo.y(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-26 09:05:14.306   473   570 W ContentProviderHelper: Slow operation: 53ms so far, now at getContentProviderImpl: after updateOomAdj
+12-26 09:05:14.320   473   570 W ContentProviderHelper: Slow operation: 68ms so far, now at getContentProviderImpl: done!
+12-26 09:05:14.331  1126  1421 W .gms.persistent: Long monitor contention with owner GoogleApiHandler (1392) at android.content.IContentProvider android.app.ActivityThread.acquireExistingProvider(android.content.Context, java.lang.String, int, boolean)(ActivityThread.java:7213) waiters=0 in boolean android.app.ActivityThread.releaseProvider(android.content.IContentProvider, boolean) for 569ms
+12-26 09:05:14.417  2738  3894 W AssistantConfig: appIntegrationDataInBase64 is null
+12-26 09:05:14.418  2738  2934 W Bugle   : AssistantIntegrationStartupTask: Error getting assistant availability.
+12-26 09:05:14.418  2738  2934 W Bugle   : java.lang.IllegalStateException: Failed to query AGSA value. This is most likely caused by a Google signature check failure. Please make sure both of the AGSA app and the client app are either release or dev builds.
+12-26 09:05:14.418  2738  2934 W Bugle   : 	at bhtw.call(PG:17)
+12-26 09:05:14.418  2738  2934 W Bugle   : 	at byyi.call(PG:3)
+12-26 09:05:14.418  2738  2934 W Bugle   : 	at ceby.a(PG:1)
+12-26 09:05:14.418  2738  2934 W Bugle   : 	at ceav.run(PG:4)
+12-26 09:05:14.418  2738  2934 W Bugle   : 	at cebz.run(PG:1)
+12-26 09:05:14.418  2738  2934 W Bugle   : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1137)
+12-26 09:05:14.418  2738  2934 W Bugle   : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:637)
+12-26 09:05:14.418  2738  2934 W Bugle   : 	at java.lang.Thread.run(Thread.java:1012)
+12-26 09:05:14.421  1341  2696 I Icing   : Query from package: com.google.android.gms, component: AppsCorpus, restrict package: com.google.android.gms, start: 0, num: 100
+12-26 09:05:14.422  3874  3874 D nativeloader: Configuring classloader-namespace-shared for other apk /system_ext/priv-app/RemoteProvisioner/RemoteProvisioner.apk. target_sdk_version=33, uses_libraries=, library_path=/system_ext/priv-app/RemoteProvisioner/lib/x86_64:/system/lib64:/system_ext/lib64, permitted_path=/data:/mnt/expand:/data/user/0/com.android.remoteprovisioner:/system_ext/priv-app/RemoteProvisioner:/system/lib64:/system_ext/lib64
+12-26 09:05:14.433  3242  3294 D EGL_emulation: app_time_stats: avg=41.57ms min=18.19ms max=83.96ms count=24
+12-26 09:05:14.504  1341  2710 W Icing   : Failed to get Lockbox signed-in status: java.util.concurrent.TimeoutException: Timed out waiting for Task
+12-26 09:05:14.505  1341  2710 W Icing   : getSignedInAccountName: Falling back to default value
+12-26 09:05:14.532  1126  3747 I NearbyDiscovery: DiscoveryNearbyMessagesManager failed to background subscribe [CONTEXT service_id=265 ]
+12-26 09:05:14.532  1126  3747 I NearbyDiscovery: java.util.concurrent.TimeoutException: Timed out waiting for Task
+12-26 09:05:14.532  1126  3747 I NearbyDiscovery: 	at cfsz.o(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-26 09:05:14.532  1126  3747 I NearbyDiscovery: 	at bbhk.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):25)
+12-26 09:05:14.532  1126  3747 I NearbyDiscovery: 	at bbhe.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-26 09:05:14.532  1126  3747 I NearbyDiscovery: 	at dtjy.handleMessage(:com.google.android.gms@231818047@23.18.18 (190800-535401451):5)
+12-26 09:05:14.532  1126  3747 I NearbyDiscovery: 	at android.os.Handler.dispatchMessage(Handler.java:106)
+12-26 09:05:14.532  1126  3747 I NearbyDiscovery: 	at avye.ll(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-26 09:05:14.532  1126  3747 I NearbyDiscovery: 	at avye.dispatchMessage(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
+12-26 09:05:14.532  1126  3747 I NearbyDiscovery: 	at android.os.Looper.loopOnce(Looper.java:201)
+12-26 09:05:14.532  1126  3747 I NearbyDiscovery: 	at android.os.Looper.loop(Looper.java:288)
+12-26 09:05:14.532  1126  3747 I NearbyDiscovery: 	at android.os.HandlerThread.run(HandlerThread.java:67)
+12-26 09:05:14.676  2738  2989 W .apps.messaging: Long monitor contention with owner Blocking Thread #11 (3620) at void bgrh.b(android.content.Context, bfxh)(PG:19) waiters=0 in void bgrh.b(android.content.Context, bfxh) for 2.955s
+12-26 09:05:14.692  1341  1790 W gle.android.gms: Long monitor contention with owner lowpool[0] (1397) at android.content.IContentProvider android.app.ActivityThread.acquireExistingProvider(android.content.Context, java.lang.String, int, boolean)(ActivityThread.java:7213) waiters=0 in android.content.IContentProvider android.app.ActivityThread.acquireExistingProvider(android.content.Context, java.lang.String, int, boolean) for 196ms
+12-26 09:05:14.717   473  3068 W system_server: Long monitor contention with owner android.bg (517) at boolean android.os.MessageQueue.enqueueMessage(android.os.Message, long)(MessageQueue.java:600) waiters=1 in boolean android.os.MessageQueue.enqueueMessage(android.os.Message, long) for 356ms
+12-26 09:05:14.717   473  2425 W system_server: Long monitor contention with owner binder:473_1F (3068) at void com.android.server.pm.permission.PermissionManagerServiceImpl.updatePermissionFlagsInternal(java.lang.String, java.lang.String, int, int, int, int, boolean, com.android.server.pm.permission.PermissionManagerServiceImpl$PermissionCallback)(PermissionManagerServiceImpl.java:865) waiters=4 in int com.android.server.pm.permission.PermissionManagerServiceImpl.checkPermissionInternal(com.android.server.pm.parsing.pkg.AndroidPackage, boolean, java.lang.String, int) for 212ms
+12-26 09:05:14.718   473   473 W system_server: Long monitor contention with owner android.bg (517) at boolean android.os.MessageQueue.enqueueMessage(android.os.Message, long)(MessageQueue.java:600) waiters=0 in android.os.Message android.os.MessageQueue.next() for 372ms
+12-26 09:05:14.724   473  2183 W system_server: Long monitor contention with owner binder:473_1F (3068) at void com.android.server.pm.permission.PermissionManagerServiceImpl.updatePermissionFlagsInternal(java.lang.String, java.lang.String, int, int, int, int, boolean, com.android.server.pm.permission.PermissionManagerServiceImpl$PermissionCallback)(PermissionManagerServiceImpl.java:865) waiters=0 in int com.android.server.pm.permission.PermissionManagerServiceImpl.checkPermissionInternal(com.android.server.pm.parsing.pkg.AndroidPackage, boolean, java.lang.String, int) for 290ms
+12-26 09:05:14.725   473  2183 W ContentProviderHelper: Slow operation: 297ms so far, now at getContentProviderImpl: after checkContentProviderPermission
+12-26 09:05:14.725   473  2183 W ContentProviderHelper: Slow operation: 297ms so far, now at getContentProviderImpl: incProviderCountLocked
+12-26 09:05:14.725   473  2183 W ContentProviderHelper: Slow operation: 298ms so far, now at getContentProviderImpl: before updateLruProcess
+12-26 09:05:14.726   473  2183 W ContentProviderHelper: Slow operation: 298ms so far, now at getContentProviderImpl: after updateLruProcess
+12-26 09:05:14.727   473  2183 W ContentProviderHelper: Slow operation: 299ms so far, now at getContentProviderImpl: before updateOomAdj
+12-26 09:05:14.730   473  2183 W ContentProviderHelper: Slow operation: 302ms so far, now at getContentProviderImpl: after updateOomAdj
+12-26 09:05:14.731   473   473 W Looper  : Slow delivery took 379ms main h=android.service.notification.NotificationListenerService$MyHandler c=null m=7
+12-26 09:05:14.732   473  2323 W system_server: Long monitor contention with owner binder:473_1F (3068) at void com.android.server.pm.permission.PermissionManagerServiceImpl.updatePermissionFlagsInternal(java.lang.String, java.lang.String, int, int, int, int, boolean, com.android.server.pm.permission.PermissionManagerServiceImpl$PermissionCallback)(PermissionManagerServiceImpl.java:865) waiters=3 in int com.android.server.pm.permission.PermissionManagerServiceImpl.checkPermissionInternal(com.android.server.pm.parsing.pkg.AndroidPackage, boolean, java.lang.String, int) for 230ms
+12-26 09:05:14.735   473   473 W Looper  : Drained
+12-26 09:05:14.737  1341  1341 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-26 09:05:14.737  3874  3874 V GraphicsEnvironment: ANGLE Developer option for 'com.android.remoteprovisioner' set to: 'default'
+12-26 09:05:14.738  3874  3874 V GraphicsEnvironment: ANGLE GameManagerService for com.android.remoteprovisioner: false
+12-26 09:05:14.738  3874  3874 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+12-26 09:05:14.739  1341  1341 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-26 09:05:14.743   283  3905 I resolv  : GetAddrInfoHandler::run: {100 786532 100 983140 10120 0}
+12-26 09:05:14.743   473  2183 W ContentProviderHelper: Slow operation: 303ms so far, now at getContentProviderImpl: done!
+12-26 09:05:14.746  3092  3122 D TrafficStats: tagSocket(84) with statsTag=0x1809, statsUid=-1
+12-26 09:05:14.752  3092  3122 D TrafficStats: tagSocket(84) with statsTag=0x1809, statsUid=-1
+12-26 09:05:14.766  3092  3122 D TrafficStats: tagSocket(84) with statsTag=0x1809, statsUid=-1
+12-26 09:05:14.770   283   323 I netd    : tetherGetStats() -> {[]} <0.32ms>
+12-26 09:05:14.776  3874  3874 D NetworkSecurityConfig: No Network Security Config specified, using platform default
+12-26 09:05:14.779  3874  3874 D NetworkSecurityConfig: No Network Security Config specified, using platform default
+12-26 09:05:14.784  3874  3874 D WM-WrkMgrInitializer: Initializing WorkManager with default configuration.
+12-26 09:05:14.798   367   375 D PermissionCache: checking android.permission.DUMP for uid=10120 => granted (5636 us)
+12-26 09:05:14.833   283   323 I netd    : bandwidthSetGlobalAlert(2097152) <0.09ms>
+12-26 09:05:14.835   283   323 I netd    : bandwidthRemoveInterfaceQuota(eth0) <0.59ms>
+12-26 09:05:14.857   283   323 I netd    : bandwidthSetInterfaceQuota(eth0, 9223372036854775807) <18.81ms>
+12-26 09:05:15.007  1341  2710 W Icing   : Failed to get Lockbox signed-in status: java.util.concurrent.TimeoutException: Timed out waiting for Task
+12-26 09:05:15.114  2169  2780 E MendelPackageState: Failed to fetch after encountering old config
+12-26 09:05:15.114  2169  2780 E MendelPackageState: apxm: 
+12-26 09:05:15.114  2169  2780 E MendelPackageState: 	at tk_trace.PhenotypeApi.getConfigurationSnapshot(Unknown Source:0)
+12-26 09:05:15.114  2169  2780 E MendelPackageState: 	at tk_trace.Fetching experiments for device(Unknown Source:0)
+12-26 09:05:15.114  2169  2780 E MendelPackageState: 	at tk_trace.ConsistencyTierState.setNewValues(Unknown Source:0)
+12-26 09:05:15.114  2169  2780 E MendelPackageState: 	at tk_trace.Fetching experiments for device(Unknown Source:0)
+12-26 09:05:15.114  2169  2780 E MendelPackageState: 	at tk_trace.StartupAfterPackageReplaced(Unknown Source:0)
+12-26 09:05:15.114  2169  2780 E MendelPackageState: 	at tk_trace.AfterPackageReplaced(Unknown Source:0)
+12-26 09:05:15.114  2169  2780 E MendelPackageState: 	at tk_trace.Startup Listeners(Unknown Source:0)
+12-26 09:05:15.114  2169  2780 E MendelPackageState: 	at tk_trace.Application.onCreate(Unknown Source:0)
+12-26 09:05:15.114  2169  2780 E MendelPackageState: 	at tk_trace.Application creation(Unknown Source:0)
+12-26 09:05:15.114  2169  2780 E MendelPackageState: 	Suppressed: apxl: 
+12-26 09:05:15.114  2169  2780 E MendelPackageState: 		at tk_trace.PhenotypeApi.getConfigurationSnapshot(unfinished)(Unknown Source:0)
+12-26 09:05:15.117   806   981 W Role    : Default holder doesn't have required signing certificate: com.google.android.apps.work.clouddpc:23962F4B43B9857638EA66F4D419518EAE282491ACDA4B94707BD59003C45E58
+12-26 09:05:15.138  1341  2710 W Icing   : getSignedInAccountName: Falling back to default value
+12-26 09:05:15.154  1670  2737 I SP.AiAi : Requesting download of URL https://gstatic.com/matchmaker/kg_actions_ranking_table/211005/table_5f787033cc44fc7a8804e0030b2bf848.zip to table_5f787033cc44fc7a8804e0030b2bf848.zip.fetched (constraints: W:b:u:l)
+12-26 09:05:15.156  1670  2159 I SP.AiAi : Scheduling job with delay of 0s for {m:b:u:l, bg}, 1 candidates
+12-26 09:05:15.192  1670  2159 I SP.AiAi : Scheduling job with delay of 0s for {W:b:I:l, bg}, 1 candidates
+12-26 09:05:15.219  1126  3794 W .gms.persistent: Long monitor contention with owner netscheduler-queue-handler (3570) at boolean byqm.handleMessage(android.os.Message)(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8) waiters=0 in void byqp.a(byqm) for 451ms
+12-26 09:05:15.268  1670  2159 I SP.AiAi : Scheduling: download registered, 1 started, 0 paused, 2 scheduled, 6 pending: manifests:webref-2-en-us-19071200 * {m:b:u:l, bg}, manifests:spelling_correction-21080420 * {W:b:I:l, bg}, captions_i18n_v0_mandatory:sound_recognition_v1 @ {W:b:u:l, bg}, captions_i18n_v0_en-US:asr_en-US_v3003 @ {W:b:u:l, bg}, kg_collections_table:collections_table_main_21980965fbd997111d89f86c16e9e090 @ {W:b:u:l, bg}, actions-ranking-table:table_5f787033cc44fc7a8804e0030b2bf848 @ * {W:b:u:l, bg}
+12-26 09:05:15.285   473  1192 D CompatibilityChangeReporter: Compat change id reported: 161145287; UID 10138; state: DISABLED
+12-26 09:05:15.292   473  1307 W system_server: Long monitor contention with owner binder:473_E (1192) at android.content.Intent com.android.server.am.ActivityManagerService.registerReceiverWithFeature(android.app.IApplicationThread, java.lang.String, java.lang.String, java.lang.String, android.content.IIntentReceiver, android.content.IntentFilter, java.lang.String, int, int)(ActivityManagerService.java:13287) waiters=0 in boolean com.android.server.am.ActivityManagerService.unbindService(android.app.IServiceConnection) for 210ms
+12-26 09:05:15.308   473   517 E system_server: No package ID 7f found for ID 0x7f0806ce.
+12-26 09:05:15.308   473   517 E system_server: No package ID 7f found for ID 0x7f140b31.
+12-26 09:05:15.308   473   517 E system_server: No package ID 7f found for ID 0x7f0806cc.
+12-26 09:05:15.308   473   517 E system_server: No package ID 7f found for ID 0x7f140af3.
+12-26 09:05:15.308   473   517 E system_server: No package ID 7f found for ID 0x7f0806d0.
+12-26 09:05:15.308   473   517 E system_server: No package ID 7f found for ID 0x7f140c3f.
+12-26 09:05:15.308   473   517 E system_server: No package ID 7f found for ID 0x7f0806ca.
+12-26 09:05:15.308   473   517 E system_server: No package ID 7f found for ID 0x7f140422.
+12-26 09:05:15.316  1126  3389 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package: flg=0x5000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-26 09:05:15.331  1341  2696 W gle.android.gms: Long monitor contention with owner highpool[3] (2710) at arkh arkj.f(java.lang.String)(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0) waiters=1 in com.google.android.gms.appdatasearch.SearchResults bzbe.n(arcy, com.google.android.gms.search.queries.QueryCall$Request, arkk, asic, boolean) for 902ms
+12-26 09:05:15.349  3242  3258 I instinct.mushaf: Background young concurrent copying GC freed 406169(18MB) AllocSpace objects, 0(0B) LOS objects, 48% free, 18MB/36MB, paused 40us,12us total 528.896ms
+12-26 09:05:15.357  1341  2408 I Icing   : Query from package: com.google.android.gms, component: IpaAppsCorpus, restrict package: com.google.android.gms, start: 0, num: 100
+12-26 09:05:15.365  1341  1341 D Backup  : [D2dTransport] Moved from state 0 to 0
+12-26 09:05:15.397  2738  2989 I RcsProvisioning: Failed to read config: no config found /data/user/0/com.google.android.apps.messaging/files/rcsconfig: open failed: ENOENT (No such file or directory)
+12-26 09:05:15.433  2738  2961 I BugleDataModel: PendingMessagesProcessor: process from FixupMessageStatusOnStartupAction due to connectivity changed with delay 0 with queues:
+12-26 09:05:15.433  2738  2961 I BugleDataModel: ProcessPendingMessagesTimers: cleared next retry time for channel sms_send 
+12-26 09:05:15.433  2738  2961 I BugleDataModel: ProcessPendingMessagesTimers: cleared next retry time for channel mms_send 
+12-26 09:05:15.433  2738  2961 I BugleDataModel: ProcessPendingMessagesTimers: cleared next retry time for channel mms_download 
+12-26 09:05:15.433  2738  2961 I BugleDataModel: ProcessPendingMessagesTimers: cleared next retry time for channel rcs_send 
+12-26 09:05:15.433  2738  2961 I BugleDataModel: ProcessPendingMessagesTimers: cleared next retry time for channel rcs_ft_upload 
+12-26 09:05:15.433  2738  2961 I BugleDataModel: ProcessPendingMessagesTimers: cleared next retry time for channel rcs_ft_download 
+12-26 09:05:15.433  2738  2961 I BugleDataModel: ProcessPendingMessagesTimers: cleared next retry time for channel cloud_sync_send 
+12-26 09:05:15.433  2738  2961 I BugleDataModel: ProcessPendingMessagesTimers: cleared next retry time for channel cloud_sync_attachment_download 
+12-26 09:05:15.490   473   473 I TransportConnection: D2dTransportService#3: Notifying [TransportManager.registerTransport()] transport = BackupTransportClient
+12-26 09:05:15.499  3242  3294 D EGL_emulation: app_time_stats: avg=36.76ms min=4.45ms max=80.03ms count=24
+12-26 09:05:15.527  2738  2944 I FirebaseApp: Device unlocked: initializing all Firebase APIs for app [DEFAULT]
+12-26 09:05:15.530  2738  3620 I BugleNetwork: FirebaseRegistrationStartupTask: Enabling Firebase component
+12-26 09:05:15.570   473   588 E RoleControllerManager: Error calling grantDefaultRoles()
+12-26 09:05:15.570   473   588 E RoleControllerManager: java.util.concurrent.TimeoutException
+12-26 09:05:15.570   473   588 E RoleControllerManager: 	at com.android.permission.jarjar.com.android.internal.infra.AndroidFuture.triggerTimeout(AndroidFuture.java:289)
+12-26 09:05:15.570   473   588 E RoleControllerManager: 	at com.android.permission.jarjar.com.android.internal.infra.AndroidFuture$$ExternalSyntheticLambda2.run(Unknown Source:2)
+12-26 09:05:15.570   473   588 E RoleControllerManager: 	at android.os.Handler.handleCallback(Handler.java:942)
+12-26 09:05:15.570   473   588 E RoleControllerManager: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-26 09:05:15.570   473   588 E RoleControllerManager: 	at android.os.Looper.loopOnce(Looper.java:201)
+12-26 09:05:15.570   473   588 E RoleControllerManager: 	at android.os.Looper.loop(Looper.java:288)
+12-26 09:05:15.570   473   588 E RoleControllerManager: 	at com.android.server.SystemServer.run(SystemServer.java:962)
+12-26 09:05:15.570   473   588 E RoleControllerManager: 	at com.android.server.SystemServer.main(SystemServer.java:647)
+12-26 09:05:15.570   473   588 E RoleControllerManager: 	at java.lang.reflect.Method.invoke(Native Method)
+12-26 09:05:15.570   473   588 E RoleControllerManager: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:548)
+12-26 09:05:15.570   473   588 E RoleControllerManager: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:914)
+12-26 09:05:15.619  1341  3160 V Backup  : [MmsBackupScheduler] Scheduled task to run in 1440 minutes, while idle: true, require charging: true, require wifi: true
+12-26 09:05:15.622  1126  1126 W .gms.persistent: Long monitor contention with owner highpool[0] (1359) at java.io.InputStream android.content.res.AssetManager.openNonAsset(int, java.lang.String, int)(AssetManager.java:1027) waiters=0 in boolean android.content.res.AssetManager.isUpToDate() for 295ms
+12-26 09:05:15.634  1341  1341 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-26 09:05:15.678  1815  2606 W SearchServiceCore: Abort, client detached.
+12-26 09:05:15.678  1815  2606 W SearchServiceCore: Abort, client detached.
+12-26 09:05:15.719  1126  3677 W .gms.persistent: Long monitor contention with owner [com.google.android.gms.chimera.container.intentoperation.PersistentIntentOperationChimeraService] processing (1398) at void hjw.run()(:com.google.android.gms@231818047@23.18.18 (190800-535401451):13) waiters=0 in void hjy.i(int) for 394ms
+12-26 09:05:15.720  1341  1400 W gle.android.gms: Long monitor contention with owner [com.google.android.gms.chimera.container.intentoperation.GmsIntentOperationChimeraService-Executor] processing com.google.android.gms.icing.proxy.AppsMonitorIntentOperation for action android.intent.action.PACKAGE_CHANGED (3361) at void hjy.i(int)(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3) waiters=0 in void hjw.run() for 229ms
+12-26 09:05:15.720   473  3068 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-26 09:05:15.731   473  3068 D PackageManager: Clear ephemeral installer activity
+12-26 09:05:15.736   473   875 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-26 09:05:15.736   473   875 D PackageManager: Clear ephemeral installer activity
+12-26 09:05:15.745   473  1159 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.DROPBOX_ENTRY_ADDED flg=0x10 (has extras) } to com.google.android.gms/.stats.service.DropBoxEntryAddedReceiver
+12-26 09:05:15.748   473  1159 D OomAdjuster: Not killing cached processes
+12-26 09:05:15.769   473   518 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.DROPBOX_ENTRY_ADDED flg=0x10 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-26 09:05:15.971  1341  3746 I MS_Utils: version of com.google.android.apps.maps = 1067529190
+12-26 09:05:15.990   805   871 D EGL_emulation: app_time_stats: avg=1027.92ms min=154.42ms max=1901.41ms count=2
+12-26 09:05:16.025   473   497 I system_server: Background concurrent copying GC freed 830971(26MB) AllocSpace objects, 22(680KB) LOS objects, 46% free, 27MB/51MB, paused 33.873ms,3.943ms total 6.128s
+12-26 09:05:16.084  1341  3589 W gle.android.gms: Long monitor contention with owner [com.google.android.gms.chimera.container.intentoperation.GmsIntentOperationChimeraService-Executor] processing com.google.android.gms.icing.proxy.UpdateIcingCorporaIntentOperation for action android.provider.Contacts.DATABASE_CREATED (3362) at void hjm.run()(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3) waiters=1 in void hjm.run() for 365ms
+12-26 09:05:16.092   473  1703 D BackupTransportManager: Transport com.google.android.gms/.backup.component.D2dTransportService registered
+12-26 09:05:16.092   473  1703 D BackupManagerService: [UserID:0] Transport com.google.android.gms/.backup.migrate.service.D2dTransport registered 48114ms after first request (delay = 3000ms)
+12-26 09:05:16.092  2738  2961 I BugleDataModel: PendingMessagesProcessor: process from ProcessPendingMessagesAction due to scheduled processing with delay 0 with queues:
+12-26 09:05:16.130  3092  3122 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+--------- beginning of kernel
+12-26 09:05:16.343     0     0 I binder  : 473:498 DecRefs 0 refcount change on invalid ref 1423 ret -22
+12-26 09:05:16.345     0     0 I binder  : 473:498 DecRefs 0 refcount change on invalid ref 1422 ret -22
+12-26 09:05:16.148  3092  3122 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-26 09:05:16.156  3092  3122 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-26 09:05:16.183   805   824 I ndroid.systemui: Background concurrent copying GC freed 188075(9700KB) AllocSpace objects, 14(344KB) LOS objects, 49% free, 12MB/25MB, paused 842us,95us total 5.469s
+12-26 09:05:16.243  2738  2961 I BugleDataModel: PendingMessagesProcessor: process from ProcessPendingMessagesAction due to scheduled processing with delay 0 with queues:
+12-26 09:05:16.280  1341  1400 W gle.android.gms: Long monitor contention with owner [com.google.android.gms.chimera.container.intentoperation.GmsIntentOperationChimeraService-Executor] idle (3362) at void hjy.i(int)(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3) waiters=1 in void hjw.run() for 196ms
+12-26 09:05:16.280  1341  3589 W gle.android.gms: Long monitor contention with owner [com.google.android.gms.chimera.container.intentoperation.GmsIntentOperationChimeraService-Executor] idle (3362) at void hjy.i(int)(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3) waiters=2 in void hjy.i(int) for 197ms
+12-26 09:05:16.291   283   323 I netd    : tetherGetStats() -> {[]} <0.29ms>
+12-26 09:05:16.303  1341  3160 I WakefulBroadcastRcvr: Processing wakeful broadcast: com.google.android.gms.checkin.CHECKIN_START_ACTION
+12-26 09:05:16.305  1341  3160 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.chimera.IntentOperation.NEW_MODULE (has extras) }. [CONTEXT service_id=80 ]
+12-26 09:05:16.345  3092  3122 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_vulkan_queue_submit_with_commands ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_multi_configs ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-26 09:05:16.348  3092  3122 D EGL_emulation: eglCreateContext: 0x711a95f91c10: maj 3 min 0 rcv 3
+12-26 09:05:16.351  3092  3122 D EGL_emulation: eglMakeCurrent: 0x711a95f91c10: ver 3 0 (tinfo 0x711cb3a67080) (first time)
+12-26 09:05:16.425  1126  3677 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-26 09:05:16.431   283   323 I netd    : bandwidthSetGlobalAlert(2097152) <0.11ms>
+12-26 09:05:16.432   473   733 W system_server: Long monitor contention with owner NetworkStats (732) at void android.net.connectivity.com.android.server.net.NetworkStatsService.performPoll(int)(SourceFile:-1) waiters=0 in android.net.NetworkStatsHistory android.net.connectivity.com.android.server.net.NetworkStatsService.internalGetHistoryForNetwork(android.net.NetworkTemplate, int, int, int, int, long, long) for 138ms
+12-26 09:05:16.434   283   323 I netd    : bandwidthRemoveInterfaceQuota(eth0) <0.80ms>
+12-26 09:05:16.437   283   323 I netd    : bandwidthSetInterfaceQuota(eth0, 9223372036854775807) <0.57ms>
+12-26 09:05:16.528   806   981 W Role    : Default holder doesn't have required signing certificate: com.google.android.apps.work.clouddpc:23962F4B43B9857638EA66F4D419518EAE282491ACDA4B94707BD59003C45E58
+12-26 09:05:16.559  3242  3294 D EGL_emulation: app_time_stats: avg=68.94ms min=26.83ms max=414.28ms count=15
+12-26 09:05:16.559  3874  3921 D CompatibilityChangeReporter: Compat change id reported: 160794467; UID 10150; state: ENABLED
+12-26 09:05:16.654   473   502 W system_server: Long monitor contention with owner backup-0 (1703) at boolean com.android.server.am.ActivityManagerService.unbindService(android.app.IServiceConnection)(ActivityManagerService.java:12781) waiters=4 in void com.android.server.am.ActivityManagerService.serviceDoneExecuting(android.os.IBinder, int, int, int) for 211ms
+12-26 09:05:16.718   473  3068 W system_server: Long monitor contention with owner backup-0 (1703) at boolean com.android.server.am.ActivityManagerService.unbindService(android.app.IServiceConnection)(ActivityManagerService.java:12781) waiters=5 in java.lang.String com.android.server.am.ActivityManagerService.getTagForIntentSender(android.content.IIntentSender, java.lang.String) for 178ms
+12-26 09:05:16.726  1126  1126 W Nearby  : Bind call too late - someone already tried to get: interface dtvj [CONTEXT service_id=49 ]
+12-26 09:05:16.733   473   804 D NetworkStatsObservers: Unregistering RequestInfo from pid/uid:473/1000(android) for DataUsageRequest [ requestId=8, networkTemplate=NetworkTemplate: matchRule=MOBILE, matchSubscriberIds=[310260...], matchWifiNetworkKeys=[], metered=YES, defaultNetwork=NO, thresholdInBytes=3434411 ] accessLevel:3
+12-26 09:05:16.737   473   733 D NetworkStatsObservers: Registering observer for RequestInfo from pid/uid:473/1000(android) for DataUsageRequest [ requestId=9, networkTemplate=NetworkTemplate: matchRule=MOBILE, matchSubscriberIds=[310260...], matchWifiNetworkKeys=[], metered=YES, defaultNetwork=NO, thresholdInBytes=3431177 ] accessLevel:3
+12-26 09:05:16.761   473   473 I Telecom : DefaultDialerCache: Refreshing default dialer for user 0: now com.google.android.dialer: DDC.oR@ATU
+12-26 09:05:16.762  1003  1003 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-26 09:05:16.763  1003  1003 D MediaPlayerList: Name of package changed: com.google.android.apps.messaging
+12-26 09:05:16.792   473   600 I InputReader: Reconfiguring input devices, changes=KEYBOARD_LAYOUTS | 
+12-26 09:05:16.798   805   805 D ControlsListingControllerImpl: ServiceConfig reloaded, count: 0
+12-26 09:05:16.805  2738  2947 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of atsi@11c14b6
+12-26 09:05:16.809   806   829 I PermissionControllerServiceImpl: Updating user sensitive for uid 10112
+12-26 09:05:16.898   283   323 I netd    : tetherGetStats() -> {[]} <0.86ms>
+12-26 09:05:16.995  1041  1041 D CarrierSvcBindHelper: onPackageModified: com.google.android.apps.messaging
+12-26 09:05:17.007   473   473 I Telecom : DefaultDialerCache: Refreshing default dialer for user 0: now com.google.android.dialer: DDC.oR@ATY
+12-26 09:05:17.008  1041  1041 D CarrierSvcBindHelper: No carrier app for: 0
+12-26 09:05:17.009   473   600 I InputReader: Reconfiguring input devices, changes=KEYBOARD_LAYOUTS | 
+12-26 09:05:17.013  2555  2555 I CarrierServices: [2] RcsAutoStartReceiver.a: RcsAutoStartReceiver triggered. Fetching RCS State. Action: android.intent.action.PACKAGE_CHANGED
+12-26 09:05:17.015  2555  2555 I CarrierServices: [2] RcsStateFetcher.bindService:108 Migration binding to RcsMigrationService
+12-26 09:05:17.023   473   588 I RoleService: Granting default roles...
+12-26 09:05:17.023   473   588 E RoleControllerManager: Error calling grantDefaultRoles()
+12-26 09:05:17.023   473   588 E RoleControllerManager: java.util.concurrent.TimeoutException
+12-26 09:05:17.023   473   588 E RoleControllerManager: 	at com.android.permission.jarjar.com.android.internal.infra.AndroidFuture.triggerTimeout(AndroidFuture.java:289)
+12-26 09:05:17.023   473   588 E RoleControllerManager: 	at com.android.permission.jarjar.com.android.internal.infra.AndroidFuture$$ExternalSyntheticLambda2.run(Unknown Source:2)
+12-26 09:05:17.023   473   588 E RoleControllerManager: 	at android.os.Handler.handleCallback(Handler.java:942)
+12-26 09:05:17.023   473   588 E RoleControllerManager: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-26 09:05:17.023   473   588 E RoleControllerManager: 	at android.os.Looper.loopOnce(Looper.java:201)
+12-26 09:05:17.023   473   588 E RoleControllerManager: 	at android.os.Looper.loop(Looper.java:288)
+12-26 09:05:17.023   473   588 E RoleControllerManager: 	at com.android.server.SystemServer.run(SystemServer.java:962)
+12-26 09:05:17.023   473   588 E RoleControllerManager: 	at com.android.server.SystemServer.main(SystemServer.java:647)
+12-26 09:05:17.023   473   588 E RoleControllerManager: 	at java.lang.reflect.Method.invoke(Native Method)
+12-26 09:05:17.023   473   588 E RoleControllerManager: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:548)
+12-26 09:05:17.023   473   588 E RoleControllerManager: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:914)
+12-26 09:05:17.037  1126  1126 D SharedPreferencesImpl: Time required to fsync /data/user/0/com.google.android.gms/shared_prefs/nearbydirect_configuration.xml: [<1: 0, <2: 0, <4: 0, <8: 0, <16: 0, <32: 0, <64: 0, <128: 0, <256: 0, <512: 1, <1024: 0, <2048: 0, <4096: 0, <8192: 0, <16384: 0, >=16384: 0]
+12-26 09:05:17.041   473   507 W Looper  : Slow dispatch took 241ms android.fg h=android.os.Handler c=<recycled PooledLambda@bb050d0> m=0
+12-26 09:05:17.041   473   507 W Looper  : Slow delivery took 258ms android.fg h=android.os.Handler c=<recycled PooledLambda@391f8c9> m=0
+12-26 09:05:17.044   806   829 I PermissionControllerServiceImpl: Updating user sensitive for uid 10150
+12-26 09:05:17.045  1126  3864 W NearbyMessages: Runnable[resubscribeOnGmsCoreRestart] was delayed for 00:02.214 [CONTEXT service_id=62 ]
+12-26 09:05:17.059  1003  1003 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+12-26 09:05:17.064  1003  1003 D MediaPlayerList: Name of package changed: com.android.remoteprovisioner
+12-26 09:05:17.069   805   805 D ControlsListingControllerImpl: ServiceConfig reloaded, count: 0
+12-26 09:05:17.101  1041  1041 D ImsResolver: maybeAddedImsService, packageName: com.google.android.apps.messaging
+12-26 09:05:17.136   473   571 W system_server: Long monitor contention with owner ActivityManager (518) at void com.android.server.am.BroadcastQueue.processNextBroadcast(boolean)(BroadcastQueue.java:1156) waiters=1 in boolean com.android.server.am.ActivityManagerService.unbindService(android.app.IServiceConnection) for 185ms
+12-26 09:05:17.150   473   507 W Looper  : Drained
+12-26 09:05:17.220  2738  2738 I BugleDataModel: RcsMigrationService: Returning RCS state provider.
+12-26 09:05:17.229   473   582 D CompatibilityChangeReporter: Compat change id reported: 218533173; UID 10150; state: ENABLED
+12-26 09:05:17.257  2193  2208 I .apps.wallpaper: Background young concurrent copying GC freed 100685(2108KB) AllocSpace objects, 1(52KB) LOS objects, 18% free, 6525KB/8014KB, paused 35us,21us total 990.521ms
+12-26 09:05:17.316  1815  1815 V ClearcutMetricXmitter: Transmission is done.
+12-26 09:05:17.366  2738  3481 I RcsProvisioning: Failed to read config: no config found /data/user/0/com.google.android.apps.messaging/files/rcsconfig: open failed: ENOENT (No such file or directory)
+12-26 09:05:17.370  1341  3362 W gle.android.gms: Long monitor contention with owner [com.google.android.gms.chimera.container.intentoperation.GmsIntentOperationChimeraService] processing (1400) at void hjw.run()(:com.google.android.gms@231818047@23.18.18 (190800-535401451):13) waiters=0 in void hjy.i(int) for 651ms
+12-26 09:05:17.426   473   733 W system_server: Long monitor contention with owner NetworkStats (732) at void android.net.connectivity.com.android.server.net.NetworkStatsService.performPoll(int)(SourceFile:-1) waiters=0 in android.net.NetworkStatsHistory android.net.connectivity.com.android.server.net.NetworkStatsService.internalGetHistoryForNetwork(android.net.NetworkTemplate, int, int, int, int, long, long) for 519ms
+12-26 09:05:17.440  1126  1426 W GLSUser : [DeviceKeyStore] Cannot load key: Device key file not found.
+12-26 09:05:17.448   283   323 I netd    : bandwidthRemoveInterfaceQuota(eth0) <11.74ms>
+12-26 09:05:17.449   283   323 I netd    : bandwidthSetInterfaceQuota(eth0, 9223372036854775807) <0.95ms>
+12-26 09:05:17.536  2738  2989 I BugleRcsEngine: [68] bgrh.b: Deleted transfers file: false
+12-26 09:05:17.598  1670  2157 W MDD     : MDDManager Failed to init shared file metadata.
+12-26 09:05:17.622  3242  3294 D EGL_emulation: app_time_stats: avg=45.14ms min=11.59ms max=194.21ms count=22
+12-26 09:05:17.642  1126  1371 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService started execution. cause:7 exec_start_elapsed_seconds: 141 [CONTEXT service_id=218 ]
+12-26 09:05:17.720   473   508 W Looper  : Slow dispatch took 133ms android.ui h=com.android.server.am.ActivityManagerService$UiHandler c=null m=31
+12-26 09:05:17.789   473   588 I RoleService: Granting default roles...
+12-26 09:05:17.794   473  2425 W system_server: Long monitor contention with owner binder:473_3 (570) at void com.android.server.am.ActivityManagerService.serviceDoneExecuting(android.os.IBinder, int, int, int)(ActivityManagerService.java:12817) waiters=1 in android.content.ComponentName com.android.server.am.ActivityManagerService.startService(android.app.IApplicationThread, android.content.Intent, java.lang.String, boolean, java.lang.String, java.lang.String, int) for 213ms
+12-26 09:05:17.824  1341  3597 E constellation: [event_manager] Couldn't get GCM token
+12-26 09:05:17.824  1341  3597 E constellation: java.io.IOException: AUTHENTICATION_FAILED
+12-26 09:05:17.824  1341  3597 E constellation: 	at asqz.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):5)
+12-26 09:05:17.824  1341  3597 E constellation: 	at asqh.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
+12-26 09:05:17.824  1341  3597 E constellation: 	at asqh.d(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
+12-26 09:05:17.824  1341  3597 E constellation: 	at asqh.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-26 09:05:17.824  1341  3597 E constellation: 	at com.google.android.gms.constellation.EventManager.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-26 09:05:17.824  1341  3597 E constellation: 	at com.google.android.gms.constellation.EventManager.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):5)
+12-26 09:05:17.824  1341  3597 E constellation: 	at com.google.android.gms.constellation.EventManager.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):24)
+12-26 09:05:17.824  1341  3597 E constellation: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-26 09:05:17.824  1341  3597 E constellation: 	at zhv.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-26 09:05:17.824  1341  3597 E constellation: 	at hjm.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-26 09:05:17.824  1341  3597 E constellation: 	at hjl.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):11)
+12-26 09:05:17.824  1341  3597 E constellation: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-26 09:05:17.824  1341  3597 E constellation: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1137)
+12-26 09:05:17.824  1341  3597 E constellation: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:637)
+12-26 09:05:17.824  1341  3597 E constellation: 	at java.lang.Thread.run(Thread.java:1012)
+12-26 09:05:17.834  1341  1341 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-26 09:05:17.834  1341  1341 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-26 09:05:17.844  1341  3378 W gle.android.gms: Long monitor contention with owner highpool[2] (2696) at com.google.android.gms.appdatasearch.SearchResults bzbe.n(arcy, com.google.android.gms.search.queries.QueryCall$Request, arkk, asic, boolean)(:com.google.android.gms@231818047@23.18.18 (190800-535401451):212) waiters=2 in long asbw.d(java.lang.String) for 1.564s
+12-26 09:05:17.844  1041  1041 D CarrierSvcBindHelper: onPackageModified: com.android.remoteprovisioner
+12-26 09:05:17.844  1341  2408 W gle.android.gms: Long monitor contention with owner highpool[2] (2696) at com.google.android.gms.appdatasearch.SearchResults bzbe.n(arcy, com.google.android.gms.search.queries.QueryCall$Request, arkk, asic, boolean)(:com.google.android.gms@231818047@23.18.18 (190800-535401451):212) waiters=1 in com.google.android.gms.appdatasearch.SearchResults bzbe.n(arcy, com.google.android.gms.search.queries.QueryCall$Request, arkk, asic, boolean) for 2.487s
+12-26 09:05:17.846  1041  1041 D CarrierSvcBindHelper: No carrier app for: 0
+12-26 09:05:17.852  1341  1341 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-26 09:05:17.854  1341  3597 W constellation: [event_manager] Event manager is not initialized
+12-26 09:05:17.854  2738  2989 I RcsProvisioning: Failed to read config: no config found /data/user/0/com.google.android.apps.messaging/files/rcsconfig: open failed: ENOENT (No such file or directory)
+12-26 09:05:17.883   283   323 I netd    : tetherGetStats() -> {[]} <0.31ms>
+12-26 09:05:17.884  1126  3677 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-26 09:05:17.884  1126  3389 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package: flg=0x5000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-26 09:05:17.888  3085  3107 I .android.as.oss: Background young concurrent copying GC freed 34375(2664KB) AllocSpace objects, 0(0B) LOS objects, 49% free, 2771KB/5494KB, paused 398us,13us total 190.157ms
+12-26 09:05:17.891  1126  3677 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package: flg=0x45000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-26 09:05:17.923  1126  3303 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-26 09:05:17.928  1126  3303 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-26 09:05:17.929  1341  2540 I Icing   : Indexing com.google.android.gms-contacts_contact_id from com.google.android.gms
+12-26 09:05:17.937  1041  1041 D ImsResolver: maybeAddedImsService, packageName: com.android.remoteprovisioner
+12-26 09:05:17.950  2193  2208 I .apps.wallpaper: Background concurrent copying GC freed 191614(4517KB) AllocSpace objects, 11(1124KB) LOS objects, 49% free, 3575KB/7151KB, paused 32us,8us total 425.602ms
+12-26 09:05:17.973  1126  1144 I NearbySharing: A new client has bound to the NearbySharingService ClientBridge for calling package com.google.android.gms [CONTEXT service_id=194 ]
+12-26 09:05:18.009   283   323 I netd    : bandwidthSetGlobalAlert(2097152) <0.08ms>
+12-26 09:05:18.009  1126  3805 I NearbySharing: FastInitiation warming period has ended [CONTEXT service_id=194 ]
+12-26 09:05:18.012   473   734 W system_server: Long monitor contention with owner NetworkStats (732) at void android.net.connectivity.com.android.server.net.NetworkStatsService.performPoll(int)(SourceFile:-1) waiters=0 in void android.net.connectivity.com.android.server.net.NetworkStatsService.noteUidForeground(int, boolean) for 129ms
+12-26 09:05:18.035  2738  3481 I RcsProvisioning: Failed to read config: no config found /data/user/0/com.google.android.apps.messaging/files/rcsconfig: open failed: ENOENT (No such file or directory)
+12-26 09:05:18.050  2738  2961 I BugleRcsProvisioning: RcsProvisioningTrigger: Schedule provisioning on app startup
+12-26 09:05:18.057  2738  2961 W BugleRcsEngine: [60] bfvz.c: [SR]: Single Registration is disabled. Skipping Single Registration capability check for subId: 1, OS.isAtLeastS:[true], enableSingleRegistrationProvisioning:[false]
+12-26 09:05:18.058  2738  2961 I BugleRcsProvisioning: RcsProvisioningTrigger: DR is active, initializing DR provisioning. DUAL_REG
+12-26 09:05:18.159   367   377 W TransactionTracing: Could not find layer handle 0x7e99f3103690
+12-26 09:05:18.210  1670  1755 I AiAiEcho: Settings cha with uri: content://settings/secure/accessibility_enabled
+12-26 09:05:18.217  1670  2087 I AiAiEcho: Predicting[0]: 
+12-26 09:05:18.219  1670  2087 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-26 09:05:18.225  1670  2087 I AiAiEcho: Predicting[0]: 
+12-26 09:05:18.228  1670  2087 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-26 09:05:18.236  1670  2087 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0
+12-26 09:05:18.237  1670  2087 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0
+12-26 09:05:18.239  1670  2087 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0
+12-26 09:05:18.240  1670  2087 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0
+12-26 09:05:18.248   473   473 D BatterySaverPolicy: accessibility changed to false, updating policy.
+12-26 09:05:18.252  1815  2353 I A       : NGA disabled due to not being eligible.
+12-26 09:05:18.274  3791  3791 D AndroidRuntime: Shutting down VM
+12-26 09:05:18.329   473   588 E RoleControllerManager: Error calling grantDefaultRoles()
+12-26 09:05:18.329   473   588 E RoleControllerManager: java.util.concurrent.TimeoutException
+12-26 09:05:18.329   473   588 E RoleControllerManager: 	at com.android.permission.jarjar.com.android.internal.infra.AndroidFuture.triggerTimeout(AndroidFuture.java:289)
+12-26 09:05:18.329   473   588 E RoleControllerManager: 	at com.android.permission.jarjar.com.android.internal.infra.AndroidFuture$$ExternalSyntheticLambda2.run(Unknown Source:2)
+12-26 09:05:18.329   473   588 E RoleControllerManager: 	at android.os.Handler.handleCallback(Handler.java:942)
+12-26 09:05:18.329   473   588 E RoleControllerManager: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-26 09:05:18.329   473   588 E RoleControllerManager: 	at android.os.Looper.loopOnce(Looper.java:201)
+12-26 09:05:18.329   473   588 E RoleControllerManager: 	at android.os.Looper.loop(Looper.java:288)
+12-26 09:05:18.329   473   588 E RoleControllerManager: 	at com.android.server.SystemServer.run(SystemServer.java:962)
+12-26 09:05:18.329   473   588 E RoleControllerManager: 	at com.android.server.SystemServer.main(SystemServer.java:647)
+12-26 09:05:18.329   473   588 E RoleControllerManager: 	at java.lang.reflect.Method.invoke(Native Method)
+12-26 09:05:18.329   473   588 E RoleControllerManager: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:548)
+12-26 09:05:18.329   473   588 E RoleControllerManager: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:914)
+12-26 09:05:18.386  2738  3621 W BugleRcsEngine: [95] bfvz.c: [SR]: Single Registration is disabled. Skipping Single Registration capability check for subId: 1, OS.isAtLeastS:[true], enableSingleRegistrationProvisioning:[false]
+12-26 09:05:18.520   473  1159 W system_server: Long monitor contention with owner binder:473_9 (982) at android.content.pm.UserInfo com.android.server.pm.UserManagerService.getUserInfoNoChecks(int)(UserManagerService.java:1909) waiters=0 in android.content.pm.UserInfo com.android.server.pm.UserManagerService.getUserInfoNoChecks(int) for 136ms
+12-26 09:05:18.526  1341  2388 W gle.android.gms: Accessing hidden method Landroid/net/ConnectivityManager;->isNetworkSupported(I)Z (max-target-p, reflection, denied)
+12-26 09:05:18.529  1341  2540 I Icing   : Indexing done com.google.android.gms-contacts_contact_id
+12-26 09:05:18.548  1341  1341 D QueuedWork: waited: [<1: 0, <2: 1, <4: 0, <8: 0, <16: 2, <32: 3, <64: 1, <128: 0, <256: 3, <512: 0, <1024: 1, <2048: 1, <4096: 0, <8192: 0, <16384: 0, >=16384: 0]
+12-26 09:05:18.552  1341  1341 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-26 09:05:18.552  1341  1341 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-26 09:05:18.584  1341  2540 I Icing   : Indexing com.google.android.gms-emails_data_id from com.google.android.gms
+12-26 09:05:18.587  1341  2540 I Icing   : Indexing done com.google.android.gms-emails_data_id
+12-26 09:05:18.587  1341  2540 I Icing   : Indexing com.google.android.gms-phones_data_id from com.google.android.gms
+12-26 09:05:18.646  3242  3294 D EGL_emulation: app_time_stats: avg=46.21ms min=9.29ms max=254.51ms count=21
+12-26 09:05:18.654  1341  2388 D ActivityThread: Loading provider com.google.android.gms.download: com.google.android.gms.common.download.provider.DownloadsProvider
+12-26 09:05:18.730  1341  2540 I Icing   : Indexing done com.google.android.gms-phones_data_id
+12-26 09:05:18.736  2555  2652 I CarrierServices: [42] RcsStateSaver.saveRcsState:57 Saving RCS State
+12-26 09:05:18.736  2555  2652 I CarrierServices: [42] RcsStateSaver.saveRcsState:66 Old operation mode: 2
+12-26 09:05:18.736  2555  2652 I CarrierServices: [42] RcsStateSaver.saveRcsState:71 New operation mode: 2
+12-26 09:05:18.736  2555  2555 I CarrierServices: [2] RcsStateFetcher$1.onPostExecute:189 Finalizing migration for RCS state: Operation mode FULL STACK
+12-26 09:05:18.815  1341  2540 I Icing   : Indexing com.google.android.gms-postals_data_id from com.google.android.gms
+12-26 09:05:18.816  1341  2540 I Icing   : Indexing done com.google.android.gms-postals_data_id
+12-26 09:05:18.832   283  3958 I resolv  : GetAddrInfoHandler::run: {100 786532 100 983140 10112 0}
+12-26 09:05:18.833   283  3960 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-26 09:05:18.833   283  3960 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x715547eaf910
+12-26 09:05:18.833   283  3960 I resolv  : doQuery: rcode=0, ancount=8, return value=470
+12-26 09:05:18.852  1341  3362 I constellation: [intent_handler] on init with intent Intent { act=com.google.android.chimera.IntentOperation.NEW_MODULE (has extras) }
+12-26 09:05:18.853   473  2323 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-26 09:05:18.853   473  2323 D PackageManager: Clear ephemeral installer activity
+12-26 09:05:18.863  1126  3303 W .gms.persistent: Long monitor contention with owner highpool[0] (1359) at java.io.InputStream android.content.res.AssetManager.openNonAsset(int, java.lang.String, int)(AssetManager.java:1027) waiters=0 in java.lang.CharSequence android.content.res.AssetManager.getResourceText(int) for 575ms
+12-26 09:05:18.864  2738  3621 I BugleRcsEngine: [95] vex.run: Provisioning task in Bugle is disabled by P/H flag
+12-26 09:05:18.864  2738  3481 I BugleRcsEngine: [86] RcsStateProvider.onMigrationComplete: Migration complete.
+12-26 09:05:18.885   283  3959 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-26 09:05:18.886   283  3959 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x715527eb8610
+12-26 09:05:18.886   283  3959 I resolv  : doQuery: rcode=0, ancount=8, return value=278
+12-26 09:05:18.932  1126  3864 I NearbyMessages: OfflineCache: old scanner cache is not enabled [CONTEXT service_id=62 ]
+12-26 09:05:18.945  1126  3864 W NearbyMessages: Runnable[subscribe] was delayed for 00:02.696 [CONTEXT service_id=62 ]
+12-26 09:05:18.950  2738  3625 I BugleDataModel: PendingMessagesProcessor: process from ProcessPendingMessagesAction due to scheduled processing with delay 0 with queues:
+12-26 09:05:18.957   473  2323 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-26 09:05:18.957   473  2323 D PackageManager: Clear ephemeral installer activity
+12-26 09:05:18.964   473  2323 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-26 09:05:18.964   473  2323 D PackageManager: Clear ephemeral installer activity
+12-26 09:05:18.965   473  2323 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-26 09:05:18.965   473  2323 D PackageManager: Clear ephemeral installer activity
+12-26 09:05:18.965   473  2323 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-26 09:05:18.965   473  2323 D PackageManager: Clear ephemeral installer activity
+12-26 09:05:18.965   473  2323 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-26 09:05:18.965   473  2323 D PackageManager: Clear ephemeral installer activity
+12-26 09:05:18.965   473  2323 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-26 09:05:18.965   473  2323 D PackageManager: Clear ephemeral installer activity
+12-26 09:05:18.984   473  1307 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-26 09:05:18.984   473  1307 D PackageManager: Clear ephemeral installer activity
+12-26 09:05:18.984   473  1307 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-26 09:05:18.984   473  1307 D PackageManager: Clear ephemeral installer activity
+12-26 09:05:18.985   473  1307 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-26 09:05:18.985   473  1307 D PackageManager: Clear ephemeral installer activity
+12-26 09:05:19.036  1126  3303 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-26 09:05:19.053  2738  2778 V ClearcutMetricXmitter: Transmission is done.
+12-26 09:05:19.222  1126  1371 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.languageprofile.GcmTaskService finished executing. cause:7 result: 1 elapsed_millis: 9753 uptime_millis: 9753 exec_start_elapsed_seconds: 141 [CONTEXT service_id=218 ]
+12-26 09:05:19.239  2738  3620 I BugleNetwork: Startup: registering tachyon.
+12-26 09:05:19.241  1341  1341 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-26 09:05:19.288  2738  2916 I BugleSearch: Queues icing index update work item. [CONTEXT class_name="IcingIndexUpdateHandlerScheduler" ]
+12-26 09:05:19.293  1341  3492 E constellation: [periodic_consent_checker] Couldn't sync with the server due to 
+12-26 09:05:19.293  1341  3492 E constellation: acwp
+12-26 09:05:19.293  1341  3492 E constellation: 	at com.google.android.gms.constellation.EventManager.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):29)
+12-26 09:05:19.293  1341  3492 E constellation: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-26 09:05:19.293  1341  3492 E constellation: 	at zhv.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-26 09:05:19.293  1341  3492 E constellation: 	at hjm.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-26 09:05:19.293  1341  3492 E constellation: 	at hjl.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):11)
+12-26 09:05:19.293  1341  3492 E constellation: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-26 09:05:19.293  1341  3492 E constellation: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1137)
+12-26 09:05:19.293  1341  3492 E constellation: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:637)
+12-26 09:05:19.293  1341  3492 E constellation: 	at java.lang.Thread.run(Thread.java:1012)
