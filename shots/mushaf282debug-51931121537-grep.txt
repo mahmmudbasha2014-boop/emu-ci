@@ -1,0 +1,16 @@
+12-26 09:56:58.783  2165  2277 I MUSHAFPACK: asset:pack/part1.bin
+12-26 09:56:58.783  2165  2277 I MUSHAFPACK: copy asset: pack/part1.bin
+12-26 09:56:58.783  2165  2277 I MUSHAFPACK: stream available: 22895036
+12-26 09:56:58.784  2165  2277 I MUSHAFPACK: copied pack/part1.bin -> 0 bytes
+12-26 09:56:58.784  2165  2277 I MUSHAFPACK: asset:pack/part2.bin
+12-26 09:56:58.784  2165  2277 I MUSHAFPACK: copy asset: pack/part2.bin
+12-26 09:56:58.784  2165  2277 I MUSHAFPACK: stream available: 22895036
+12-26 09:56:58.785  2165  2277 I MUSHAFPACK: copied pack/part2.bin -> 0 bytes
+12-26 09:56:58.785  2165  2277 I MUSHAFPACK: asset:pack/part3.bin
+12-26 09:56:58.785  2165  2277 I MUSHAFPACK: copy asset: pack/part3.bin
+12-26 09:56:58.785  2165  2277 I MUSHAFPACK: stream available: 22895036
+12-26 09:56:58.786  2165  2277 I MUSHAFPACK: copied pack/part3.bin -> 0 bytes
+12-26 09:56:58.786  2165  2277 I MUSHAFPACK: asset:pack/part4.bin
+12-26 09:56:58.786  2165  2277 I MUSHAFPACK: copy asset: pack/part4.bin
+12-26 09:56:58.892  2165  2277 I MUSHAFPACK: stream available: 22895036
+12-26 09:56:58.899  2165  2277 I MUSHAFPACK: copied pack/part4.bin -> 0 bytes

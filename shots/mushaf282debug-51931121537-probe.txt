@@ -1,0 +1,68 @@
+## files under the app data dir (depth 3)
+/data/data/com.instinct.mushaf/cache/pack/part00
+/data/data/com.instinct.mushaf/cache/pack/part01
+/data/data/com.instinct.mushaf/cache/pack/part02
+/data/data/com.instinct.mushaf/cache/pack/part03
+/data/data/com.instinct.mushaf/cache/pack/pack.zip
+/data/data/com.instinct.mushaf/shared_prefs/mushaf_prefs.xml
+## page image count (p*.webp)
+0
+## du + ls of files dir
+8.0K	/data/data/com.instinct.mushaf/files
+total 0
+## shared_prefs (the app stores lastResult here)
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <set name="khatmaLog">
+        <string>1:20813</string>
+    </set>
+    <int name="lastPage" value="1" />
+    <long name="khatmaStart" value="20813" />
+    <string name="packResult">الحزمة وصلت تالفة (بصمة مختلفة). أعد المحاولة.</string>
+</map>
+## full tree with sizes (depth 2)
+/data/data/com.instinct.mushaf:
+total 32
+drwxrws--x 3 u0_a209 u0_a209_cache 4096 2026-12-26 09:56 cache
+drwxrws--x 2 u0_a209 u0_a209_cache 4096 2026-12-26 09:56 code_cache
+drwxrwx--x 2 u0_a209 u0_a209       4096 2026-12-26 09:56 files
+drwxrwx--x 2 u0_a209 u0_a209       4096 2026-12-26 09:57 shared_prefs
+
+/data/data/com.instinct.mushaf/cache:
+total 8
+drwx--S--- 2 u0_a209 u0_a209_cache 4096 2026-12-26 09:56 pack
+
+/data/data/com.instinct.mushaf/cache/pack:
+total 20
+-rw------- 1 u0_a209 u0_a209_cache 0 2026-12-26 09:56 pack.zip
+-rw------- 1 u0_a209 u0_a209_cache 0 2026-12-26 09:56 part00
+-rw------- 1 u0_a209 u0_a209_cache 0 2026-12-26 09:56 part01
+-rw------- 1 u0_a209 u0_a209_cache 0 2026-12-26 09:56 part02
+-rw------- 1 u0_a209 u0_a209_cache 0 2026-12-26 09:56 part03
+
+/data/data/com.instinct.mushaf/code_cache:
+total 0
+
+/data/data/com.instinct.mushaf/files:
+total 0
+
+/data/data/com.instinct.mushaf/shared_prefs:
+total 8
+-rw-rw---- 1 u0_a209 u0_a209 347 2026-12-26 09:57 mushaf_prefs.xml
+## cache/pack listing (the staging copies) + sizes
+total 20
+-rw------- 1 u0_a209 u0_a209_cache 0 2026-12-26 09:56 pack.zip
+-rw------- 1 u0_a209 u0_a209_cache 0 2026-12-26 09:56 part00
+-rw------- 1 u0_a209 u0_a209_cache 0 2026-12-26 09:56 part01
+-rw------- 1 u0_a209 u0_a209_cache 0 2026-12-26 09:56 part02
+-rw------- 1 u0_a209 u0_a209_cache 0 2026-12-26 09:56 part03
+## sha256 of every file in cache/pack
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  /data/data/com.instinct.mushaf/cache/pack/pack.zip
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  /data/data/com.instinct.mushaf/cache/pack/part00
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  /data/data/com.instinct.mushaf/cache/pack/part01
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  /data/data/com.instinct.mushaf/cache/pack/part02
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  /data/data/com.instinct.mushaf/cache/pack/part03
+## expected part size from the apk: 22895036 bytes each
+## sha256 of anything the app wrote (.bin/.pack/.zip, depth 1-2)
+installed apk: /data/app/~~fUBVL3R_se6eeFA1oundlQ==/com.instinct.mushaf-ja3iVLsqyro20YySqf2r3Q==/base.apk
+could not pull the installed apk

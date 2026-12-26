@@ -1,0 +1,42 @@
+--------- beginning of main
+12-26 09:56:56.861  2165  2165 I instinct.mushaf: Using CollectorTypeCMC GC.
+12-26 09:56:56.863  2165  2165 W instinct.mushaf: Unexpected CPU variant for x86: x86_64.
+12-26 09:56:56.863  2165  2165 W instinct.mushaf: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, default
+12-26 09:56:56.864  2165  2165 E instinct.mushaf: Not starting debugger since process cannot load the jdwp agent.
+12-26 09:56:56.865  2165  2165 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-26 09:56:56.929  2165  2165 W ziparchive: Unable to open '/data/app/~~fUBVL3R_se6eeFA1oundlQ==/com.instinct.mushaf-ja3iVLsqyro20YySqf2r3Q==/base.dm': No such file or directory
+12-26 09:56:56.930  2165  2165 W ziparchive: Unable to open '/data/app/~~fUBVL3R_se6eeFA1oundlQ==/com.instinct.mushaf-ja3iVLsqyro20YySqf2r3Q==/base.dm': No such file or directory
+12-26 09:56:57.304  2165  2165 D nativeloader: Configuring clns-7 for other apk /data/app/~~fUBVL3R_se6eeFA1oundlQ==/com.instinct.mushaf-ja3iVLsqyro20YySqf2r3Q==/base.apk. target_sdk_version=33, uses_libraries=, library_path=/data/app/~~fUBVL3R_se6eeFA1oundlQ==/com.instinct.mushaf-ja3iVLsqyro20YySqf2r3Q==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.instinct.mushaf
+12-26 09:56:57.324  2165  2165 V GraphicsEnvironment: Currently set values for:
+12-26 09:56:57.324  2165  2165 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+12-26 09:56:57.324  2165  2165 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+12-26 09:56:57.324  2165  2165 V GraphicsEnvironment: Global.Settings values are invalid: number of packages: 0, number of values: 0
+12-26 09:56:57.324  2165  2165 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+12-26 09:56:57.522  2165  2165 D AppCompatDelegate: Checking for metadata for AppLocalesMetadataHolderService : Service not found
+12-26 09:56:57.585  2165  2165 D CompatChangeReporter: Compat change id reported: 210923482; UID 10209; state: ENABLED
+12-26 09:56:57.718  2165  2165 W HWUI    : Unknown dataspace 0
+12-26 09:56:57.812  2165  2203 I EGL_emulation: Opening libGLESv1_CM_emulation.so
+12-26 09:56:57.812  2165  2203 I EGL_emulation: Opening libGLESv2_emulation.so
+12-26 09:56:57.836  2165  2203 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-26 09:56:57.839  2165  2165 W RecyclerView: No adapter attached; skipping layout
+12-26 09:56:57.871  2165  2203 I Gralloc4: mapper 4.x is not supported
+12-26 09:56:58.532  2165  2165 I Choreographer: Skipped 41 frames!  The application may be doing too much work on its main thread.
+12-26 09:56:58.572  2165  2179 I HWUI    : Davey! duration=807ms; Flags=1, FrameTimelineVsyncId=2245, IntendedVsync=42396056703, Vsync=42396056703, InputEventId=0, HandleInputStart=42405258245, AnimationStart=42405258736, PerformTraversalsStart=42405258916, DrawStart=42569100871, FrameDeadline=42412723369, FrameInterval=42405255820, FrameStartTime=16666666, SyncQueued=42571519113, SyncStart=42572659550, IssueDrawCommandsStart=42574305301, SwapBuffers=43021502230, FrameCompleted=43204844946, DequeueBufferDuration=2655, QueueBufferDuration=358548, GpuCompleted=43204782349, SwapBuffersCompleted=43204844946, DisplayPresentTime=72904454231359566, CommandSubmissionCompleted=43021502230, 
+12-26 09:56:58.585  2165  2273 I HWUI    : Davey! duration=725ms; Flags=0, FrameTimelineVsyncId=2333, IntendedVsync=42512723365, Vsync=43196056671, InputEventId=0, HandleInputStart=43205594805, AnimationStart=43205595316, PerformTraversalsStart=43205706824, DrawStart=43205726982, FrameDeadline=43229390003, FrameInterval=43205477055, FrameStartTime=16666666, SyncQueued=43206086352, SyncStart=43211102721, IssueDrawCommandsStart=43211169325, SwapBuffers=43213943561, FrameCompleted=43243084921, DequeueBufferDuration=2294, QueueBufferDuration=110537, GpuCompleted=43242960779, SwapBuffersCompleted=43243084921, DisplayPresentTime=144115222452437076, CommandSubmissionCompleted=43213943561, 
+12-26 09:56:58.783  2165  2277 I MUSHAFPACK: asset:pack/part1.bin
+12-26 09:56:58.783  2165  2277 I MUSHAFPACK: copy asset: pack/part1.bin
+12-26 09:56:58.783  2165  2277 I MUSHAFPACK: stream available: 22895036
+12-26 09:56:58.784  2165  2277 I MUSHAFPACK: copied pack/part1.bin -> 0 bytes
+12-26 09:56:58.784  2165  2277 I MUSHAFPACK: asset:pack/part2.bin
+12-26 09:56:58.784  2165  2277 I MUSHAFPACK: copy asset: pack/part2.bin
+12-26 09:56:58.784  2165  2277 I MUSHAFPACK: stream available: 22895036
+12-26 09:56:58.785  2165  2277 I MUSHAFPACK: copied pack/part2.bin -> 0 bytes
+12-26 09:56:58.785  2165  2277 I MUSHAFPACK: asset:pack/part3.bin
+12-26 09:56:58.785  2165  2277 I MUSHAFPACK: copy asset: pack/part3.bin
+12-26 09:56:58.785  2165  2277 I MUSHAFPACK: stream available: 22895036
+12-26 09:56:58.786  2165  2277 I MUSHAFPACK: copied pack/part3.bin -> 0 bytes
+12-26 09:56:58.786  2165  2277 I MUSHAFPACK: asset:pack/part4.bin
+12-26 09:56:58.786  2165  2277 I MUSHAFPACK: copy asset: pack/part4.bin
+12-26 09:56:58.892  2165  2277 I MUSHAFPACK: stream available: 22895036
+12-26 09:56:58.899  2165  2277 I MUSHAFPACK: copied pack/part4.bin -> 0 bytes
+12-26 09:57:00.954  2165  2203 D EGL_emulation: app_time_stats: avg=253.77ms min=13.94ms max=1456.29ms count=9
