@@ -1,0 +1,16 @@
+## files under the app data dir (depth 3)
+/data/data/com.instinct.mushaf/cache/pack/part00
+/data/data/com.instinct.mushaf/cache/pack/part01
+/data/data/com.instinct.mushaf/cache/pack/part02
+/data/data/com.instinct.mushaf/cache/pack/part03
+/data/data/com.instinct.mushaf/cache/pack/pack.zip
+/data/data/com.instinct.mushaf/shared_prefs/mushaf_prefs.xml
+## page image count (p*.webp)
+0
+## du + ls of files dir
+8.0K	/data/data/com.instinct.mushaf/files
+total 0
+## sha256 of anything the app wrote (.bin/.pack/.zip, depth 1-2)
+installed apk: /data/app/~~diK4AxXu6OqHy2veqLgApg==/com.instinct.mushaf-dwChD-idRMrpxAMPZpPeuw==/base.apk
+-rw-r--r-- 1 runner runner 91580144 Dec 26 09:29 /tmp/pack.bin
+7c496709439899eba42f0acfa9dafd38666c76f6a3d7ed632809af56e2422f59  /tmp/pack.bin
