@@ -1,0 +1,78 @@
+# emu-ci — مسار واحد: إمولاتور أندرويد ← تثبيت APK ← فتح التطبيق ← لقطة شاشة PNG
+
+مشروع بنية تحتية، مش تطبيق. أي تطبيق (المصحف، matube، غيره) بيتحقق بنفس المسار ده.
+
+## ليه GitHub Actions ومش إمولاتور محلي
+
+البيئة اللي بنشتغل فيها ملهاش `/dev/kvm` (ولا vmx/svm في المعالج)، و١ CPU و١–٢ جيجا رام.
+إمولاتور أندرويد على qemu من غير KVM على الجهاز ده مش عملي (إقلاع ٣٠–٦٠ دقيقة على الأقل، وغالبًا OOM).
+الـrunners بتاعة `ubuntu-latest` على GitHub عندها `/dev/kvm` فعليًا — ده المسار الوحيد المجاني اللي بيشتغل.
+المستودع public فالدقايق مش محسوبة (المستودعات private خلّصت الـ٢٠٠٠ دقيقة في ٤ ديسمبر).
+
+## المسار الواحد (workflow واحد)
+
+`.github/workflows/emu-shot.yml`
+
+١. **KVM** — قاعدة udev بتفتح `/dev/kvm` (المطلوبة على runners).
+٢. **تنزيل الـAPK** من `apk_url`، مع تحقق SHA-256 لو اتبعت.
+٣. **التوقيع** — لو الـAPK موقّع بيتثبت زي ما هو. لو مش موقّع (زي builds المصحف اللي بتطلع من الـCI): `zipalign` + توقيع بمفتاح debug مولّد جوه الـrun. ده للإمولاتور بس، مش للنشر.
+٤. **استخراج الباكدج والاكتيفيتي** من المانيفست بـ`aapt2 dump badging` (أو من الـinputs).
+٥. **الإمولاتور**: api 33، x86_64، google_apis، pixel_5، رام ٣٠٧٢، `-gpu swiftshader_indirect -no-window -no-snapshot -noaudio -no-boot-anim`. كل نداء adb محدود بـ`timeout 20` (ما عدا install ٣٠٠ث)، وفيه poll للإقلاع بسقف ٩٠ poll × ٥ث = ٧.٥ دقيقة، وبعده يفشل بصوت عالي بدل ما يعلّق.
+٦. **install -r -g → am start -W → sleep → screencap -p** + `uiautomator dump` (نص الشاشة) + ٥٠٠ سطر logcat.
+٧. **فحص إن اللقطة فريم حقيقي**: `identify` بيطبع المقاس ومتوسط السطوع والانحراف المعياري وعدد الألوان؛ لو `sd < 0.02` (شاشة سودا/فاضية) الـrun بيفشل. "التست عدّى" مش دليل — الصورة هي الدليل.
+٨. **نشر اللقطات جوه المستودع** (`shots/`) — فبتتقرأ بـ`curl` عادي من غير أي توكن، وبتفضل موجودة بعد ما الـrun يخلص (الـartifacts بتتمسح بعد ٩٠ يوم وبتطلب تسجيل دخول).
+٩. طباعة `TOTAL_SECONDS` في الآخر.
+
+## إزاي تشغّله
+
+```bash
+T="$(cat /home/sandbox/.vault/github-token-agent-app-builds-30-days-repo-workflow-087399/password)"
+curl -sS -X POST -H "Authorization: Bearer $T" -H "Accept: application/vnd.github+json" \
+  https://api.github.com/repos/mahmmudbasha2014-boop/emu-ci/actions/workflows/emu-shot.yml/dispatches \
+  -d '{"ref":"main","inputs":{"apk_url":"https://…/app.apk","shot_name":"mushaf280","wait_seconds":"20"}}'
+```
+
+التوكن من الـvault: `GitHub token (agent app builds, 30 days, repo+workflow)` — بيتحوّل لملف بـ`tools vault write-file --key password --name "GitHub token (agent app builds, 30 days, repo+workflow)" --return-channel app_chat`.
+
+### الـinputs
+
+| input | required | معناه |
+|---|---|---|
+| `apk_url` | أيوه | لينك مباشر للـAPK (لازم يفتح من غير كوكيز) |
+| `apk_sha256` | لا | لو اتبعت، الـrun بيفشل لو الملف مختلف |
+| `package` | لا | اسم الباكدج، فاضي = يتقرأ من المانيفست |
+| `activity` | لا | الاكتيفيتي، فاضي = يتقرأ من المانيفست |
+| `wait_seconds` | لا | ثواني انتظار بعد الفتح قبل اللقطة (افتراضي ١٢) |
+| `shot_name` | لا | اسم الـrun، بيدخل في أسماء الملفات |
+
+### الـoutputs
+
+- `shots/<shot_name>-<run_id>-01_launch.png` — اللقطة
+- `shots/<shot_name>-<run_id>-ui.xml` — شجرة الواجهة (نص الشاشة الحقيقي)
+- `shots/<shot_name>-<run_id>-logcat.txt` — ٥٠٠ سطر لوج
+- الـraw: `https://raw.githubusercontent.com/mahmmudbasha2014-boop/emu-ci/main/shots/<file>`
+- artifact بنفس الاسم على صفحة الـrun
+
+## الأرقام المقاسة
+
+(بتتحدث بعد كل run — آخر تحديث ٢٦ ديسمبر ٢٠٢٦)
+
+| run | التطبيق | من الدوسبة للإقلاع | الإجمالي | النتيجة |
+|---|---|---|---|---|
+| — | — | — | — | — |
+
+## العقبات اللي اتحلت (متكررة، متشيلهاش)
+
+1. **KVM مش مفتوح** → قاعدة udev + `udevadm trigger` قبل خطوة الإمولاتور.
+2. **`/dev/kvm` مش موجود أصلًا** → مفيش إمولاتور محلي في البيئة دي؛ الحل هو runner بـKVM.
+3. **AVD في مسار غير افتراضي** (`.config/.android/avd`) → المسار ده بيكسر `android-emulator-runner`. الإعداد هنا مابيلمس مسار الـAVD، وبيتعامل معاه الـaction نفسه.
+4. **خطوة الإقلاع بتعلّق** → كل نداء adb بـ`timeout 20`، poll بسقف ٧.٥ دقيقة، `timeout-minutes: 30` على الـjob.
+5. **APK غير موقّع مش بيتثبت** → `zipalign` + توقيع debug جوه الـCI.
+6. **لقطة سودا بتعدّي على أنها نجاح** → فحص الانحراف المعياري، وفشل صريح لو الشاشة فاضية.
+7. **`: ` جوه اسم الـstep بيكسر YAML** → أي اسم فيه نقطتين لازم يتكتب بين علامات تنصيص.
+
+## الحدود — اللي المسار ده مابيثبتوش
+
+- لقطة واحدة بتثبت إن التطبيق **فتح ورسم**. مابتثبتش سلاسة الفيديو، ولا الـpinch-zoom، ولا إشعارات MIUI على شاشة القفل، ولا سلوك على جهاز حقيقي.
+- مفيش تفاعل (taps) في النسخة دي — لقطة بعد الفتح بس. التفاعل بيتضاف كسكربت جوه الـ`script:` لما نحتاجه.
+- المستودع public، فاللقطات اللي بتتنشر فيه مكشوفة. مفيش داتا شخصية في لقطات التطبيقات، بس خد بالك قبل ما ترفع لقطة فيها محتوى خاص.
