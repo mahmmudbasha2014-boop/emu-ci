@@ -1,0 +1,516 @@
+--------- beginning of main
+12-26 10:05:55.322  3293  3426 D dasx    : Starting download: https://www.gstatic.com/messages/smarts/nudge/nudge_question_classifier_v2.tflite_1639164115205
+12-26 10:05:55.322  3293  3426 V dasx    : Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/nudge/nudge_question_classifier_v2.tflite_1639164115205)
+12-26 10:05:55.324  3293  3397 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516133
+12-26 10:05:55.324  3293  3403 D dasx    : Starting download: https://www.gstatic.com/messages/smarts/nudge/templater_configs_lingua_nudge.pb_1629476577421
+12-26 10:05:55.324  3293  3403 V dasx    : Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/nudge/templater_configs_lingua_nudge.pb_1629476577421)
+12-26 10:05:55.336  3293  3426 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516144
+12-26 10:05:55.562   360   399 I netd    : tetherGetStats() -> {[]} <0.64ms>
+12-26 10:05:55.570   360   399 I netd    : bandwidthSetGlobalAlert(2097152) <0.09ms>
+12-26 10:05:55.634  3293  3397 D dasx    : Starting download: https://www.gstatic.com/messages/smarts/nudge/nudge_model_based_provider_config_09_threshold.pb_1646328111753
+12-26 10:05:55.634  3293  3397 V dasx    : Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/nudge/nudge_model_based_provider_config_09_threshold.pb_1646328111753)
+12-26 10:05:55.649  3293  3397 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516146
+12-26 10:05:55.650  3293  3426 D dasx    : Starting download: https://www.gstatic.com/messages/smarts/nudge/nudge_model_based_provider_config_12_threshold.pb_1646327751669
+12-26 10:05:55.650  3293  3426 V dasx    : Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/nudge/nudge_model_based_provider_config_12_threshold.pb_1646327751669)
+12-26 10:05:55.661  3293  3426 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516147
+12-26 10:05:55.662  3293  3397 D dasx    : Starting download: https://www.gstatic.com/messages/smarts/nudge/nudge_model_based_provider_config_15_threshold.pb_1646327339502
+12-26 10:05:55.662  3293  3397 V dasx    : Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/nudge/nudge_model_based_provider_config_15_threshold.pb_1646327339502)
+12-26 10:05:55.673  3293  3397 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516148
+12-26 10:05:55.674  3293  3426 D dasx    : Starting download: https://www.gstatic.com/messages/smarts/smart_actions_ml_models/loc_spam_no_assistant_04162019_lt_065.pb_1568226528414
+12-26 10:05:55.674  3293  3426 V dasx    : Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_ml_models/loc_spam_no_assistant_04162019_lt_065.pb_1568226528414)
+12-26 10:05:55.684  3293  3426 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279515709_37cd062bf1aa62b44f60207f053c6e6599dcdbe3
+12-26 10:05:55.685  3293  3397 D dasx    : Starting download: https://www.gstatic.com/messages/smarts/smart_actions_ml_models/loc_spam_and_assistant_04162019.pb_1568226528414
+12-26 10:05:55.685  3293  3397 V dasx    : Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_ml_models/loc_spam_and_assistant_04162019.pb_1568226528414)
+12-26 10:05:55.689   558  1220 D WifiNl80211Manager: Scan result ready event
+12-26 10:05:55.689   558  1220 D WifiNative: Scan result ready event
+12-26 10:05:55.691   558   829 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+12-26 10:05:55.695  3293  3397 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279515710_4f39c3014cba6e6046af596744453aeb5700c2e5
+12-26 10:05:55.697  3293  3426 D dasx    : Starting download: https://www.gstatic.com/messages/smarts/smart_actions_ml_models/multi_task_model_based_providers_config.pb_1568226528414
+12-26 10:05:55.697  3293  3426 V dasx    : Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_ml_models/multi_task_model_based_providers_config.pb_1568226528414)
+12-26 10:05:55.708  3293  3426 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279515711_8506a26cc08fb71a3c15905e2b85e8d80d140fca
+12-26 10:05:55.708  3293  3397 D dasx    : Starting download: https://www.gstatic.com/messages/smarts/smart_actions_ml_models/loc_spam_no_assistant_04162019_lt_055.pb_1568226528414
+12-26 10:05:55.708  3293  3397 V dasx    : Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_ml_models/loc_spam_no_assistant_04162019_lt_055.pb_1568226528414)
+12-26 10:05:55.719  3293  3397 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279515712_3fbcea1a6838dc9dc8c3d72dee0761133c6047a0
+12-26 10:05:55.721  3293  3426 D dasx    : Starting download: https://www.gstatic.com/messages/smarts/smart_actions_ml_models/loc_spam_no_assistant_04162019_lt_085.pb_1568226528414
+12-26 10:05:55.721  3293  3426 V dasx    : Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_ml_models/loc_spam_no_assistant_04162019_lt_085.pb_1568226528414)
+12-26 10:05:55.732  3293  3426 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279515713_e53374c841b45c1f086170c4ed65a50733530d2c
+12-26 10:05:55.733  3293  3397 D dasx    : Starting download: https://www.gstatic.com/messages/smarts/smart_actions_ml_models/loc_spam_no_assistant_04162019_lt_075.pb_1568226528414
+12-26 10:05:55.733  3293  3397 V dasx    : Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_ml_models/loc_spam_no_assistant_04162019_lt_075.pb_1568226528414)
+12-26 10:05:55.743  3293  3397 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279515714_2bc5fa3d3ff184fc294e4c5b64d3ab7e031d37a3
+12-26 10:05:55.744  3293  3426 D dasx    : Starting download: https://www.gstatic.com/messages/smarts/smart_actions_ml_models/loc_spam_no_assistant_04162019_lt_030.pb_1568226528414
+12-26 10:05:55.744  3293  3426 V dasx    : Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_ml_models/loc_spam_no_assistant_04162019_lt_030.pb_1568226528414)
+12-26 10:05:55.755  3293  3426 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279515715_424adaefc76e4d31f3dd8baf45e30d8d39141bd1
+12-26 10:05:55.755  3293  3397 D dasx    : Starting download: https://www.gstatic.com/messages/smarts/smart_actions_ml_models/loc_spam_no_assistant_04162019_lt_020.pb_1568226528414
+12-26 10:05:55.755  3293  3397 V dasx    : Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_ml_models/loc_spam_no_assistant_04162019_lt_020.pb_1568226528414)
+12-26 10:05:55.972  3293  3397 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279515716_21f9a300c2499b5ce56c9de73b2b8a6f55f5323b
+12-26 10:05:55.973  3293  3426 D dasx    : Starting download: https://www.gstatic.com/messages/smarts/smart_actions_ml_models/loc_spam_no_assistant_04162019_lt_035.pb_1568226528414
+12-26 10:05:55.973  3293  3426 V dasx    : Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_ml_models/loc_spam_no_assistant_04162019_lt_035.pb_1568226528414)
+12-26 10:05:55.984  3293  3426 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279515717_7ca0e6ec6260790858496a6f6fcb76e1fb5f40c7
+12-26 10:05:55.985  3293  3397 D dasx    : Starting download: https://www.gstatic.com/messages/smarts/smart_actions_ml_models/loc_spam_no_assistant_04162019_lt_040.pb_1568226528414
+12-26 10:05:55.985  3293  3397 V dasx    : Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_ml_models/loc_spam_no_assistant_04162019_lt_040.pb_1568226528414)
+12-26 10:05:55.997  3293  3397 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279515718_502de87de8c49c3f9770ad8672e068836a89734a
+12-26 10:05:55.999  3293  3426 D dasx    : Starting download: https://www.gstatic.com/messages/smarts/smart_actions_ml_models/loc_spam_no_assistant_04162019_lt_050.pb_1568226528414
+12-26 10:05:55.999  3293  3426 V dasx    : Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_ml_models/loc_spam_no_assistant_04162019_lt_050.pb_1568226528414)
+12-26 10:05:56.010  3293  3426 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279515719_a11c4b87038997e3d8e1ed51ecaa7fd29f2a720b
+12-26 10:05:56.011  3293  3397 D dasx    : Starting download: https://www.gstatic.com/messages/smarts/smart_actions_ml_models/loc_spam_no_assistant_04162019_lt_095.pb_1568226528414
+12-26 10:05:56.011  3293  3397 V dasx    : Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_ml_models/loc_spam_no_assistant_04162019_lt_095.pb_1568226528414)
+12-26 10:05:56.021  3293  3397 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279515720_83b734fff8de8314e9cb42aaafc0e86cbd9311fb
+12-26 10:05:56.022  3293  3426 D dasx    : Starting download: https://www.gstatic.com/messages/smarts/smart_actions_ml_models/sr_loc_spam_and_no_assistant_04162019.pb_1568226528414
+12-26 10:05:56.022  3293  3426 V dasx    : Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_ml_models/sr_loc_spam_and_no_assistant_04162019.pb_1568226528414)
+12-26 10:05:56.032  3293  3426 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279515721_32270e7178ebdcd23a26a8e6bd0002c4bb49fb9e
+12-26 10:05:56.033  3293  3397 D dasx    : Starting download: https://www.gstatic.com/messages/smarts/smart_actions_ml_models/loc_spam_no_assistant_04162019_lt_025.pb_1568226528414
+12-26 10:05:56.033  3293  3397 V dasx    : Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_ml_models/loc_spam_no_assistant_04162019_lt_025.pb_1568226528414)
+12-26 10:05:56.043  3293  3397 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279515722_764202f4da92607d1c787a26ff73f85183e91de5
+12-26 10:05:56.045  3293  3426 D dasx    : Starting download: https://www.gstatic.com/messages/smarts/smart_actions_sensitive_classifier_models/en_sensitive_model_pqrnn_hobbes.tflite_1702409662028
+12-26 10:05:56.045  3293  3426 V dasx    : Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_sensitive_classifier_models/en_sensitive_model_pqrnn_hobbes.tflite_1702409662028)
+12-26 10:05:56.057  3293  3426 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516118_ef19544e2a82e0c8ad974e5440a5f4586d8b26e1
+12-26 10:05:56.118  3293  3397 D dasx    : Starting download: https://www.gstatic.com/messages/smarts/smart_actions_sensitive_classifier_models/sgnn.w31c31.tflite_20211012
+12-26 10:05:56.118  3293  3397 V dasx    : Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/smart_actions_sensitive_classifier_models/sgnn.w31c31.tflite_20211012)
+12-26 10:05:56.233  3293  3397 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516119
+12-26 10:05:56.271  3293  3426 D dasx    : Starting download: https://edgedl.me.gvt1.com/edgedl/mdi-serving/aicore-models/2991/07e653ddb7b51845cb126ee702819f5fefd9e9cb
+12-26 10:05:56.271  3293  3426 V dasx    : Is http uri, downloading (uri: https://edgedl.me.gvt1.com/edgedl/mdi-serving/aicore-models/2991/07e653ddb7b51845cb126ee702819f5fefd9e9cb)
+12-26 10:05:56.272   360  4169 I resolv  : GetAddrInfoHandler::run: {100 786532 100 983140 10134 0}
+12-26 10:05:56.272   360  4171 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-26 10:05:56.272   360  4170 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-26 10:05:56.276   360  4170 I resolv  : res_nsend: used send_dg 64 terrno: 0
+12-26 10:05:56.276   360  4170 I resolv  : doQuery: rcode=0, ancount=1, return value=64
+12-26 10:05:56.276   360  4171 I resolv  : res_nsend: used send_dg 52 terrno: 0
+12-26 10:05:56.277   360  4171 I resolv  : doQuery: rcode=0, ancount=1, return value=52
+12-26 10:05:56.277  3293  3816 D TrafficStats: tagSocket(154) with statsTag=0xffffffff, statsUid=-1
+12-26 10:05:56.397   558   836 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-26 10:05:56.398   558   836 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-26 10:05:56.398   558   836 D InetDiagMessage: Destroyed live tcp sockets for uids={10204} in 1ms
+12-26 10:05:56.398   558   836 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-26 10:05:56.398   558   836 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-26 10:05:56.398   558   836 D InetDiagMessage: Destroyed live tcp sockets for uids={20204} in 1ms
+12-26 10:05:56.800  3293  3426 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516120
+12-26 10:05:56.993  1412  1412 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.findmydevice.spot.service.locationreport.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsApiService }
+12-26 10:05:57.048  3293  3397 D dasx    : Starting download: https://www.gstatic.com/messages/smarts/supersort_us_grammars/Transportation_android.far_1635875924798
+12-26 10:05:57.048  3293  3397 V dasx    : Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/supersort_us_grammars/Transportation_android.far_1635875924798)
+12-26 10:05:57.060  3293  3397 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516135
+12-26 10:05:57.063  3293  3426 D dasx    : Starting download: https://www.gstatic.com/messages/smarts/supersort_us_grammars/Promo_android.far_1635875924798
+12-26 10:05:57.063  3293  3426 V dasx    : Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/supersort_us_grammars/Promo_android.far_1635875924798)
+12-26 10:05:57.256  3293  3426 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516136
+12-26 10:05:57.268  3293  3397 D dasx    : Starting download: https://www.gstatic.com/messages/smarts/supersort_us_grammars/Delivery_android.far_1635875924798
+12-26 10:05:57.268  3293  3397 V dasx    : Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/supersort_us_grammars/Delivery_android.far_1635875924798)
+12-26 10:05:57.280  3293  3397 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516137
+12-26 10:05:57.285  3293  3426 D dasx    : Starting download: https://www.gstatic.com/messages/smarts/supersort_us_grammars/model_based_provider_configs_pumpkin_supersort.pb_1635875924798
+12-26 10:05:57.285  3293  3426 V dasx    : Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/supersort_us_grammars/model_based_provider_configs_pumpkin_supersort.pb_1635875924798)
+12-26 10:05:57.297  3293  3426 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516138
+12-26 10:05:57.299  3293  3397 D dasx    : Starting download: https://www.gstatic.com/messages/smarts/supersort_us_grammars/Bill_android.far_1635875924798
+12-26 10:05:57.299  3293  3397 V dasx    : Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/supersort_us_grammars/Bill_android.far_1635875924798)
+12-26 10:05:57.310  3293  3397 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516139
+12-26 10:05:57.315  3293  3426 D dasx    : Starting download: https://www.gstatic.com/messages/smarts/supersort_us_grammars/Debit_android.far_1635875924798
+12-26 10:05:57.315  3293  3426 V dasx    : Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/supersort_us_grammars/Debit_android.far_1635875924798)
+12-26 10:05:57.325  3293  3426 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516140
+12-26 10:05:57.340  3293  3397 D dasx    : Starting download: https://www.gstatic.com/messages/smarts/supersort_us_grammars/supersort_templates.pb_1635960903894
+12-26 10:05:57.340  3293  3397 V dasx    : Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/supersort_us_grammars/supersort_templates.pb_1635960903894)
+12-26 10:05:57.350  3293  3397 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516141
+12-26 10:05:57.351  3293  3426 D dasx    : Starting download: https://www.gstatic.com/messages/smarts/supersort_us_grammars/Credit_android.far_1635875924798
+12-26 10:05:57.351  3293  3426 V dasx    : Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/supersort_us_grammars/Credit_android.far_1635875924798)
+12-26 10:05:57.363  3293  3426 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516142
+12-26 10:05:57.367  3293  3397 D dasx    : Starting download: https://www.gstatic.com/messages/smarts/supersort_us_grammars/pumpkin_model_config_supersort.pb_1635875924798
+12-26 10:05:57.367  3293  3397 V dasx    : Is http uri, downloading (uri: https://www.gstatic.com/messages/smarts/supersort_us_grammars/pumpkin_model_config_supersort.pb_1635875924798)
+12-26 10:05:57.378  3293  3397 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516143
+12-26 10:05:57.379  3293  3426 D dasx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f600/lottie.json
+12-26 10:05:57.379  3293  3426 V dasx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f600/lottie.json)
+12-26 10:05:57.380   360  4172 I resolv  : GetAddrInfoHandler::run: {100 786532 100 983140 10134 0}
+12-26 10:05:57.380   360  4173 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-26 10:05:57.380   360  4174 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-26 10:05:57.380   360  4174 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7d29fda16750
+12-26 10:05:57.380   360  4174 I resolv  : doQuery: rcode=0, ancount=1, return value=51
+12-26 10:05:57.384   360  4173 I resolv  : res_nsend: used send_dg 63 terrno: 0
+12-26 10:05:57.384   360  4173 I resolv  : doQuery: rcode=0, ancount=1, return value=63
+12-26 10:05:57.384  3293  3816 D TrafficStats: tagSocket(169) with statsTag=0xffffffff, statsUid=-1
+12-26 10:05:57.537  4177  4177 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-26 10:05:57.537  4177  4177 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-26 10:05:57.550   150   150 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-26 10:05:57.551  4177  4178 I Gralloc4: mapper 4.x is not supported
+--------- beginning of kernel
+12-26 10:05:57.719     0     0 I servicemanager: Caller(pid=4177,uid=2000,sid=u:r:shell:s0) Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest. No alternative instances declared in VINTF.
+12-26 10:05:57.798   360   399 I netd    : tetherGetStats() -> {[]} <0.48ms>
+12-26 10:05:57.841  3293  3403 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516145_72a57f00105702f2d9d0e4080300adc41f0c2d71
+12-26 10:05:57.845  3293  3397 D dasx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f603/lottie.json
+12-26 10:05:57.845  3293  3397 V dasx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f603/lottie.json)
+12-26 10:05:57.858  3293  3426 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516158
+12-26 10:05:57.859  3293  3397 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516159
+12-26 10:05:57.863  3293  3403 D dasx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f604/lottie.json
+12-26 10:05:57.863  3293  3403 V dasx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f604/lottie.json)
+12-26 10:05:57.873  3293  3426 D dasx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f601/lottie.json
+12-26 10:05:57.873  3293  3426 V dasx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f601/lottie.json)
+12-26 10:05:57.887  4179  4179 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-26 10:05:57.903  4179  4179 I AndroidRuntime: Using default boot image
+12-26 10:05:57.903  4179  4179 I AndroidRuntime: Leaving lock profiling enabled
+12-26 10:05:57.907  4179  4179 I app_process: Core platform API reporting enabled, enforcing=false
+12-26 10:05:57.907  4179  4179 I app_process: Using CollectorTypeCMC GC.
+12-26 10:05:57.910   360   399 I netd    : tetherGetStats() -> {[]} <0.45ms>
+12-26 10:05:57.913   360   399 I netd    : bandwidthSetGlobalAlert(2097152) <0.11ms>
+12-26 10:05:57.915   360   399 I netd    : bandwidthRemoveInterfaceQuota(eth0) <0.43ms>
+12-26 10:05:57.915   360   360 I netd    : bandwidthSetInterfaceQuota(eth0, 9223372036854775807) <0.29ms>
+12-26 10:05:58.031  4179  4179 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-26 10:05:58.053  4179  4179 D nativeloader: Load libicu_jni.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+12-26 10:05:58.053  4179  4179 D app_process: u_setTimeZoneFilesDirectory("/apex/com.android.tzdata/etc/tz/versioned/8/icu") succeeded. 
+12-26 10:05:58.053  4179  4179 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt75l.dat
+12-26 10:05:58.056  4179  4179 D nativeloader: Load libjavacore.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+12-26 10:05:58.058  4179  4179 D nativeloader: Load libopenjdk.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+12-26 10:05:58.059  4179  4179 W app_process: Unexpected CPU variant for x86: x86_64.
+12-26 10:05:58.059  4179  4179 W app_process: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, default
+12-26 10:05:58.063  4179  4179 W app_process: ClassLoaderContext shared library size mismatch. Expected=2, found=0 (PCL[]{PCL[/system/framework/android.test.base.jar*724373495]#PCL[/system/framework/android.test.mock.jar*1452759902]} | PCL[])
+12-26 10:05:58.065  4179  4179 W app_process: ClassLoaderContext classpath size mismatch. expected=0, found=1 (PCL[]{PCL[/system/framework/android.test.runner.jar*2496447986]#PCL[/system/framework/android.test.base.jar*724373495]} | PCL[/system/framework/android.test.runner.jar*2496447986])
+12-26 10:05:58.077  3293  3403 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516160
+12-26 10:05:58.079  3293  3426 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516161
+12-26 10:05:58.083  3293  3397 D dasx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f606/lottie.json
+12-26 10:05:58.083  3293  3397 V dasx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f606/lottie.json)
+12-26 10:05:58.089  3293  3403 D dasx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f605/lottie.json
+12-26 10:05:58.089  3293  3403 V dasx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f605/lottie.json)
+12-26 10:05:58.093  3293  3397 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516162
+12-26 10:05:58.093  4179  4179 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-26 10:05:58.094  4179  4179 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-26 10:05:58.096  3293  3426 D dasx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f602/lottie.json
+12-26 10:05:58.096  3293  3426 V dasx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f602/lottie.json)
+12-26 10:05:58.097  4179  4179 D UiAutomationConnection: Created on user UserHandle{0}
+12-26 10:05:58.097  4179  4179 I UiAutomation: Initialized for user 0 on display 0
+12-26 10:05:58.097  4179  4179 W UiAutomation: Created with deprecatead constructor, assumes DEFAULT_DISPLAY
+12-26 10:05:58.098  3293  3403 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516163
+--------- beginning of system
+12-26 10:05:58.099   558  1788 D AccessibilityManagerService: changeCurrentUserForTestAutomationIfNeededLocked(0): ignoring because device doesn't support visible background users
+12-26 10:05:58.100   558  1788 I UiAutomationManager: Registering UiTestAutomationService (id=com.android.server.accessibility/UiAutomation, flags=0x0) when called by user 0
+12-26 10:05:58.102  3293  3397 D dasx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f923/lottie.json
+12-26 10:05:58.102  3293  3397 V dasx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f923/lottie.json)
+12-26 10:05:58.103   558  1788 W MagnificationConnectionManager: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+12-26 10:05:58.103  1424  3958 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+12-26 10:05:58.103  1424  1826 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-26 10:05:58.104  1424  1826 I AiAiEcho: EchoTargets: 
+12-26 10:05:58.104  1424  1826 I AiAiEcho: Filtered by AiAi flag check: 
+12-26 10:05:58.104  1424  1826 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-26 10:05:58.104  1424  1826 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-26 10:05:58.104  1424  1826 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-26 10:05:58.104  1424  1826 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-26 10:05:58.105  1424  1826 I AiAiEcho: EchoTargets: 
+12-26 10:05:58.105  1424  1826 I AiAiEcho: Filtered by AiAi flag check: 
+12-26 10:05:58.105  1424  1826 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-26 10:05:58.105  1424  1826 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-26 10:05:58.105  1424  1826 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-26 10:05:58.105   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+12-26 10:05:58.105   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+12-26 10:05:58.106   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+12-26 10:05:58.106  3293  3426 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516164
+12-26 10:05:58.107  1424  1826 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-26 10:05:58.108  1424  1826 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-26 10:05:58.108   914   914 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-26 10:05:58.116   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+12-26 10:05:58.117   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+12-26 10:05:58.117   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+12-26 10:05:58.117   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+12-26 10:05:58.117   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+12-26 10:05:58.117  4179  4192 V UiAutomation: Init UiAutomation@d967e9c[id=1, displayId=0, flags=0]
+12-26 10:05:58.117   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+12-26 10:05:58.118   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+12-26 10:05:58.118   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+12-26 10:05:58.118   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+12-26 10:05:58.119  3293  3397 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516165
+12-26 10:05:58.120   558   558 D BatterySaverPolicy: accessibility changed to true, updating policy.
+12-26 10:05:58.125  1619  1822 I A       : NGA disabled since it's running Panthera and at least one a11y feature is on.
+12-26 10:05:58.126  1619  1822 I A       : (REDACTED) Nga state changed to %s
+12-26 10:05:58.127  1619  1822 I A       : (REDACTED) isTngActive=%s
+12-26 10:05:58.131  1424  2033 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+12-26 10:05:58.131   558  1946 W MagnificationConnectionManager: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+12-26 10:05:58.134  1484  1972 I A       : (REDACTED) Nga on-device enabled based on TNG:MA active state: %b
+12-26 10:05:58.134  1484  1972 I A       : (REDACTED) Nga on-device enabled based on TNG:MA active state: %b
+12-26 10:05:58.135  1484  1972 I A       : Unsubscribed to apa or classic variant change.
+12-26 10:05:58.138  3293  3403 D dasx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f62d/lottie.json
+12-26 10:05:58.138  3293  3403 V dasx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f62d/lottie.json)
+12-26 10:05:58.139  3293  3426 D dasx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f609/lottie.json
+12-26 10:05:58.139  3293  3426 V dasx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f609/lottie.json)
+12-26 10:05:58.139   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+12-26 10:05:58.139   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+12-26 10:05:58.139   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+12-26 10:05:58.139   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+12-26 10:05:58.140   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+12-26 10:05:58.140   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+12-26 10:05:58.140   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+12-26 10:05:58.140   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+12-26 10:05:58.141  1424  1826 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-26 10:05:58.141  1424  1826 I AiAiEcho: EchoTargets: 
+12-26 10:05:58.141  1424  1826 I AiAiEcho: Filtered by AiAi flag check: 
+12-26 10:05:58.141  1424  1826 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-26 10:05:58.141  1424  1826 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-26 10:05:58.142  1424  1826 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-26 10:05:58.142  1424  1826 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-26 10:05:58.142  1424  1826 I AiAiEcho: EchoTargets: 
+12-26 10:05:58.142  1424  1826 I AiAiEcho: Filtered by AiAi flag check: 
+12-26 10:05:58.142  1424  1826 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-26 10:05:58.142  1424  1826 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-26 10:05:58.143  1424  1826 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-26 10:05:58.143  1424  1826 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-26 10:05:58.145  1424  1826 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-26 10:05:58.150   914   914 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-26 10:05:58.154  3293  3403 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516166
+12-26 10:05:58.154   925  1158 D AccessibilitySourceService: enabled a11y services count 0
+12-26 10:05:58.158   925  1158 D AccessibilitySourceService: a11y source sending 0 issue to sc
+12-26 10:05:58.159  3293  3426 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516167
+12-26 10:05:58.161  3293  3403 D dasx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f619/lottie.json
+12-26 10:05:58.161  3293  3403 V dasx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f619/lottie.json)
+12-26 10:05:58.163  3293  3397 D dasx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f617/lottie.json
+12-26 10:05:58.164   558  1788 D SafetySourceDataValidat: No cert check requested for package com.google.android.permissioncontroller
+12-26 10:05:58.164  3293  3397 V dasx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f617/lottie.json)
+12-26 10:05:58.170  3293  3403 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516169
+12-26 10:05:58.172  3293  3426 D dasx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f61a/lottie.json
+12-26 10:05:58.173  3293  3426 V dasx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f61a/lottie.json)
+12-26 10:05:58.176  3293  3397 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516168
+12-26 10:05:58.180  3293  3403 D dasx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f618/lottie.json
+12-26 10:05:58.180  3293  3403 V dasx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f618/lottie.json)
+12-26 10:05:58.190  3293  3426 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516170
+12-26 10:05:58.192  3293  3403 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516171
+12-26 10:05:58.196  3293  3397 D dasx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f970/lottie.json
+12-26 10:05:58.196  3293  3397 V dasx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f970/lottie.json)
+12-26 10:05:58.199  3293  3426 D dasx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f60d/lottie.json
+12-26 10:05:58.199  3293  3426 V dasx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f60d/lottie.json)
+12-26 10:05:58.205  3293  3397 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516172
+12-26 10:05:58.209  3293  3403 D dasx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f929/lottie.json
+12-26 10:05:58.209  3293  3403 V dasx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f929/lottie.json)
+12-26 10:05:58.218  3293  3426 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516173
+12-26 10:05:58.222  3293  3403 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516174
+12-26 10:05:58.225  3293  3397 D dasx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f973/lottie.json
+12-26 10:05:58.225  3293  3397 V dasx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f973/lottie.json)
+12-26 10:05:58.230  3293  3426 D dasx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1fae0/lottie.json
+12-26 10:05:58.230  3293  3426 V dasx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1fae0/lottie.json)
+12-26 10:05:58.243  3293  3397 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516175
+12-26 10:05:58.245  3293  3426 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516176
+12-26 10:05:58.247  3293  3403 D dasx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f643/lottie.json
+12-26 10:05:58.248  3293  3403 V dasx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f643/lottie.json)
+12-26 10:05:58.254  3293  3397 D dasx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f642/lottie.json
+12-26 10:05:58.254  3293  3397 V dasx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f642/lottie.json)
+12-26 10:05:58.279  3293  3403 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516177
+12-26 10:05:58.279  3293  3397 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516178
+12-26 10:05:58.281  3293  3426 D dasx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f972/lottie.json
+12-26 10:05:58.281  3293  3426 V dasx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f972/lottie.json)
+12-26 10:05:58.282  3293  3403 D dasx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f979/lottie.json
+12-26 10:05:58.282  3293  3403 V dasx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f979/lottie.json)
+12-26 10:05:58.491   558   591 W IPCThreadState: Sending oneway calls to frozen process.
+12-26 10:05:58.503  3293  3426 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516179
+12-26 10:05:58.503  3293  3403 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516180
+12-26 10:05:58.504  3293  3397 D dasx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f60a/lottie.json
+12-26 10:05:58.504  3293  3397 V dasx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f60a/lottie.json)
+12-26 10:05:58.508  3293  3426 D dasx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/263a_fe0f/lottie.json
+12-26 10:05:58.508  3293  3426 V dasx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/263a_fe0f/lottie.json)
+12-26 10:05:58.514  3293  3397 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516181
+12-26 10:05:58.515  3293  3403 D dasx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f60c/lottie.json
+12-26 10:05:58.515  3293  3403 V dasx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f60c/lottie.json)
+12-26 10:05:58.517  3293  3426 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516182
+12-26 10:05:58.519  3293  3397 D dasx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f60f/lottie.json
+12-26 10:05:58.519  3293  3397 V dasx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f60f/lottie.json)
+12-26 10:05:58.524  3293  3403 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516183
+12-26 10:05:58.526  3293  3426 D dasx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f924/lottie.json
+12-26 10:05:58.526  3293  3426 V dasx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f924/lottie.json)
+12-26 10:05:58.531  3293  3397 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516184
+12-26 10:05:58.534  3293  3403 D dasx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f60b/lottie.json
+12-26 10:05:58.534  3293  3403 V dasx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f60b/lottie.json)
+12-26 10:05:58.540  3293  3426 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516185
+12-26 10:05:58.541  3293  3397 D dasx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f61b/lottie.json
+12-26 10:05:58.541  3293  3397 V dasx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f61b/lottie.json)
+12-26 10:05:58.546  3293  3403 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516186
+12-26 10:05:58.548  3293  3426 D dasx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f61d/lottie.json
+12-26 10:05:58.548  3293  3426 V dasx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f61d/lottie.json)
+12-26 10:05:58.554  3293  3397 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516187
+12-26 10:05:58.556  3293  3403 D dasx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f61c/lottie.json
+12-26 10:05:58.556  3293  3403 V dasx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f61c/lottie.json)
+12-26 10:05:58.561  3293  3426 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516188
+12-26 10:05:58.563  3293  3397 D dasx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f92a/lottie.json
+12-26 10:05:58.563  3293  3397 V dasx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f92a/lottie.json)
+12-26 10:05:58.569  3293  3403 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516189
+12-26 10:05:58.571  3293  3426 D dasx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f974/lottie.json
+12-26 10:05:58.571  3293  3426 V dasx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f974/lottie.json)
+12-26 10:05:58.577  3293  3397 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516190
+12-26 10:05:58.579  3293  3403 D dasx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f614/lottie.json
+12-26 10:05:58.579  3293  3403 V dasx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f614/lottie.json)
+12-26 10:05:58.583  3293  3426 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516191
+12-26 10:05:58.586  3293  3397 D dasx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f97a/lottie.json
+12-26 10:05:58.586  3293  3397 V dasx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f97a/lottie.json)
+12-26 10:05:58.591  3293  3403 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516192
+12-26 10:05:58.592  3293  3426 D dasx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f62c/lottie.json
+12-26 10:05:58.592  3293  3426 V dasx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f62c/lottie.json)
+12-26 10:05:58.593   558   667 D ActivityManager: freezing 1619 com.google.android.googlequicksearchbox:search
+12-26 10:05:58.599  3293  3397 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516193
+12-26 10:05:58.601  3293  3403 D dasx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f611/lottie.json
+12-26 10:05:58.601  3293  3403 V dasx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f611/lottie.json)
+12-26 10:05:58.605  3293  3426 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516194
+12-26 10:05:58.613  3293  3397 D dasx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f610/lottie.json
+12-26 10:05:58.613  3293  3397 V dasx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f610/lottie.json)
+12-26 10:05:58.614  3293  3403 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516195
+12-26 10:05:58.616  3293  3426 D dasx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f636/lottie.json
+12-26 10:05:58.616  3293  3426 V dasx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f636/lottie.json)
+12-26 10:05:58.746  3293  3293 W JobService: onNetworkChanged() not implemented in androidx.work.impl.background.systemjob.SystemJobService. Must override in a subclass.
+12-26 10:05:58.747  3293  3293 W JobService: onNetworkChanged() not implemented in androidx.work.impl.background.systemjob.SystemJobService. Must override in a subclass.
+12-26 10:05:58.748   558   836 W IPCThreadState: Sending oneway calls to frozen process.
+12-26 10:05:58.749   558   836 W IPCThreadState: Sending oneway calls to frozen process.
+12-26 10:05:58.749   558   836 W IPCThreadState: Sending oneway calls to frozen process.
+12-26 10:05:58.753  1209  2176 I ChimeraSrvcProxy: NullBinder for android.net.action.RECOMMEND_NETWORKS triggering remote TransactionTooLargeException due to Service without Chimera impl
+12-26 10:05:58.753  1209  2176 W .gms.persistent: Large reply transaction of 1056768 bytes, interface descriptor , code 1
+12-26 10:05:58.753  1092  3916 V WifiPickerTracker: onWifiEntriesChanged: reason=0
+12-26 10:05:58.754  1092  3916 V WifiPickerTracker: Entry 1/1: [StandardWifiEntry][AndroidWifi][Connected][Level:4][Connected][Internet][Default][Primary][Saved]
+12-26 10:05:58.754  1092  3916 V WifiPickerTracker: MergedCarrierEntry: [MergedCarrierEntry][][][Level:-1][SubId:1]
+12-26 10:05:58.754  3558  3683 I BugleRcsEngine: handleMessage processing message:[NOTIFY_UPTIME_IGNORE_STATE_CHANGED] with [non-null]:RcsEngineImpl reference [CONTEXT log_prefix="RcsEngineImpl[DUAL_REG]:[106ee64d-cbb2]>Handler" thread_id=73 ]
+12-26 10:05:58.755  3558  3621 I BugleRcsEngine: Connected state: [1], networkType: [WIFI] [CONTEXT thread_id=62 ]
+12-26 10:05:58.759  3558  3683 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=73 ]
+12-26 10:05:58.835  3293  3397 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516196
+12-26 10:05:58.835  3293  3426 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516197
+12-26 10:05:58.837  3293  3403 D dasx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f636_200d_1f32b_fe0f/lottie.json
+12-26 10:05:58.837  3293  3403 V dasx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f636_200d_1f32b_fe0f/lottie.json)
+12-26 10:05:58.837  3293  3426 D dasx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1fae5/lottie.json
+12-26 10:05:58.837  3293  3426 V dasx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1fae5/lottie.json)
+12-26 10:05:58.846  3293  3426 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516199
+12-26 10:05:58.847  3293  3397 D dasx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f910/lottie.json
+12-26 10:05:58.848  3293  3397 V dasx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f910/lottie.json)
+12-26 10:05:58.848  3293  3403 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516198
+12-26 10:05:58.852  3293  3426 D dasx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1fae1/lottie.json
+12-26 10:05:58.852  3293  3426 V dasx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1fae1/lottie.json)
+12-26 10:05:58.859  3293  3397 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516200
+12-26 10:05:58.862  3293  3403 D dasx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f914/lottie.json
+12-26 10:05:58.862  3293  3403 V dasx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f914/lottie.json)
+12-26 10:05:58.865  3293  3426 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516201
+12-26 10:05:58.868  3293  3397 D dasx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f92b/lottie.json
+12-26 10:05:58.869  3293  3397 V dasx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f92b/lottie.json)
+12-26 10:05:58.872  3293  3403 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516202
+12-26 10:05:58.875  3293  3426 D dasx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1fae2/lottie.json
+12-26 10:05:58.875  3293  3426 V dasx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1fae2/lottie.json)
+12-26 10:05:58.881  3293  3397 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516203
+12-26 10:05:58.883  3293  3403 D dasx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f92d/lottie.json
+12-26 10:05:58.883  3293  3403 V dasx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f92d/lottie.json)
+12-26 10:05:58.889  3293  3426 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516204
+12-26 10:05:58.890  3293  3397 D dasx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f971/lottie.json
+12-26 10:05:58.890  3293  3397 V dasx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f971/lottie.json)
+12-26 10:05:58.896  3293  3403 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516205
+12-26 10:05:58.898  3293  3426 D dasx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f917/lottie.json
+12-26 10:05:58.898  3293  3426 V dasx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f917/lottie.json)
+12-26 10:05:58.904  3293  3397 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516206
+12-26 10:05:58.905  3293  3403 D dasx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1fae3/lottie.json
+12-26 10:05:58.905  3293  3403 V dasx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1fae3/lottie.json)
+12-26 10:05:58.910  3293  3426 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516207
+12-26 10:05:58.914  3293  3397 D dasx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f631/lottie.json
+12-26 10:05:58.914  3293  3397 V dasx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f631/lottie.json)
+12-26 10:05:58.918  3293  3403 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516208
+12-26 10:05:58.924  3293  3426 D dasx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f928/lottie.json
+12-26 10:05:58.924  3293  3426 V dasx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f928/lottie.json)
+12-26 10:05:58.927  3293  3397 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516209
+12-26 10:05:58.929  3293  3403 D dasx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f9d0/lottie.json
+12-26 10:05:58.929  3293  3403 V dasx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f9d0/lottie.json)
+12-26 10:05:58.933  3293  3426 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516210
+12-26 10:05:58.935  3293  3397 D dasx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f612/lottie.json
+12-26 10:05:58.936  3293  3397 V dasx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f612/lottie.json)
+12-26 10:05:58.940  3293  3403 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516211
+12-26 10:05:58.941  3293  3426 D dasx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f644/lottie.json
+12-26 10:05:58.941  3293  3426 V dasx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f644/lottie.json)
+12-26 10:05:58.949  3293  3397 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516212
+12-26 10:05:58.950  3293  3403 D dasx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f62e_200d_1f4a8/lottie.json
+12-26 10:05:58.950  3293  3403 V dasx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f62e_200d_1f4a8/lottie.json)
+12-26 10:05:58.956  3293  3426 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516213
+12-26 10:05:58.958  3293  3397 D dasx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f624/lottie.json
+12-26 10:05:58.958  3293  3397 V dasx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f624/lottie.json)
+12-26 10:05:58.963  3293  3403 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516214
+12-26 10:05:58.965  3293  3426 D dasx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f620/lottie.json
+12-26 10:05:58.965  3293  3426 V dasx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f620/lottie.json)
+12-26 10:05:58.974  3293  3397 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516215
+12-26 10:05:58.977  3293  3403 D dasx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f621/lottie.json
+12-26 10:05:58.977  3293  3403 V dasx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f621/lottie.json)
+12-26 10:05:58.982  3293  3426 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516216
+12-26 10:05:58.983  3293  3397 D dasx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f92c/lottie.json
+12-26 10:05:58.983  3293  3397 V dasx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f92c/lottie.json)
+12-26 10:05:58.989  3293  3403 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516217
+12-26 10:05:58.991  3293  3426 D dasx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f61e/lottie.json
+12-26 10:05:58.991  3293  3426 V dasx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f61e/lottie.json)
+12-26 10:05:58.996  3293  3397 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516218
+12-26 10:05:58.999  3293  3426 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516219
+12-26 10:05:59.002  3293  3403 D dasx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f613/lottie.json
+12-26 10:05:59.002  3293  3403 V dasx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f613/lottie.json)
+12-26 10:05:59.003  3293  3426 D dasx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f61f/lottie.json
+12-26 10:05:59.003  3293  3426 V dasx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f61f/lottie.json)
+12-26 10:05:59.012  3293  3403 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516220
+12-26 10:05:59.013  3293  3426 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516221
+12-26 10:05:59.014  3293  3397 D dasx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f625/lottie.json
+12-26 10:05:59.014  3293  3397 V dasx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f625/lottie.json)
+12-26 10:05:59.016  3293  3403 D dasx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f622/lottie.json
+12-26 10:05:59.016  3293  3403 V dasx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f622/lottie.json)
+12-26 10:05:59.141  1437  2185 W MediaProvider: isAppCloneUserPair for user 0: false
+12-26 10:05:59.148  4179  4179 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@16fc3; boundsInParent: Rect(0, 0 - 1080, 1582); boundsInScreen: Rect(0, 378 - 0, 1960); boundsInWindow: Rect(0, 378 - 0, 1960); packageName: com.instinct.mushaf; className: android.view.View; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; granularScrollingSupported: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-26 10:05:59.151  4179  4179 W AccessibilityNodeInfoDumper: Fetch time: 12ms
+12-26 10:05:59.153  1424  2033 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+12-26 10:05:59.153   558  1953 W MagnificationConnectionManager: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+12-26 10:05:59.153   558  1953 D AccessibilityManagerService: restoreCurrentUserForTestAutomationIfNeededLocked(): ignoring because device doesn't support visible background users
+12-26 10:05:59.153   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+12-26 10:05:59.153  1424  1826 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-26 10:05:59.153  1424  1826 I AiAiEcho: EchoTargets: 
+12-26 10:05:59.153  1424  1826 I AiAiEcho: Filtered by AiAi flag check: 
+12-26 10:05:59.153  1424  1826 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-26 10:05:59.153   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+12-26 10:05:59.153  1424  1826 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-26 10:05:59.154   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+12-26 10:05:59.154  1424  1826 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-26 10:05:59.154  1424  1826 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-26 10:05:59.154  1424  1826 I AiAiEcho: EchoTargets: 
+12-26 10:05:59.154  1424  1826 I AiAiEcho: Filtered by AiAi flag check: 
+12-26 10:05:59.154  1424  1826 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-26 10:05:59.155  1424  1826 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-26 10:05:59.155  1424  1826 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-26 10:05:59.155  1424  1826 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-26 10:05:59.155  1424  1826 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-26 10:05:59.155   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+12-26 10:05:59.155   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+12-26 10:05:59.155  4179  4179 D AndroidRuntime: Shutting down VM
+12-26 10:05:59.157   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+12-26 10:05:59.158   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+12-26 10:05:59.158   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+12-26 10:05:59.158   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+12-26 10:05:59.158   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+12-26 10:05:59.158   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+12-26 10:05:59.158   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+12-26 10:05:59.158   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+12-26 10:05:59.158   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+12-26 10:05:59.158   558   558 W IPCThreadState: Sending oneway calls to frozen process.
+12-26 10:05:59.158   558   558 D BatterySaverPolicy: accessibility changed to false, updating policy.
+12-26 10:05:59.162   914   914 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-26 10:05:59.169  1209  2614 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 122 [CONTEXT service_id=218 ]
+12-26 10:05:59.170  1209  2203 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 5 uptime_millis: 5 exec_start_elapsed_seconds: 122 [CONTEXT service_id=218 ]
+12-26 10:05:59.235  3293  3397 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516222
+12-26 10:05:59.236  3293  3403 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516223
+12-26 10:05:59.237  3293  3426 D dasx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/2639_fe0f/lottie.json
+12-26 10:05:59.237  3293  3426 V dasx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/2639_fe0f/lottie.json)
+12-26 10:05:59.239  3293  3397 D dasx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f641/lottie.json
+12-26 10:05:59.239  3293  3397 V dasx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f641/lottie.json)
+12-26 10:05:59.302  3293  3426 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516224
+12-26 10:05:59.303  3293  3397 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516225
+12-26 10:05:59.305  3293  3403 D dasx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1fae4/lottie.json
+12-26 10:05:59.305  3293  3403 V dasx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1fae4/lottie.json)
+12-26 10:05:59.306  3293  3426 D dasx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f615/lottie.json
+12-26 10:05:59.306  3293  3426 V dasx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f615/lottie.json)
+12-26 10:05:59.528  3293  3403 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516226
+12-26 10:05:59.528  3293  3426 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516227
+12-26 10:05:59.530  3293  3397 D dasx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f630/lottie.json
+12-26 10:05:59.530  3293  3397 V dasx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f630/lottie.json)
+12-26 10:05:59.530  3293  3426 D dasx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f628/lottie.json
+12-26 10:05:59.530  3293  3426 V dasx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f628/lottie.json)
+12-26 10:05:59.751  3293  3397 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516228
+12-26 10:05:59.752  3293  3426 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516229
+12-26 10:05:59.754  3293  3403 D dasx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f627/lottie.json
+12-26 10:05:59.754  3293  3403 V dasx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f627/lottie.json)
+12-26 10:05:59.755  3293  3397 D dasx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f626/lottie.json
+12-26 10:05:59.755  3293  3397 V dasx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f626/lottie.json)
+12-26 10:05:59.764  3293  3397 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516231
+12-26 10:05:59.765  3293  3403 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516230
+12-26 10:05:59.766  3293  3426 D dasx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f62e/lottie.json
+12-26 10:05:59.766  3293  3426 V dasx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f62e/lottie.json)
+12-26 10:05:59.767  3293  3397 D dasx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f62f/lottie.json
+12-26 10:05:59.767  3293  3397 V dasx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f62f/lottie.json)
+12-26 10:05:59.918   558  1589 D OomAdjuster: Not killing cached processes
+12-26 10:05:59.983  3293  3397 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516233
+12-26 10:05:59.985  3293  3426 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516232
+12-26 10:05:59.986  3293  3403 D dasx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f632/lottie.json
+12-26 10:05:59.986  3293  3403 V dasx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f632/lottie.json)
+12-26 10:05:59.988  3293  3397 D dasx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f633/lottie.json
+12-26 10:05:59.988  3293  3397 V dasx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f633/lottie.json)
+12-26 10:05:59.998  3293  3403 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516234
+12-26 10:06:00.002  3293  3397 E MDD     : DownloadProgressMonitor: Can't find file group for uri: android://com.google.android.apps.messaging/files/datadownload/shared/public/datadownloadfile_1798279516235
+12-26 10:06:00.003  3293  3426 D dasx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f92f/lottie.json
+12-26 10:06:00.003  3293  3426 V dasx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f92f/lottie.json)
+12-26 10:06:00.004  3293  3403 D dasx    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f616/lottie.json
+12-26 10:06:00.004  3293  3403 V dasx    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f616/lottie.json)

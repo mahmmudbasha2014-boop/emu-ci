@@ -1,0 +1,125 @@
+## files under the app data dir (depth 3)
+/data/data/com.instinct.mushaf/shared_prefs/mushaf_prefs.xml
+/data/data/com.instinct.mushaf/files/pages/p001.webp
+/data/data/com.instinct.mushaf/files/pages/p002.webp
+/data/data/com.instinct.mushaf/files/pages/p003.webp
+/data/data/com.instinct.mushaf/files/pages/p004.webp
+/data/data/com.instinct.mushaf/files/pages/p005.webp
+/data/data/com.instinct.mushaf/files/pages/p006.webp
+/data/data/com.instinct.mushaf/files/pages/p007.webp
+/data/data/com.instinct.mushaf/files/pages/p008.webp
+/data/data/com.instinct.mushaf/files/pages/p009.webp
+/data/data/com.instinct.mushaf/files/pages/p010.webp
+/data/data/com.instinct.mushaf/files/pages/p011.webp
+/data/data/com.instinct.mushaf/files/pages/p012.webp
+/data/data/com.instinct.mushaf/files/pages/p013.webp
+/data/data/com.instinct.mushaf/files/pages/p014.webp
+/data/data/com.instinct.mushaf/files/pages/p015.webp
+/data/data/com.instinct.mushaf/files/pages/p016.webp
+/data/data/com.instinct.mushaf/files/pages/p017.webp
+/data/data/com.instinct.mushaf/files/pages/p018.webp
+/data/data/com.instinct.mushaf/files/pages/p019.webp
+/data/data/com.instinct.mushaf/files/pages/p020.webp
+/data/data/com.instinct.mushaf/files/pages/p021.webp
+/data/data/com.instinct.mushaf/files/pages/p022.webp
+/data/data/com.instinct.mushaf/files/pages/p023.webp
+/data/data/com.instinct.mushaf/files/pages/p024.webp
+/data/data/com.instinct.mushaf/files/pages/p025.webp
+/data/data/com.instinct.mushaf/files/pages/p026.webp
+/data/data/com.instinct.mushaf/files/pages/p027.webp
+/data/data/com.instinct.mushaf/files/pages/p028.webp
+/data/data/com.instinct.mushaf/files/pages/p029.webp
+/data/data/com.instinct.mushaf/files/pages/p030.webp
+/data/data/com.instinct.mushaf/files/pages/p031.webp
+/data/data/com.instinct.mushaf/files/pages/p032.webp
+/data/data/com.instinct.mushaf/files/pages/p033.webp
+/data/data/com.instinct.mushaf/files/pages/p034.webp
+/data/data/com.instinct.mushaf/files/pages/p035.webp
+/data/data/com.instinct.mushaf/files/pages/p036.webp
+/data/data/com.instinct.mushaf/files/pages/p037.webp
+/data/data/com.instinct.mushaf/files/pages/p038.webp
+/data/data/com.instinct.mushaf/files/pages/p039.webp
+## page image count (p*.webp)
+604
+## du + ls of files dir
+91M	/data/data/com.instinct.mushaf/files
+total 20
+drwx------ 2 u0_a209 u0_a209 16384 2026-12-26 10:04 pages
+## shared_prefs (the app stores lastResult here)
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <set name="khatmaLog">
+        <string>1:20813</string>
+    </set>
+    <int name="lastPage" value="1" />
+    <long name="khatmaStart" value="20813" />
+    <string name="packResult">تم تنزيل المصحف كامل</string>
+</map>
+## full tree with sizes (depth 2)
+/data/data/com.instinct.mushaf:
+total 32
+drwxrws--x 2 u0_a209 u0_a209_cache 4096 2026-12-26 10:04 cache
+drwxrws--x 2 u0_a209 u0_a209_cache 4096 2026-12-26 10:04 code_cache
+drwxrwx--x 3 u0_a209 u0_a209       4096 2026-12-26 10:04 files
+drwxrwx--x 2 u0_a209 u0_a209       4096 2026-12-26 10:04 shared_prefs
+
+/data/data/com.instinct.mushaf/cache:
+total 0
+
+/data/data/com.instinct.mushaf/code_cache:
+total 0
+
+/data/data/com.instinct.mushaf/files:
+total 20
+drwx------ 2 u0_a209 u0_a209 16384 2026-12-26 10:04 pages
+
+/data/data/com.instinct.mushaf/files/pages:
+total 92988
+-rw------- 1 u0_a209 u0_a209  45299 2026-12-26 10:04 manifest.txt
+-rw------- 1 u0_a209 u0_a209  59916 2026-12-26 10:04 p001.webp
+-rw------- 1 u0_a209 u0_a209  70606 2026-12-26 10:04 p002.webp
+-rw------- 1 u0_a209 u0_a209 148610 2026-12-26 10:04 p003.webp
+-rw------- 1 u0_a209 u0_a209 151148 2026-12-26 10:04 p004.webp
+-rw------- 1 u0_a209 u0_a209 142984 2026-12-26 10:04 p005.webp
+-rw------- 1 u0_a209 u0_a209 154980 2026-12-26 10:04 p006.webp
+-rw------- 1 u0_a209 u0_a209 162316 2026-12-26 10:04 p007.webp
+-rw------- 1 u0_a209 u0_a209 153438 2026-12-26 10:04 p008.webp
+-rw------- 1 u0_a209 u0_a209 149980 2026-12-26 10:04 p009.webp
+-rw------- 1 u0_a209 u0_a209 152580 2026-12-26 10:04 p010.webp
+-rw------- 1 u0_a209 u0_a209 155804 2026-12-26 10:04 p011.webp
+-rw------- 1 u0_a209 u0_a209 143040 2026-12-26 10:04 p012.webp
+-rw------- 1 u0_a209 u0_a209 148418 2026-12-26 10:04 p013.webp
+-rw------- 1 u0_a209 u0_a209 140994 2026-12-26 10:04 p014.webp
+-rw------- 1 u0_a209 u0_a209 144158 2026-12-26 10:04 p015.webp
+-rw------- 1 u0_a209 u0_a209 141838 2026-12-26 10:04 p016.webp
+-rw------- 1 u0_a209 u0_a209 146156 2026-12-26 10:04 p017.webp
+-rw------- 1 u0_a209 u0_a209 151302 2026-12-26 10:04 p018.webp
+-rw------- 1 u0_a209 u0_a209 161910 2026-12-26 10:04 p019.webp
+-rw------- 1 u0_a209 u0_a209 149654 2026-12-26 10:04 p020.webp
+-rw------- 1 u0_a209 u0_a209 149818 2026-12-26 10:04 p021.webp
+-rw------- 1 u0_a209 u0_a209 152992 2026-12-26 10:04 p022.webp
+-rw------- 1 u0_a209 u0_a209 154490 2026-12-26 10:04 p023.webp
+-rw------- 1 u0_a209 u0_a209 157250 2026-12-26 10:04 p024.webp
+-rw------- 1 u0_a209 u0_a209 150738 2026-12-26 10:04 p025.webp
+-rw------- 1 u0_a209 u0_a209 149120 2026-12-26 10:04 p026.webp
+-rw------- 1 u0_a209 u0_a209 159088 2026-12-26 10:04 p027.webp
+-rw------- 1 u0_a209 u0_a209 142832 2026-12-26 10:04 p028.webp
+-rw------- 1 u0_a209 u0_a209 152580 2026-12-26 10:04 p029.webp
+-rw------- 1 u0_a209 u0_a209 171712 2026-12-26 10:04 p030.webp
+-rw------- 1 u0_a209 u0_a209 136272 2026-12-26 10:04 p031.webp
+-rw------- 1 u0_a209 u0_a209 146290 2026-12-26 10:04 p032.webp
+-rw------- 1 u0_a209 u0_a209 157468 2026-12-26 10:04 p033.webp
+-rw------- 1 u0_a209 u0_a209 151138 2026-12-26 10:04 p034.webp
+-rw------- 1 u0_a209 u0_a209 159166 2026-12-26 10:04 p035.webp
+-rw------- 1 u0_a209 u0_a209 166038 2026-12-26 10:04 p036.webp
+-rw------- 1 u0_a209 u0_a209 169424 2026-12-26 10:04 p037.webp
+-rw------- 1 u0_a209 u0_a209 157550 2026-12-26 10:04 p038.webp
+-rw------- 1 u0_a209 u0_a209 146254 2026-12-26 10:04 p039.webp
+-rw------- 1 u0_a209 u0_a209 142290 2026-12-26 10:04 p040.webp
+## cache/pack listing (the staging copies) + sizes
+## sha256 of every file in cache/pack
+## expected part size from the apk: 22895036 bytes each
+## sha256 of anything the app wrote (.bin/.pack/.zip, depth 1-2)
+installed apk: /data/app/~~fd8K5JMQG5iDYk9QnC51DA==/com.instinct.mushaf-RUMs4u7PvLLGF05nOT9JrQ==/base.apk
+-rw-r--r-- 1 runner runner 91580144 Dec 26 10:06 /tmp/pack.bin
+7c496709439899eba42f0acfa9dafd38666c76f6a3d7ed632809af56e2422f59  /tmp/pack.bin

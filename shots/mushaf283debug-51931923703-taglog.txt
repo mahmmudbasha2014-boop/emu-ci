@@ -1,0 +1,17 @@
+--------- beginning of main
+12-26 10:04:41.088  2098  2210 I MUSHAFPACK: asset:pack/part1.bin
+12-26 10:04:41.090  2098  2210 I MUSHAFPACK: copy asset: pack/part1.bin
+12-26 10:04:41.091  2098  2210 I MUSHAFPACK: stream available: 22895036
+12-26 10:04:41.551  2098  2210 I MUSHAFPACK: copied pack/part1.bin -> 22895036 bytes
+12-26 10:04:41.551  2098  2210 I MUSHAFPACK: asset:pack/part2.bin
+12-26 10:04:41.551  2098  2210 I MUSHAFPACK: copy asset: pack/part2.bin
+12-26 10:04:41.551  2098  2210 I MUSHAFPACK: stream available: 22895036
+12-26 10:04:42.070  2098  2210 I MUSHAFPACK: copied pack/part2.bin -> 22895036 bytes
+12-26 10:04:42.071  2098  2210 I MUSHAFPACK: asset:pack/part3.bin
+12-26 10:04:42.071  2098  2210 I MUSHAFPACK: copy asset: pack/part3.bin
+12-26 10:04:42.071  2098  2210 I MUSHAFPACK: stream available: 22895036
+12-26 10:04:42.622  2098  2210 I MUSHAFPACK: copied pack/part3.bin -> 22895036 bytes
+12-26 10:04:42.623  2098  2210 I MUSHAFPACK: asset:pack/part4.bin
+12-26 10:04:42.624  2098  2210 I MUSHAFPACK: copy asset: pack/part4.bin
+12-26 10:04:42.626  2098  2210 I MUSHAFPACK: stream available: 22895036
+12-26 10:04:42.983  2098  2210 I MUSHAFPACK: copied pack/part4.bin -> 22895036 bytes
