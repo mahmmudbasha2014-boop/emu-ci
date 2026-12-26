@@ -37,6 +37,10 @@ on:
         description: 'Android API level of the emulator (35 runs arm64-only apps via translation)'
         required: false
         default: '35'
+      private_source:
+        description: "true = the APK sits in a private repo (auth via the APK_TOKEN secret)"
+        required: false
+        default: 'false'
       shot_name:
         description: 'Name for this run (no spaces), used in the file names'
         required: false
@@ -72,10 +76,17 @@ jobs:
         env:
           APK_URL: ${{ github.event.inputs.apk_url }}
           APK_SHA: ${{ github.event.inputs.apk_sha256 }}
+          PRIVATE_SOURCE: ${{ github.event.inputs.private_source }}
+          APK_TOKEN: ${{ secrets.APK_TOKEN }}
         run: |
           set -euo pipefail
           mkdir -p /tmp/apk shots
-          curl -fL --retry 3 --retry-delay 3 -o /tmp/apk/app.apk "$APK_URL"
+          if [ "$PRIVATE_SOURCE" = "true" ]; then
+            echo "source: private repo, auth header from the APK_TOKEN secret"
+            curl -fL --retry 3 --retry-delay 3 -H "Authorization: Bearer $APK_TOKEN" -o /tmp/apk/app.apk "$APK_URL"
+          else
+            curl -fL --retry 3 --retry-delay 3 -o /tmp/apk/app.apk "$APK_URL"
+          fi
           ls -l /tmp/apk/app.apk
           sha256sum /tmp/apk/app.apk
           if [ -n "$APK_SHA" ]; then
