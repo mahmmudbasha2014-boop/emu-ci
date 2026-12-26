@@ -43,7 +43,21 @@ curl -sS -X POST -H "Authorization: Bearer $T" -H "Accept: application/vnd.githu
 | `package` | لا | اسم الباكدج، فاضي = يتقرأ من المانيفست |
 | `activity` | لا | الاكتيفيتي، فاضي = يتقرأ من المانيفست |
 | `wait_seconds` | لا | ثواني انتظار بعد الفتح قبل اللقطة (افتراضي ١٢) |
+| `api_level` | لا | مستوى أندرويد في الإمولاتور (افتراضي ٣٥). ٣٥ لازم لأي APK فيه مكتبات arm64 بس |
+| `private_source` | لا | `true` = الـAPK في ريبو خاص، والتنزيل بيمشي بـ`Authorization` من الـsecret `APK_TOKEN` |
 | `shot_name` | لا | اسم الـrun، بيدخل في أسماء الملفات |
+
+### APK في ريبو خاص (مش عايزينه يبقى علني)
+
+الـ`emu-ci` نفسه public (عشان الدقايق)، بس الـAPK ممكن يفضل خاص:
+
+1. ارفع الـAPK كـrelease asset في ريبو **خاص** — المستخدم هنا `mahmmudbasha2014-boop/apk-staging` (private، فيه release تجريبي `test-private`).
+2. الـsecret `APK_TOKEN` في `emu-ci` فيه توكن بيقرا الريبو الخاص (repo scope). الـworkflow بيبعته كـheader، وcurl بيرميه لوحده على الـredirect لـ`objects.githubusercontent.com` فالتوكن مابيوصلش لطرف تالت.
+3. نادي الـworkflow بـ`"private_source":"true"`.
+
+اتأكدت إن الـasset مش متاح من غير توكن: طلب مجهول على اللينك بيرجع **404**.
+
+**ملاحظة مهمة عن `mushaf-apk`**: الريبو ده **public** فعلًا (اتأكدت من الـAPI: `private=false`)، وفيه APKs المصحف 2.0.5 لحد 2.4.3 منشورة. فرفع 2.8.0 هناك مش بيكشف حاجة جديدة — لكن لو المطلوب إنه يفضل خاص، استخدم `apk-staging`.
 
 ### الـoutputs
 
