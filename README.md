@@ -82,6 +82,8 @@ curl -sS -X POST -H "Authorization: Bearer $T" -H "Accept: application/vnd.githu
 | [51925933382](https://github.com/mahmmudbasha2014-boop/emu-ci/actions/runs/51925933382) | matube 1.22 (arm64-only) · api 35 | نفس المراحل، صورة أندرويد ١٥ | **~٢٧٠ ث** | نجاح · sd=٠.٠٨ (واجهة داكنة) · ٥١٠٩ لون |
 | [51926658962](https://github.com/mahmmudbasha2014-boop/emu-ci/actions/runs/51926658962) | adhkari 3.2 من **ريبو خاص** (`apk-staging`) · api 35 | حل الـasset عن طريق الـAPI + تنزيل بتوكن | **٢١٦ ث = ٣:٣٦** | نجاح · sd=٠.٢٧ · ٥٦١١ لون |
 
+| [51931923703](https://github.com/mahmmudbasha2014-boop/emu-ci/actions/runs/51931923703) | mushaf 2.8.3-debug (97.5 MB، من ريبو خاص) · api 35 · probe | فك ٩١ ميجا جوّه التطبيق + ٦٠٤ صفحة | **٢٠٨ ث = ٣:٢٨** | نجاح · صفحة الفاتحة مرسومة · ٩٬٩٨٤ لون |
+
 **api 33 مابيشغّلش أي APK فيه مكتبات arm64 بس** — matube مثال، بيرفض بـ`INSTALL_FAILED_NO_MATCHING_ABIS`. api 35 (أندرويد ١٥) بيحوّل arm64 فبيشتغل.
 
 أول run على api level جديد بيطول ~دقيقة زيادة (تنزيل صورة النظام). الـruns اللي بعدها على نفس الـimage بتستغل الـcache.
