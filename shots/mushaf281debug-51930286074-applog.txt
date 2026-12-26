@@ -1,0 +1,38 @@
+--------- beginning of main
+12-26 09:49:23.512  2106  2106 I instinct.mushaf: Using CollectorTypeCMC GC.
+12-26 09:49:23.513  2106  2106 W instinct.mushaf: Unexpected CPU variant for x86: x86_64.
+12-26 09:49:23.513  2106  2106 W instinct.mushaf: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, default
+12-26 09:49:23.514  2106  2106 E instinct.mushaf: Not starting debugger since process cannot load the jdwp agent.
+12-26 09:49:23.518  2106  2106 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-26 09:49:23.549  2106  2106 W ziparchive: Unable to open '/data/app/~~AEITC1X6plkrg97wAy7w0Q==/com.instinct.mushaf-3vmSm9qxm1YvNmo8wKbCIQ==/base.dm': No such file or directory
+12-26 09:49:23.549  2106  2106 W ziparchive: Unable to open '/data/app/~~AEITC1X6plkrg97wAy7w0Q==/com.instinct.mushaf-3vmSm9qxm1YvNmo8wKbCIQ==/base.dm': No such file or directory
+12-26 09:49:23.837  2106  2106 D nativeloader: Configuring clns-7 for other apk /data/app/~~AEITC1X6plkrg97wAy7w0Q==/com.instinct.mushaf-3vmSm9qxm1YvNmo8wKbCIQ==/base.apk. target_sdk_version=33, uses_libraries=, library_path=/data/app/~~AEITC1X6plkrg97wAy7w0Q==/com.instinct.mushaf-3vmSm9qxm1YvNmo8wKbCIQ==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.instinct.mushaf
+12-26 09:49:23.855  2106  2106 V GraphicsEnvironment: Currently set values for:
+12-26 09:49:23.855  2106  2106 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+12-26 09:49:23.855  2106  2106 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+12-26 09:49:23.855  2106  2106 V GraphicsEnvironment: Global.Settings values are invalid: number of packages: 0, number of values: 0
+12-26 09:49:23.855  2106  2106 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+12-26 09:49:24.205  2106  2106 D AppCompatDelegate: Checking for metadata for AppLocalesMetadataHolderService : Service not found
+12-26 09:49:24.244  2106  2106 D CompatChangeReporter: Compat change id reported: 210923482; UID 10209; state: ENABLED
+12-26 09:49:24.358  2106  2106 W HWUI    : Unknown dataspace 0
+12-26 09:49:24.492  2106  2131 I EGL_emulation: Opening libGLESv1_CM_emulation.so
+12-26 09:49:24.493  2106  2131 I EGL_emulation: Opening libGLESv2_emulation.so
+12-26 09:49:24.503  2106  2106 W RecyclerView: No adapter attached; skipping layout
+12-26 09:49:24.526  2106  2131 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-26 09:49:24.580  2106  2131 I Gralloc4: mapper 4.x is not supported
+12-26 09:49:25.111  2106  2106 I Choreographer: Skipped 37 frames!  The application may be doing too much work on its main thread.
+12-26 09:49:25.138  2106  2118 I HWUI    : Davey! duration=749ms; Flags=1, FrameTimelineVsyncId=1816, IntendedVsync=43038792307, Vsync=43038792307, InputEventId=0, HandleInputStart=43047076365, AnimationStart=43047077210, PerformTraversalsStart=43047077496, DrawStart=43302621957, FrameDeadline=43055458973, FrameInterval=43047072488, FrameStartTime=16666666, SyncQueued=43303974103, SyncStart=43305102248, IssueDrawCommandsStart=43305493507, SwapBuffers=43615835640, FrameCompleted=43788978589, DequeueBufferDuration=3092, QueueBufferDuration=205735, GpuCompleted=43788978589, SwapBuffersCompleted=43774824109, DisplayPresentTime=0, CommandSubmissionCompleted=43615835640, 
+12-26 09:49:25.151  2106  2231 I MUSHAFPACK: asset:pack/part1.bin
+12-26 09:49:25.160  2106  2231 I MUSHAFPACK: copy asset: pack/part1.bin
+12-26 09:49:25.172  2106  2231 I MUSHAFPACK: copied pack/part1.bin -> 0 bytes
+12-26 09:49:25.191  2106  2231 I MUSHAFPACK: asset:pack/part2.bin
+12-26 09:49:25.191  2106  2231 I MUSHAFPACK: copy asset: pack/part2.bin
+12-26 09:49:25.199  2106  2231 I MUSHAFPACK: copied pack/part2.bin -> 0 bytes
+12-26 09:49:25.199  2106  2231 I MUSHAFPACK: asset:pack/part3.bin
+12-26 09:49:25.199  2106  2231 I MUSHAFPACK: copy asset: pack/part3.bin
+12-26 09:49:25.381  2106  2231 I MUSHAFPACK: copied pack/part3.bin -> 0 bytes
+12-26 09:49:25.383  2106  2231 I MUSHAFPACK: asset:pack/part4.bin
+12-26 09:49:25.385  2106  2231 I MUSHAFPACK: copy asset: pack/part4.bin
+12-26 09:49:25.386  2106  2231 I MUSHAFPACK: copied pack/part4.bin -> 0 bytes
+12-26 09:49:26.488  2106  2131 D EGL_emulation: app_time_stats: avg=43.47ms min=11.45ms max=80.83ms count=8
+12-26 09:49:28.096  2106  2131 D EGL_emulation: app_time_stats: avg=316.38ms min=19.96ms max=838.89ms count=5

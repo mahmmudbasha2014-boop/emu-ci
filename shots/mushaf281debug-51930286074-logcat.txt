@@ -1,0 +1,515 @@
+--------- beginning of main
+12-26 09:50:08.711  1213  1213 D b/254119092: unregistering activity lifecycle callbacks from onActivityDestroyed.
+12-26 09:50:08.711  1213  1213 D b/254119092: clearActivity
+12-26 09:50:08.711  1213  1213 D b/254119092: mActivity and mContext agree taskbarIsPresent=false
+12-26 09:50:08.726  1371  1435 I PhenotypeBackgroundRecv: Successfully updated snapshot for com.google.android.libraries.consentverifier#com.google.android.apps.wellbeing
+12-26 09:50:08.740  1371  1435 I PhenotypeBackgroundRecv: Successfully updated snapshot for com.google.android.libraries.performance.primes#com.google.android.apps.wellbeing
+--------- beginning of system
+12-26 09:50:08.753   556   587 D PackageWatchdog: rescue-party-observer added the following packages to monitor [android]
+12-26 09:50:08.754   556   587 I PackageWatchdog: Syncing state, reason: updated observers
+12-26 09:50:08.754   556   587 I PackageWatchdog: Syncing state, reason: observing new packages
+12-26 09:50:08.754   556   587 I PackageWatchdog: Not pruning observers, elapsed time: 0ms
+12-26 09:50:08.754   556   587 D PackageWatchdog: rescue-party-observer added the following packages to monitor [android]
+12-26 09:50:08.754   556   587 I PackageWatchdog: Syncing state, reason: updated observers
+12-26 09:50:08.754   556   587 I PackageWatchdog: Not pruning observers, elapsed time: 0ms
+12-26 09:50:08.754   556   587 I PackageWatchdog: Saving observer state to file
+12-26 09:50:08.756   556  1048 I AppWidgetServiceImpl: setAppWidgetHidden() 0
+12-26 09:50:08.757   556  1048 D ActivityTaskManager: Remove task fragment: deleteTaskFragment
+12-26 09:50:08.766   913   958 V WindowManagerShell: Transition requested (#20): android.os.BinderProxy@c940f6a TransitionRequestInfo { type = CLOSE, triggerTask = null, pipTask = null, remoteTransition = RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@db90c5b, appThread = null, debugName = null }, displayChange = null, flags = 0, debugId = 20 }
+12-26 09:50:08.766   913   958 V WindowManagerShell: RemoteTransition directly requested for (#20) android.os.BinderProxy@c940f6a: RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@db90c5b, appThread = null, debugName = null }
+12-26 09:50:08.766   556  1036 D SearchUiPerUserService: Removing callback for session Id=com.google.android.apps.nexuslauncher:ead4edb1-b8d6-4e9a-909a-ef6ae3fafd7d,0 and callback=android.os.BinderProxy@a67504c
+12-26 09:50:08.766   556  1912 D SearchUiPerUserService: Removing all callbacks for session Id=com.google.android.apps.nexuslauncher:ead4edb1-b8d6-4e9a-909a-ef6ae3fafd7d,0 and 0 callbacks.
+12-26 09:50:08.767  1442  2820 I AiAiCaptions: TtsSynthesizerImpl::handleRequestSuccess(): requestId: requestId: 2
+12-26 09:50:08.768  1213  1213 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=com.android.launcher3.uioverrides.QuickstepLauncher$2@5dcfc7a
+12-26 09:50:08.770  2399  3810 I GoogleTTSServiceImpl: Synthesis request for locale eng-USA and name en-us-x-tpf-local
+12-26 09:50:08.771  2399  3810 I GoogleTTSServiceImpl: TTS dispatch: en-us-x-tpf-lstm-embedded
+12-26 09:50:08.772   556   644 D TextToSpeechManagerPerUserService: Unbinding TTS engine: com.google.android.tts. Reason: client disconnection request
+12-26 09:50:08.772  1442  2588 I AiAiCaptions: TtsLangFetcherImpl::fetch(). Fetching 1 lang packs is finished. Failures count: 0
+12-26 09:50:08.776   556  1731 D CoreBackPreview: Window{274a0f8 u0 com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}: Setting back callback null
+12-26 09:50:08.777  1371  1371 I PhenotypeBackgroundRecv: Skipping com.google.android.gms.kids#com.google.android.apps.wellbeing which doesn't use ProcessStable flags.
+12-26 09:50:08.783   431   431 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+12-26 09:50:08.786  2399  2528 I PhenotypeBackgroundRecv: Successfully updated snapshot for com.google.android.libraries.consentverifier#com.google.android.tts
+12-26 09:50:08.799  1213  1213 D RecentsView: reset - mEnableDrawingLiveTile: false, mRecentsAnimationController: null
+12-26 09:50:08.801  1174  2725 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 87 [CONTEXT service_id=218 ]
+12-26 09:50:08.809  1442  1866 E SP.Service.AiAi: captions_i18n_v0_mandatory is opened by other clients. It will stay open until all clients close it.
+12-26 09:50:08.809  1442  1866 E SP.Service.AiAi: captions_i18n_v0_mandatory is opened by other clients. It will stay open until all clients close it.
+12-26 09:50:08.809  1442  1866 I SP.Service.AiAi: UnspecifiedLegacyClient is already not in the set of current clients for captions_i18n_v0_mandatory
+12-26 09:50:08.809  1442  1866 E SP.Service.AiAi: captions_i18n_v0_mandatory is opened by other clients. It will stay open until all clients close it.
+12-26 09:50:08.809  1442  1866 I SP.Service.AiAi: UnspecifiedLegacyClient is already not in the set of current clients for captions_i18n_v0_mandatory
+12-26 09:50:08.809  1442  1866 E SP.Service.AiAi: captions_i18n_v0_mandatory is opened by other clients. It will stay open until all clients close it.
+12-26 09:50:08.809  1442  1866 I SP.Service.AiAi: UnspecifiedLegacyClient is already not in the set of current clients for captions_i18n_v0_mandatory
+12-26 09:50:08.809  1442  1866 E SP.Service.AiAi: captions_i18n_v0_mandatory is opened by other clients. It will stay open until all clients close it.
+12-26 09:50:08.809  1442  1866 I SP.Service.AiAi: UnspecifiedLegacyClient is already not in the set of current clients for captions_i18n_v0_mandatory
+12-26 09:50:08.809  1442  1866 E SP.Service.AiAi: captions_i18n_v0_mandatory is opened by other clients. It will stay open until all clients close it.
+12-26 09:50:08.809  1442  1866 I SP.Service.AiAi: UnspecifiedLegacyClient is already not in the set of current clients for captions_i18n_v0_mandatory
+12-26 09:50:08.809  1442  1866 E SP.Service.AiAi: captions_i18n_v0_mandatory is opened by other clients. It will stay open until all clients close it.
+12-26 09:50:08.809  1442  1866 I SP.Service.AiAi: UnspecifiedLegacyClient is already not in the set of current clients for captions_i18n_v0_mandatory
+12-26 09:50:08.809  1442  1866 E SP.Service.AiAi: captions_i18n_v0_mandatory is opened by other clients. It will stay open until all clients close it.
+12-26 09:50:08.809  1442  1866 I SP.Service.AiAi: UnspecifiedLegacyClient is already not in the set of current clients for captions_i18n_v0_mandatory
+12-26 09:50:08.809  1442  1866 E SP.Service.AiAi: captions_i18n_v0_mandatory is opened by other clients. It will stay open until all clients close it.
+12-26 09:50:08.809  1442  1866 I SP.Service.AiAi: UnspecifiedLegacyClient is already not in the set of current clients for captions_i18n_v0_mandatory
+12-26 09:50:08.809  1442  1866 E SP.Service.AiAi: captions_i18n_v0_mandatory is opened by other clients. It will stay open until all clients close it.
+12-26 09:50:08.809  1442  1866 I SP.Service.AiAi: UnspecifiedLegacyClient is already not in the set of current clients for captions_i18n_v0_mandatory
+12-26 09:50:08.809  1442  1866 E SP.Service.AiAi: captions_i18n_v0_mandatory is opened by other clients. It will stay open until all clients close it.
+12-26 09:50:08.809  1442  1866 I SP.Service.AiAi: UnspecifiedLegacyClient is already not in the set of current clients for captions_i18n_v0_mandatory
+12-26 09:50:08.809  1442  1866 E SP.Service.AiAi: captions_i18n_v0_mandatory is opened by other clients. It will stay open until all clients close it.
+12-26 09:50:08.809  1442  1866 I SP.Service.AiAi: UnspecifiedLegacyClient is already not in the set of current clients for captions_i18n_v0_mandatory
+12-26 09:50:08.809  1442  1866 E SP.Service.AiAi: captions_i18n_v0_mandatory is opened by other clients. It will stay open until all clients close it.
+12-26 09:50:08.810  1442  1866 I SP.Service.AiAi: UnspecifiedLegacyClient is already not in the set of current clients for captions_i18n_v0_mandatory
+12-26 09:50:08.836   556  1902 W InputManager-JNI: Input channel object '274a0f8 com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity (client)' was disposed without first being removed with the input manager!
+12-26 09:50:08.837  1442  2160 I AiAiCaptions: ComponentsManagerImpl::update()
+12-26 09:50:08.839   556   666 I RescueParty: Starting to observe: [android], updated namespace: package_manager_service
+12-26 09:50:08.842  1442  2160 I AiAiCaptions: updateBasicComponents::updateBasicComponents()
+12-26 09:50:08.848  1442  2160 I AiAiCaptions: Would enable com.google.android.apps.miphone.aiai.captions.settingsui.settingsactivity.CaptionsSettingsActivity but already enabled
+12-26 09:50:08.848  1579  2258 I PhenotypeBackgroundRecv: Successfully updated snapshot for com.google.android.libraries.consentverifier#com.google.android.partnersetup
+12-26 09:50:08.848   556   644 D OomAdjuster: Not killing cached processes
+12-26 09:50:08.849  1442  2160 I AiAiCaptions: Would enable com.google.android.apps.miphone.aiai.captions.CaptionsSettingsActivity but already enabled
+12-26 09:50:08.850  1442  2160 I AiAiCaptions: Would enable com.google.android.apps.miphone.aiai.captions.downloadservice.CaptionsDownloadService but already enabled
+12-26 09:50:08.851   556   587 I PackageWatchdog: Syncing state, reason: observing new packages
+12-26 09:50:08.852   556   587 D PackageWatchdog: rescue-party-observer added the following packages to monitor [android]
+12-26 09:50:08.852   556   587 I PackageWatchdog: Syncing state, reason: updated observers
+12-26 09:50:08.852   556   587 I PackageWatchdog: Not pruning observers, elapsed time: 0ms
+12-26 09:50:08.852   556   587 I PackageWatchdog: Saving observer state to file
+12-26 09:50:08.856  1332  1577 I SP      : Scheduling: download stopped, 0 started, 0 paused, 1 scheduled, 2 pending: manifests:emoticon_content_description-2022081613 * {W:b:u:l, bg}, emoji:2ada3c9a4a17d6bb81b1fe8d51502d60 @ {m:b:u:l, bg}
+12-26 09:50:08.856  1332  1577 I SP      : <==== Finishing job {m:b:u:l, bg}, 1853 ms. elapsed since start
+12-26 09:50:08.858  1332  1577 I SP      : Download stopped: emoji:2ada3c9a4a17d6bb81b1fe8d51502d60, succeeded, size: 91822
+12-26 09:50:08.858   556   556 I PackageWatchdog: Syncing health check requests for packages: {}
+12-26 09:50:08.858   556   556 I ExplicitHealthCheckController: Service not ready to get health check supported packages. Binding...
+12-26 09:50:08.862  1332  1577 I SP      : Scheduling job with delay of 0s for {W:b:u:l, bg}, 1 candidates
+12-26 09:50:08.864  3793  3793 W AccessibilityNodeInfoDumper: Fetch time: 344ms
+12-26 09:50:08.871   556  1731 W MagnificationConnectionManager: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+12-26 09:50:08.872   556  1731 D AccessibilityManagerService: restoreCurrentUserForTestAutomationIfNeededLocked(): ignoring because device doesn't support visible background users
+12-26 09:50:08.873   556   556 I ExplicitHealthCheckController: Explicit health check service is bound
+12-26 09:50:08.873   556   556 W Looper  : Slow dispatch took 120ms main h=android.os.Handler c=com.android.server.PackageWatchdog$$ExternalSyntheticLambda0@b74649d m=0
+12-26 09:50:08.882  3793  3793 D AndroidRuntime: Shutting down VM
+12-26 09:50:08.882   556   556 W TextToSpeechManagerPerUserService: Disconnected from TTS engine
+12-26 09:50:08.888   556   556 W ServiceConnector.Impl: mayInterruptIfRunning not supported - ignoring
+12-26 09:50:08.892  1442  2335 I TextToSpeech: Disconnected from TTS engine
+12-26 09:50:08.905   556   556 I PackageWatchdog: Syncing health check requests for packages: {}
+12-26 09:50:08.905   556   556 I ExplicitHealthCheckController: Service not ready to get health check supported packages. Binding...
+12-26 09:50:08.905   556   556 I ExplicitHealthCheckController: Not binding to service, service already connecting
+12-26 09:50:08.907  1442  1866 E SP.Service.AiAi: captions_i18n_v0_mandatory is opened by other clients. It will stay open until all clients close it.
+12-26 09:50:08.907  1442  1866 I SP.Service.AiAi: UnspecifiedLegacyClient is already not in the set of current clients for captions_i18n_v0_mandatory
+12-26 09:50:08.907  1442  1866 E SP.Service.AiAi: captions_i18n_v0_mandatory is opened by other clients. It will stay open until all clients close it.
+12-26 09:50:08.907  1442  1866 I SP.Service.AiAi: UnspecifiedLegacyClient is already not in the set of current clients for captions_i18n_v0_mandatory
+12-26 09:50:08.907  1442  1866 E SP.Service.AiAi: captions_i18n_v0_mandatory is opened by other clients. It will stay open until all clients close it.
+12-26 09:50:08.907  1442  1866 I SP.Service.AiAi: UnspecifiedLegacyClient is already not in the set of current clients for captions_i18n_v0_mandatory
+12-26 09:50:08.907  1442  1866 E SP.Service.AiAi: captions_i18n_v0_mandatory is opened by other clients. It will stay open until all clients close it.
+12-26 09:50:08.907  1442  1866 I SP.Service.AiAi: UnspecifiedLegacyClient is already not in the set of current clients for captions_i18n_v0_mandatory
+12-26 09:50:08.907  1442  1866 E SP.Service.AiAi: captions_i18n_v0_mandatory is opened by other clients. It will stay open until all clients close it.
+12-26 09:50:08.907  1442  1866 I SP.Service.AiAi: UnspecifiedLegacyClient is already not in the set of current clients for captions_i18n_v0_mandatory
+12-26 09:50:08.907  1442  1866 E SP.Service.AiAi: captions_i18n_v0_mandatory is opened by other clients. It will stay open until all clients close it.
+12-26 09:50:08.907  1442  1866 I SP.Service.AiAi: UnspecifiedLegacyClient is already not in the set of current clients for captions_i18n_v0_mandatory
+12-26 09:50:08.908  1442  1866 E SP.Service.AiAi: captions_i18n_v0_mandatory is opened by other clients. It will stay open until all clients close it.
+12-26 09:50:08.908  1442  1866 I SP.Service.AiAi: UnspecifiedLegacyClient is already not in the set of current clients for captions_i18n_v0_mandatory
+12-26 09:50:08.908  1442  1866 E SP.Service.AiAi: captions_i18n_v0_en-US is opened by other clients. It will stay open until all clients close it.
+12-26 09:50:08.908  1442  1866 E SP.Service.AiAi: captions_i18n_v0_mandatory is opened by other clients. It will stay open until all clients close it.
+12-26 09:50:08.908  1442  1866 I SP.Service.AiAi: UnspecifiedLegacyClient is already not in the set of current clients for captions_i18n_v0_mandatory
+12-26 09:50:08.908  1442  1866 E SP.Service.AiAi: captions_i18n_v0_mandatory is opened by other clients. It will stay open until all clients close it.
+12-26 09:50:08.908  1442  1866 I SP.Service.AiAi: UnspecifiedLegacyClient is already not in the set of current clients for captions_i18n_v0_mandatory
+12-26 09:50:08.921   556   556 W IPCThreadState: Sending oneway calls to frozen process.
+12-26 09:50:08.922   556   556 W IPCThreadState: Sending oneway calls to frozen process.
+12-26 09:50:08.922   556   556 W IPCThreadState: Sending oneway calls to frozen process.
+12-26 09:50:08.922   556   556 W IPCThreadState: Sending oneway calls to frozen process.
+12-26 09:50:08.922   556   556 W IPCThreadState: Sending oneway calls to frozen process.
+12-26 09:50:08.922   556   556 W IPCThreadState: Sending oneway calls to frozen process.
+12-26 09:50:08.926  1371  1434 W TimedProcessReaper: Scheduling killing of process to refresh configuration
+12-26 09:50:08.928  1213  1213 D AutofillManager: Fill dialog is enabled:false, hints=[password, passwordAuto, creditCardNumber, creditCardSecurityCode, creditCardExpirationDate]
+12-26 09:50:08.933  1213  1213 D DeviceSearchAlg: search timeout = %d200
+12-26 09:50:08.937  1213  1213 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-26 09:50:08.938  1213  1213 W BcSmartspaceView: Current card is not present in the Adapter; cannot log.
+12-26 09:50:08.943   556   556 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+12-26 09:50:08.948   556   556 I ExplicitHealthCheckController: Service initialized, syncing requests
+12-26 09:50:08.948   556   556 I PackageWatchdog: Syncing health check requests for packages: {}
+12-26 09:50:08.948   556   556 D ExplicitHealthCheckController: Getting health check supported packages
+12-26 09:50:08.952   556   644 I ExplicitHealthCheckController: Explicit health check supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-26 09:50:08.953   556   644 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-26 09:50:08.953   556   644 D ExplicitHealthCheckController: Getting health check requested packages
+12-26 09:50:08.953   556   644 I ExplicitHealthCheckController: Explicit health check requested packages []
+12-26 09:50:08.953   556   644 I ExplicitHealthCheckController: No more health check requests, unbinding...
+12-26 09:50:08.953   556   556 D BatterySaverPolicy: accessibility changed to false, updating policy.
+12-26 09:50:08.956   556   644 I ExplicitHealthCheckController: Explicit health check service is unbound
+12-26 09:50:08.957  1213  1213 I OverviewComponentObserver: updateOverviewTargets: mIsHomeDisabled=false, isDefaultHomeNull=false, mIsDefaultHome=true
+12-26 09:50:08.958  1213  1213 D OverviewActionsView: updateActionButtonsVisibility() called: showSingleTaskActions = [true], showGroupActions = [false]
+12-26 09:50:08.972  3225  3231 W System  : A resource failed to call AbstractCursor.close. 
+12-26 09:50:08.990  1442  3446 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+12-26 09:50:08.991  1442  1823 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-26 09:50:08.991  1442  1823 I AiAiEcho: EchoTargets: 
+12-26 09:50:08.991  1442  1823 I AiAiEcho: Filtered by AiAi flag check: 
+12-26 09:50:08.991  1442  1823 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-26 09:50:08.991  1442  1823 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-26 09:50:08.991  1442  1823 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-26 09:50:08.991  1442  1823 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-26 09:50:08.991  1442  1823 I AiAiEcho: EchoTargets: 
+12-26 09:50:08.991  1442  1823 I AiAiEcho: Filtered by AiAi flag check: 
+12-26 09:50:08.991  1442  1823 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-26 09:50:08.991  1442  1823 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-26 09:50:08.991  1442  1823 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-26 09:50:08.992  1442  1823 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-26 09:50:08.993  1442  1823 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-26 09:50:08.995  1651  1920 I A       : NGA enabled in interactor.
+12-26 09:50:08.996  1651  1920 I A       : (REDACTED) Nga state changed to %s
+12-26 09:50:08.996  1651  1920 I A       : (REDACTED) isTngActive=%s
+12-26 09:50:08.996   556  1912 I AppWidgetServiceImpl: startListening() 0
+12-26 09:50:08.997  1213  1213 D ModelCallbacks: startBinding: hotseat layout was vertical: false and is setting to false
+12-26 09:50:08.998   556  1912 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-26 09:50:08.998   556  1912 I AppWidgetServiceImpl: notifyProviderInheritance() 0
+12-26 09:50:08.999  1213  1213 D Launcher.Workspace: addInScreenFromBind: hotseat inflation with x = 0 and y = 0
+12-26 09:50:08.999  1213  1213 D Launcher.Workspace: addInScreenFromBind: hotseat inflation with x = 1 and y = 0
+12-26 09:50:08.999  1213  1213 D Launcher.Workspace: addInScreenFromBind: hotseat inflation with x = 2 and y = 0
+12-26 09:50:09.000  1213  1213 D Launcher.Workspace: addInScreenFromBind: hotseat inflation with x = 3 and y = 0
+12-26 09:50:09.004  1332  1577 I SP      : Scheduling: download stopped, 0 started, 0 paused, 1 scheduled, 1 pending: manifests:emoticon_content_description-2022081613 * {W:b:u:l, bg}
+12-26 09:50:09.004   556   666 I RescueParty: Starting to observe: [android, com.google.android.permissioncontroller, com.google.android.gms, com.android.settings, com.android.systemui], updated namespace: privacy
+12-26 09:50:09.004  1442  2160 I AiAiCaptions: initialize(): bound to superpacks service.
+12-26 09:50:09.007  1371  1421 W TimedProcessReaper: Scheduling killing of process to refresh configuration
+12-26 09:50:09.010   913   913 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-26 09:50:09.012  1442  2160 I AiAiCaptions: Would enable com.google.android.apps.miphone.aiai.captions.CaptionsForegroundService but already enabled
+12-26 09:50:09.013   556  1048 D SearchUiPerUserService: Creating SearchSessionInfo for session Id=com.google.android.apps.nexuslauncher:0ac080fb-4abc-43e8-a370-b4bf04c5eeac,0
+12-26 09:50:09.013   556  1048 D SearchUiPerUserService: Storing callback for session Id=com.google.android.apps.nexuslauncher:0ac080fb-4abc-43e8-a370-b4bf04c5eeac,0 and callback=android.os.BinderProxy@2dcaf0d
+12-26 09:50:09.015  1442  1442 I AiAiEcho: SearchContextManagerImpl::setSearchContext resultTypes=[141151] extras=[Bundle[{launcher.maxInlineIcons=3, dynamic_ranking_m3_enabled=true, qs_tiles_asi_enabled=true, allowlist_enabled=false, one_search_enabled=true, system_clock=true, version_code=12, gms_play_query_lower_bound=2, gms_play_query_upper_bound=20, recent_search_block_enabled=true, gms_play_feature_supported=true, launcher.gridSize=4, showhiddentargets_enabled=false, ose_info=1}]] sessionId=[com.google.android.apps.nexuslauncher:0ac080fb-4abc-43e8-a370-b4bf04c5eeac,0]
+12-26 09:50:09.015  1213  1249 D SearchTargetUtil: query= size=1
+12-26 09:50:09.015  1213  1249 D SearchTargetUtil: layoutType=icon_row resultType=4096 packageName= extras=Bundle{aiai_settings_enabled=true,icon_container_enabled=true,zero_state_query_ready=true,zero_state_all_apps_web_suggest_count=3,rank=1.0,toast_settings_toggle_values=16777476,key_ipc_start=87687,hide_subtitle=true,enable_launch_animations=true,zero_state_qsb_web_suggest_count=10,}ParentID: null targetID: SESSION_INFO:0::zero_state_flags
+12-26 09:50:09.016  1442  2160 I AiAiCaptions: initialize(): bound to superpacks service.
+12-26 09:50:09.018  1442  2160 I AiAiCaptions: shouldEnableCaptionsForCalls: isCallCaptioningEnabled is true
+12-26 09:50:09.018  1442  2160 I AiAiCaptions: Would enable com.google.android.apps.miphone.aiai.captions.tulip.audiosource.impl.CIS but already enabled
+12-26 09:50:09.019  1442  2160 I AiAiCaptions: initialize(): bound to superpacks service.
+12-26 09:50:09.021  1442  2160 I AiAiCaptions: Would enable com.google.android.apps.miphone.aiai.captions.CaptionsOnboardingService but already enabled
+12-26 09:50:09.024  1442  2160 I AiAiCaptions: initialize(): bound to superpacks service.
+12-26 09:50:09.026  1442  2160 I AiAiCaptions: Would enable com.google.android.apps.miphone.aiai.captions.notificationbroadcastreceiver.CaptionsNotificationBroadcastReceiver but already enabled
+12-26 09:50:09.026  1442  2160 I AiAiCaptions: initialize(): bound to superpacks service.
+12-26 09:50:09.029  1213  1213 D OverviewActionsView: updateActionButtonsVisibility() called: showSingleTaskActions = [true], showGroupActions = [false]
+12-26 09:50:09.029  1442  2160 I AiAiCaptions: Would enable com.google.android.apps.miphone.aiai.captions.quicksetting.CaptionsTileService but already enabled
+12-26 09:50:09.030   556  1731 V WindowManager: Queueing transition: TransitionRecord{1e7b4d3 id=-1 type=CHANGE flags=0x0}
+12-26 09:50:09.031  1442  2160 I AiAiCaptions: initialize(): bound to superpacks service.
+12-26 09:50:09.033  1442  2160 I AiAiCaptions: updateComponents(): Updated components state
+12-26 09:50:09.033  1442  2160 I AiAiCaptions: updateTriggerState(): stopping trigger.
+12-26 09:50:09.033  1442  2160 I AiAiCaptions: stop(): stop is called but CaptionsTriggerImpl already stopped
+12-26 09:50:09.034  1213  1249 D InputMonitorCompat: Input monitor (minus-one-disp0) created
+12-26 09:50:09.034   556   587 I PackageWatchdog: Syncing state, reason: observing new packages
+12-26 09:50:09.034   556   587 D PackageWatchdog: rescue-party-observer added the following packages to monitor [android, com.google.android.permissioncontroller, com.google.android.gms, com.android.settings, com.android.systemui]
+12-26 09:50:09.034   556   587 I PackageWatchdog: Syncing state, reason: updated observers
+12-26 09:50:09.034   556   587 I PackageWatchdog: Not pruning observers, elapsed time: 0ms
+12-26 09:50:09.034   556   587 I PackageWatchdog: Saving observer state to file
+12-26 09:50:09.047  1442  1866 E SP.Service.AiAi: captions_i18n_v0_mandatory is opened by other clients. It will stay open until all clients close it.
+12-26 09:50:09.047  1442  1866 E SP.Service.AiAi: captions_i18n_v0_mandatory is opened by other clients. It will stay open until all clients close it.
+12-26 09:50:09.047  1442  1866 I SP.Service.AiAi: UnspecifiedLegacyClient is already not in the set of current clients for captions_i18n_v0_mandatory
+12-26 09:50:09.047  1442  1866 E SP.Service.AiAi: captions_i18n_v0_mandatory is opened by other clients. It will stay open until all clients close it.
+12-26 09:50:09.047  1442  1866 I SP.Service.AiAi: UnspecifiedLegacyClient is already not in the set of current clients for captions_i18n_v0_mandatory
+12-26 09:50:09.047  1442  1866 E SP.Service.AiAi: captions_i18n_v0_mandatory is opened by other clients. It will stay open until all clients close it.
+12-26 09:50:09.047  1442  1866 I SP.Service.AiAi: UnspecifiedLegacyClient is already not in the set of current clients for captions_i18n_v0_mandatory
+12-26 09:50:09.047  1442  1866 E SP.Service.AiAi: captions_i18n_v0_mandatory is opened by other clients. It will stay open until all clients close it.
+12-26 09:50:09.047  1442  1866 I SP.Service.AiAi: UnspecifiedLegacyClient is already not in the set of current clients for captions_i18n_v0_mandatory
+12-26 09:50:09.047  1442  1866 E SP.Service.AiAi: captions_i18n_v0_mandatory is opened by other clients. It will stay open until all clients close it.
+12-26 09:50:09.047  1442  1866 I SP.Service.AiAi: UnspecifiedLegacyClient is already not in the set of current clients for captions_i18n_v0_mandatory
+12-26 09:50:09.047  1442  1866 E SP.Service.AiAi: captions_i18n_v0_mandatory is opened by other clients. It will stay open until all clients close it.
+12-26 09:50:09.047  1442  1866 I SP.Service.AiAi: UnspecifiedLegacyClient is already not in the set of current clients for captions_i18n_v0_mandatory
+12-26 09:50:09.047  1442  1866 E SP.Service.AiAi: captions_i18n_v0_mandatory is opened by other clients. It will stay open until all clients close it.
+12-26 09:50:09.047  1442  1866 I SP.Service.AiAi: UnspecifiedLegacyClient is already not in the set of current clients for captions_i18n_v0_mandatory
+12-26 09:50:09.048  1442  1866 E SP.Service.AiAi: captions_i18n_v0_mandatory is opened by other clients. It will stay open until all clients close it.
+12-26 09:50:09.048  1442  1866 I SP.Service.AiAi: UnspecifiedLegacyClient is already not in the set of current clients for captions_i18n_v0_mandatory
+12-26 09:50:09.048  1442  1866 E SP.Service.AiAi: captions_i18n_v0_mandatory is opened by other clients. It will stay open until all clients close it.
+12-26 09:50:09.048  1442  1866 I SP.Service.AiAi: UnspecifiedLegacyClient is already not in the set of current clients for captions_i18n_v0_mandatory
+12-26 09:50:09.048  1442  1866 E SP.Service.AiAi: captions_i18n_v0_mandatory is opened by other clients. It will stay open until all clients close it.
+12-26 09:50:09.048  1442  1866 I SP.Service.AiAi: UnspecifiedLegacyClient is already not in the set of current clients for captions_i18n_v0_mandatory
+12-26 09:50:09.048  1442  1866 E SP.Service.AiAi: captions_i18n_v0_mandatory is opened by other clients. It will stay open until all clients close it.
+12-26 09:50:09.048  1442  1866 I SP.Service.AiAi: UnspecifiedLegacyClient is already not in the set of current clients for captions_i18n_v0_mandatory
+12-26 09:50:09.048  1442  1866 E SP.Service.AiAi: captions_i18n_v0_mandatory is opened by other clients. It will stay open until all clients close it.
+12-26 09:50:09.048  1442  1866 I SP.Service.AiAi: UnspecifiedLegacyClient is already not in the set of current clients for captions_i18n_v0_mandatory
+12-26 09:50:09.048  1442  1866 E SP.Service.AiAi: captions_i18n_v0_mandatory is opened by other clients. It will stay open until all clients close it.
+12-26 09:50:09.048  1442  1866 I SP.Service.AiAi: UnspecifiedLegacyClient is already not in the set of current clients for captions_i18n_v0_mandatory
+12-26 09:50:09.048  1442  1866 E SP.Service.AiAi: captions_i18n_v0_mandatory is opened by other clients. It will stay open until all clients close it.
+12-26 09:50:09.048  1442  1866 I SP.Service.AiAi: UnspecifiedLegacyClient is already not in the set of current clients for captions_i18n_v0_mandatory
+12-26 09:50:09.048  1442  1866 E SP.Service.AiAi: captions_i18n_v0_mandatory is opened by other clients. It will stay open until all clients close it.
+12-26 09:50:09.048  1442  1866 I SP.Service.AiAi: UnspecifiedLegacyClient is already not in the set of current clients for captions_i18n_v0_mandatory
+12-26 09:50:09.048  1442  1866 E SP.Service.AiAi: captions_i18n_v0_mandatory is opened by other clients. It will stay open until all clients close it.
+12-26 09:50:09.048  1442  1866 I SP.Service.AiAi: UnspecifiedLegacyClient is already not in the set of current clients for captions_i18n_v0_mandatory
+12-26 09:50:09.048  1442  1866 E SP.Service.AiAi: captions_i18n_v0_mandatory is opened by other clients. It will stay open until all clients close it.
+12-26 09:50:09.048  1442  1866 I SP.Service.AiAi: UnspecifiedLegacyClient is already not in the set of current clients for captions_i18n_v0_mandatory
+12-26 09:50:09.048  1442  1866 E SP.Service.AiAi: captions_i18n_v0_mandatory is opened by other clients. It will stay open until all clients close it.
+12-26 09:50:09.048  1442  1866 I SP.Service.AiAi: UnspecifiedLegacyClient is already not in the set of current clients for captions_i18n_v0_mandatory
+12-26 09:50:09.048  1442  1866 E SP.Service.AiAi: captions_i18n_v0_mandatory is opened by other clients. It will stay open until all clients close it.
+12-26 09:50:09.048  1442  1866 I SP.Service.AiAi: UnspecifiedLegacyClient is already not in the set of current clients for captions_i18n_v0_mandatory
+12-26 09:50:09.048  1442  1866 E SP.Service.AiAi: captions_i18n_v0_en-US is opened by other clients. It will stay open until all clients close it.
+12-26 09:50:09.048  1442  1866 E SP.Service.AiAi: captions_i18n_v0_mandatory is opened by other clients. It will stay open until all clients close it.
+12-26 09:50:09.048  1442  1866 I SP.Service.AiAi: UnspecifiedLegacyClient is already not in the set of current clients for captions_i18n_v0_mandatory
+12-26 09:50:09.048  1442  1866 E SP.Service.AiAi: captions_i18n_v0_mandatory is opened by other clients. It will stay open until all clients close it.
+12-26 09:50:09.048  1442  1866 I SP.Service.AiAi: UnspecifiedLegacyClient is already not in the set of current clients for captions_i18n_v0_mandatory
+12-26 09:50:09.048  1442  2054 I SP.AiAi : Registering captions_i18n_v0_background.20240604, url: https://storage.googleapis.com/captions/captions_i18n_v0_20240604_manifest.json, constraints: W:b:u:l, flags: bg, requested: 20240604, current: 20210623
+12-26 09:50:09.053  1213  1249 D InputMonitorCompat: Input event receiver for monitor (minus-one-disp0) created
+12-26 09:50:09.061  1174  3842 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 321 uptime_millis: 321 exec_start_elapsed_seconds: 87 [CONTEXT service_id=218 ]
+12-26 09:50:09.075   556   556 I PackageWatchdog: Syncing health check requests for packages: {com.google.android.gms}
+12-26 09:50:09.075   556   556 I ExplicitHealthCheckController: Service not ready to get health check supported packages. Binding...
+12-26 09:50:09.075   556   556 I ExplicitHealthCheckController: Explicit health check service is bound
+12-26 09:50:09.079   913   958 D WindowManagerShell: setLauncherKeepClearAreaHeight: visible=true, height=552
+12-26 09:50:09.082   556   556 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+12-26 09:50:09.082   556   556 I ExplicitHealthCheckController: Service initialized, syncing requests
+12-26 09:50:09.083   556   556 I PackageWatchdog: Syncing health check requests for packages: {com.google.android.gms}
+12-26 09:50:09.088   556   556 D ExplicitHealthCheckController: Getting health check supported packages
+12-26 09:50:09.089   556  1036 I ExplicitHealthCheckController: Explicit health check supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-26 09:50:09.089   556  1036 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-26 09:50:09.089   556  1036 I PackageWatchdog: Updated health check state for package com.google.android.gms: INACTIVE -> PASSED
+12-26 09:50:09.089   556  1036 I PackageWatchdog: Syncing state, reason: updated health check supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-26 09:50:09.089   556  1036 D ExplicitHealthCheckController: Getting health check requested packages
+12-26 09:50:09.089   556   556 I PackageWatchdog: Syncing health check requests for packages: {}
+12-26 09:50:09.089   556   665 D ActivityManager: freezing 2060 com.google.android.packageinstaller
+12-26 09:50:09.090   556   587 I PackageWatchdog: Saving observer state to file
+12-26 09:50:09.090   556  1036 I ExplicitHealthCheckController: Explicit health check requested packages []
+12-26 09:50:09.090   556  1036 I ExplicitHealthCheckController: No more health check requests, unbinding...
+12-26 09:50:09.092   556   668 I SafetyCenterService: Safety Center is already enabled, ignoring change
+12-26 09:50:09.099  1495  2243 I A       : Initializing all components
+12-26 09:50:09.099  1495  1958 I A       : (REDACTED) onIsEnabledChanged, isEnabled: %s
+12-26 09:50:09.099  1495  1958 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-26 09:50:09.099  1495  1958 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-26 09:50:09.099  1495  1958 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-26 09:50:09.099  1495  1958 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-26 09:50:09.099  1495  1958 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-26 09:50:09.100  1495  1958 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-26 09:50:09.100  1495  1958 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-26 09:50:09.103  1495  1958 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-26 09:50:09.103  1495  1958 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-26 09:50:09.103  1495  1958 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-26 09:50:09.103  1495  1958 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-26 09:50:09.103  1495  1958 I A       : (REDACTED) Setting session to type: %s
+12-26 09:50:09.103  1495  1958 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-26 09:50:09.103  1495  1958 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-26 09:50:09.103  1495  1958 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-26 09:50:09.103  1495  1958 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-26 09:50:09.103  1495  1958 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-26 09:50:09.103  1495  1958 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-26 09:50:09.103  1495  1958 I A       : (REDACTED) setNavBarVisible: %s
+12-26 09:50:09.104  1495  1958 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-26 09:50:09.104  1495  1958 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-26 09:50:09.104  1495  1958 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-26 09:50:09.104  1495  1958 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-26 09:50:09.104  1495  1958 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-26 09:50:09.104  1495  1958 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-26 09:50:09.105  1495  1958 I A       : (REDACTED) Nga on-device enabled based on TNG:MA active state: %b
+12-26 09:50:09.105  1495  1958 I A       : (REDACTED) Nga on-device enabled based on TNG:MA active state: %b
+12-26 09:50:09.109  1213  1213 W SplitSelectStateCtor: Missing session instanceIds
+12-26 09:50:09.109  1213  1213 D StatsLog: LAUNCHER_SPLIT_SELECTION_EXIT_INTERRUPTED
+12-26 09:50:09.118   556   833 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-26 09:50:09.118   556   833 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-26 09:50:09.118   556   833 D InetDiagMessage: Destroyed live tcp sockets for uids={10101} in 1ms
+12-26 09:50:09.130   556  1036 I ExplicitHealthCheckController: Explicit health check service is unbound
+12-26 09:50:09.130   556   556 I ExplicitHealthCheckController: Service not ready to get health check supported packages. Binding...
+12-26 09:50:09.134  1495  1808 I A       : (REDACTED) stopListening(%s, %s)
+12-26 09:50:09.142   556   556 I ExplicitHealthCheckController: Explicit health check service is bound
+12-26 09:50:09.142   556   556 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+12-26 09:50:09.142   556   556 I ExplicitHealthCheckController: Service initialized, syncing requests
+12-26 09:50:09.142   556   556 I PackageWatchdog: Syncing health check requests for packages: {}
+12-26 09:50:09.142   556   556 D ExplicitHealthCheckController: Getting health check supported packages
+12-26 09:50:09.143   556  1045 I ExplicitHealthCheckController: Explicit health check supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-26 09:50:09.143   556  1045 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-26 09:50:09.143   556  1045 D ExplicitHealthCheckController: Getting health check requested packages
+12-26 09:50:09.147   556  1045 I ExplicitHealthCheckController: Explicit health check requested packages []
+12-26 09:50:09.147   556  1045 I ExplicitHealthCheckController: No more health check requests, unbinding...
+12-26 09:50:09.147   556  1045 I ExplicitHealthCheckController: Explicit health check service is unbound
+12-26 09:50:09.156  1213  1213 D StateManager: goToState - fromState: Normal, toState: Normal, partial trace:
+12-26 09:50:09.156  1213  1213 D StateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:4)
+12-26 09:50:09.156  1213  1213 D StateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:1)
+12-26 09:50:09.156  1213  1213 D StateManager: 	at com.android.launcher3.statemanager.StatefulActivity.onStop(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:34)
+12-26 09:50:09.161   556  1045 I AppWidgetServiceImpl: setAppWidgetHidden() 0
+12-26 09:50:09.162  1442  2054 I SP.AiAi : Scheduling job with delay of 0s for {W:b:u:l, bg}, 1 candidates
+12-26 09:50:09.166  1495  1958 I A       : Initialize
+12-26 09:50:09.170  1213  1213 D StatsLog: LAUNCHER_GOOGLE_SEARCH_RESTORE_LIST_SIZE_AFTER_ACTIVITY_RESTART
+12-26 09:50:09.170  1495  1958 I ALT.ARCProvider: (REDACTED) #audio# activating audio request client(%s)
+12-26 09:50:09.170  1495  1958 I ALT.ClientsRegy: (REDACTED) #audio# activating audio client(token(%d), %s)
+12-26 09:50:09.171  1495  1958 I ALT.ClientsRegy: (REDACTED) #audio# enforcing concurrency state on a new client(%s, token(%d))
+12-26 09:50:09.172  1495  1958 I ALT.AudioRoutesRegy: (REDACTED) #audio# initializing the default route(%d) for %s
+12-26 09:50:09.173  1495  1958 I ALT.ARClient: (REDACTED) #audio# routing audio request client(token(%d)) to(%s)
+12-26 09:50:09.173  1495  1958 I ALT.HotwordRoutesRegy: (REDACTED) #audio# initializing the default route(%s) for hotword
+12-26 09:50:09.173  1495  1958 I ALT.AudioRoutesRegy: (REDACTED) #audio# updating to audio route(token(%d), %s) for %s
+12-26 09:50:09.175  1495  1958 I ALT.AudioRoutesRegy: (REDACTED) #audio# audio route(token(%d), %s) OK to update
+12-26 09:50:09.175  1495  1958 I ALT.AudioRoutesRegy: (REDACTED) #audio# enforcing concurrency state on a new audio route of %s
+12-26 09:50:09.176  1495  1958 I ALT.AudioRoutesRegy: (REDACTED) #audio# disconnecting(%s) audio %s for %s
+12-26 09:50:09.177  1495  1808 I NgaEntryPointEventSendr: setupConnection
+12-26 09:50:09.178  1495  1958 I ALT.AudioRoutesRegy: (REDACTED) #audio# starting connection to audio route(token(%d), %s) for %s
+12-26 09:50:09.178  1495  1958 I A       : (REDACTED) State changed: %s => %s by %s and %s with %s
+12-26 09:50:09.179  1495  1958 I A       : (REDACTED) Recognizer choice: (recognizer_type: %s, recognizer_mode: %s, choice_reason: %s)
+12-26 09:50:09.180  1495  1958 I A       : (REDACTED) onActiveStateChangeEvent: %s => %s
+12-26 09:50:09.186   556  1048 D CoreBackPreview: Window{75778c3 u0 com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@986ebd2, mPriority=-1, mIsAnimationCallback=false}
+12-26 09:50:09.187   556  1048 D CoreBackPreview: Window{75778c3 u0 com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@b894a3, mPriority=0, mIsAnimationCallback=true}
+12-26 09:50:09.190  1495  1958 W A       : (REDACTED) Missing generator mapping for generator %s
+12-26 09:50:09.190  1495  1958 W A       : (REDACTED) Missing generator mapping for generator %s
+12-26 09:50:09.190  1495  1958 W A       : (REDACTED) Missing generator mapping for generator %s
+12-26 09:50:09.194  1495  1958 I A       : (REDACTED) #onActiveStateChangeEvent, newState: %s, previousState: %s.
+12-26 09:50:09.201  1495  1958 I A       : (REDACTED) on opa visibility changed %s
+12-26 09:50:09.201  1495  1958 I A       : (REDACTED) on opa visibility changed %s
+12-26 09:50:09.212  1495  1808 I NgaEntryPointEventSendr: (REDACTED) State changed: %s => %s
+12-26 09:50:09.229  1213  1213 D OverviewActionsView: updateActionButtonsVisibility() called: showSingleTaskActions = [true], showGroupActions = [false]
+12-26 09:50:09.235  1213  1213 D InputMonitorCompat: Input event receiver for monitor (minus-one-disp0) disposed
+12-26 09:50:09.235  1213  1213 D InputMonitorCompat: Input monitor (minus-one-disp0) disposed
+12-26 09:50:09.235  1213  1213 D TISBindHelper: TIS service connected
+12-26 09:50:09.235  1213  1213 D b/254119092: Set mActivity=com.google.android.apps.nexuslauncher.NexusLauncherActivity@d66c4a0
+12-26 09:50:09.235  1213  1213 D b/254119092: mActivity and mContext agree taskbarIsPresent=false
+12-26 09:50:09.235  1213  1213 D b/254119092: registering activity lifecycle callbacks from setActivity().
+12-26 09:50:09.237   556  1048 W InputManager-JNI: Input channel object '[Gesture Monitor] minus-one (client)' was disposed without first being removed with the input manager!
+12-26 09:50:09.238  1495  1958 I ALT.RefManager: (REDACTED) #audio# referencing(%s) to(%s), (%s)
+12-26 09:50:09.241   556   576 V WindowManager: Sent Transition (#20) createdAt=12-26 09:50:08.757 via request=TransitionRequestInfo { type = CLOSE, triggerTask = null, pipTask = null, remoteTransition = RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@ddeb0cd, appThread = null, debugName = null }, displayChange = null, flags = 0, debugId = 20 }
+12-26 09:50:09.241   556   576 V WindowManager:     startWCT=WindowContainerTransaction { changes = {} hops = [] errorCallbackToken=null taskFragmentOrganizer=null }
+12-26 09:50:09.242   913  3026 V WindowManagerShell: onTransitionReady(transaction=2388001817139)
+12-26 09:50:09.242   556   576 V WindowManager:     info={id=20 t=CLOSE f=0x0 trk=0 r=[] c=[]}
+12-26 09:50:09.245   556   665 D ActivityManager: freezing 2913 com.android.shell
+12-26 09:50:09.246   556   666 I RescueParty: Starting to observe: [android, com.google.android.as, com.google.android.apps.nexuslauncher, com.android.systemui], updated namespace: systemui
+12-26 09:50:09.248   913   958 V WindowManagerShell: onTransitionReady (#20) android.os.BinderProxy@c940f6a: {id=20 t=CLOSE f=0x0 trk=0 r=[] c=[]}
+12-26 09:50:09.248   556  1269 I ActivityTaskManager: Activity reported stop, but no longer stopping: ActivityRecord{9829622 u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t7} STOPPED
+12-26 09:50:09.252   913   958 V WindowManagerShell: No transition roots in (#20) android.os.BinderProxy@c940f6a@0 so abort
+12-26 09:50:09.256   556   587 I PackageWatchdog: Syncing state, reason: observing new packages
+12-26 09:50:09.256   913   958 V WindowManagerShell: Transition animation finished (aborted=true), notifying core (#20) android.os.BinderProxy@c940f6a@0
+12-26 09:50:09.256   556   587 D PackageWatchdog: rescue-party-observer added the following packages to monitor [android, com.google.android.as, com.google.android.apps.nexuslauncher, com.android.systemui]
+12-26 09:50:09.256   556   587 I PackageWatchdog: Syncing state, reason: updated observers
+12-26 09:50:09.256   556   587 I PackageWatchdog: Not pruning observers, elapsed time: 0ms
+12-26 09:50:09.256   556   587 I PackageWatchdog: Saving observer state to file
+12-26 09:50:09.252  1174  1174 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.gmscompliance.service.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentBoundBrokerService }
+12-26 09:50:09.258   556   576 V WindowManager: Finish Transition (#20): created at 12-26 09:50:08.757 collect-started=0.036ms request-sent=4.721ms started=14.632ms ready=479.995ms sent=481.87ms finished=499.73ms
+12-26 09:50:09.258   913   958 V WindowManagerShell: Track 0 became idle
+12-26 09:50:09.258   913   958 V WindowManagerShell: All active transition animations finished
+12-26 09:50:09.259   913   958 V WindowManagerShell: Transition requested (#21): android.os.BinderProxy@ef9e393 TransitionRequestInfo { type = CHANGE, triggerTask = null, pipTask = null, remoteTransition = RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@a6edfd0, appThread = null, debugName = null }, displayChange = null, flags = 0, debugId = 21 }
+12-26 09:50:09.259   913   958 V WindowManagerShell: RemoteTransition directly requested for (#21) android.os.BinderProxy@ef9e393: RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@a6edfd0, appThread = null, debugName = null }
+12-26 09:50:09.260   556  1701 V WindowManager: Queueing transition: TransitionRecord{34a0c01 id=-1 type=CLOSE flags=0x0}
+12-26 09:50:09.265   556  1702 W UserManagerService: Requested status bar icon for non-badged user 0
+12-26 09:50:09.267   431   431 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+12-26 09:50:09.271   556   833 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-26 09:50:09.271  1495  1958 I NgaEntryPointEventSendr: onServiceConnected
+12-26 09:50:09.273   556   833 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-26 09:50:09.278  1495  1808 I A       : (REDACTED) Nga on-device enabled based on TNG:MA active state: %b
+12-26 09:50:09.283  1651  3538 I A       : Calling beginBinderSession().
+12-26 09:50:09.289   913   924 V WindowManagerShell: onTransitionReady(transaction=2388001817153)
+12-26 09:50:09.289   913   958 V WindowManagerShell: onTransitionReady (#21) android.os.BinderProxy@ef9e393: {id=21 t=CHANGE f=0x0 trk=1 r=[] c=[]}
+12-26 09:50:09.289   913   958 V WindowManagerShell: No transition roots in (#21) android.os.BinderProxy@ef9e393@1 so abort
+12-26 09:50:09.294   913   958 V WindowManagerShell: Transition animation finished (aborted=true), notifying core (#21) android.os.BinderProxy@ef9e393@1
+12-26 09:50:09.305   913   958 V WindowManagerShell: Track 1 became idle
+12-26 09:50:09.307   913   958 V WindowManagerShell: All active transition animations finished
+12-26 09:50:09.307   913   958 V WindowManagerShell: Transition requested (#22): android.os.BinderProxy@eed8e8 TransitionRequestInfo { type = CLOSE, triggerTask = null, pipTask = null, remoteTransition = RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@7393b01, appThread = null, debugName = null }, displayChange = null, flags = 0, debugId = 22 }
+12-26 09:50:09.308   913   958 V WindowManagerShell: RemoteTransition directly requested for (#22) android.os.BinderProxy@eed8e8: RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@7393b01, appThread = null, debugName = null }
+12-26 09:50:09.310   556   833 D InetDiagMessage: Destroyed live tcp sockets for uids={2000} in 51ms
+12-26 09:50:09.312   556   576 V WindowManager: Sent Transition (#21) createdAt=12-26 09:50:09.030 via request=TransitionRequestInfo { type = CHANGE, triggerTask = null, pipTask = null, remoteTransition = RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@1430118, appThread = null, debugName = null }, displayChange = null, flags = 0, debugId = 21 }
+12-26 09:50:09.312   556   576 V WindowManager:     startWCT=WindowContainerTransaction { changes = {} hops = [] errorCallbackToken=null taskFragmentOrganizer=null }
+12-26 09:50:09.312   556   576 V WindowManager:     info={id=21 t=CHANGE f=0x0 trk=1 r=[] c=[]}
+12-26 09:50:09.312   556   576 V WindowManager: Finish Transition (#21): created at 12-26 09:50:09.030 collect-started=208.686ms request-sent=217.993ms started=234.357ms ready=243.182ms sent=248.208ms finished=270.932ms
+12-26 09:50:09.313   913  1057 V WindowManagerShell: onTransitionReady(transaction=2388001817162)
+12-26 09:50:09.314   913   958 V WindowManagerShell: onTransitionReady (#22) android.os.BinderProxy@eed8e8: {id=22 t=CLOSE f=0x0 trk=2 r=[] c=[]}
+12-26 09:50:09.315   913   958 V WindowManagerShell: No transition roots in (#22) android.os.BinderProxy@eed8e8@2 so abort
+12-26 09:50:09.316   913   913 D NavigationModeController: getCurrentUserContext: contextUser=0 currentUser=0
+12-26 09:50:09.317   431   431 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+12-26 09:50:09.317   556   556 I PackageWatchdog: Syncing health check requests for packages: {}
+12-26 09:50:09.317   556   556 I ExplicitHealthCheckController: Service not ready to get health check supported packages. Binding...
+12-26 09:50:09.318   913   958 V WindowManagerShell: Transition animation finished (aborted=true), notifying core (#22) android.os.BinderProxy@eed8e8@2
+12-26 09:50:09.318  1651  3538 I A       : beginBinderSession(): calling binder
+12-26 09:50:09.320  1495  1808 I A       : (REDACTED) #audio# audio routing(%s) took %d(ms)
+12-26 09:50:09.320  1495  1808 I ALT.AudioEventsHolder: (REDACTED) #audio# route(%s) for audio request client(token(%d)) updated with status(%s)
+12-26 09:50:09.322   913   958 V WindowManagerShell: Track 2 became idle
+12-26 09:50:09.324   913   958 V WindowManagerShell: All active transition animations finished
+12-26 09:50:09.326   556   576 V WindowManager: Sent Transition (#22) createdAt=12-26 09:50:09.259 via request=TransitionRequestInfo { type = CLOSE, triggerTask = null, pipTask = null, remoteTransition = RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@4f3073, appThread = null, debugName = null }, displayChange = null, flags = 0, debugId = 22 }
+12-26 09:50:09.326   556   576 V WindowManager:     startWCT=WindowContainerTransaction { changes = {} hops = [] errorCallbackToken=null taskFragmentOrganizer=null }
+12-26 09:50:09.326   556   576 V WindowManager:     info={id=22 t=CLOSE f=0x0 trk=2 r=[] c=[]}
+12-26 09:50:09.326   556   576 V WindowManager: Finish Transition (#22): created at 12-26 09:50:09.259 collect-started=19.683ms request-sent=21.859ms started=51.066ms ready=51.053ms sent=54.1ms finished=60.145ms
+12-26 09:50:09.328  1495  1958 I NgaEntryPointEventSendr: (REDACTED) State changed: %s => %s
+12-26 09:50:09.332   913  1026 D nativeloader: Load /system_ext/priv-app/SystemUIGoogle/SystemUIGoogle.apk!/lib/x86_64/libtensorflowlite_jni.so using ns clns-shared-7 from class loader (caller=/system_ext/priv-app/SystemUIGoogle/SystemUIGoogle.apk!classes2.dex): ok
+12-26 09:50:09.333   913  1026 I Interpreter: Loaded native library: tensorflowlite_jni
+12-26 09:50:09.335   556   556 I ExplicitHealthCheckController: Explicit health check service is bound
+12-26 09:50:09.335   556  1491 W UserManagerService: Requested status bar icon for non-badged user 0
+12-26 09:50:09.336  1442  1442 I SP.AiAi : ====> Starting job {W:b:u:l, bg}
+12-26 09:50:09.341  1442  2335 I AiAiEcho: Settings changed for uri: content://settings/secure/show_qr_code_scanner_setting
+12-26 09:50:09.341  1442  1823 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-26 09:50:09.341  1442  1823 I AiAiEcho: EchoTargets: 
+12-26 09:50:09.341  1442  1823 I AiAiEcho: Filtered by AiAi flag check: 
+12-26 09:50:09.341  1442  1823 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-26 09:50:09.341  1442  1823 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-26 09:50:09.341  1442  1823 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-26 09:50:09.341  1442  1823 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-26 09:50:09.343  1495  1958 I INV.SystemUI: showGestureNav
+12-26 09:50:09.343  1495  1958 I INV.SystemUI: (REDACTED) setUiHints(hints = %s)
+12-26 09:50:09.344   556  1491 W UserManagerService: Requested status bar icon for non-badged user 0
+12-26 09:50:09.345  1442  1823 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-26 09:50:09.345  1442  1823 I AiAiEcho: EchoTargets: 
+12-26 09:50:09.345  1442  1823 I AiAiEcho: Filtered by AiAi flag check: 
+12-26 09:50:09.345  1442  1823 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-26 09:50:09.345  1442  1823 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-26 09:50:09.347  1495  1808 I A       : Successfully initialized all components
+12-26 09:50:09.349   913   913 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-26 09:50:09.351   913  1026 D nativeloader: Load libtensorflowlite_jni_gms_client.so using ns clns-shared-7 from class loader (caller=/system_ext/priv-app/SystemUIGoogle/SystemUIGoogle.apk!classes2.dex): dlopen failed: library "libtensorflowlite_jni_gms_client.so" not found
+12-26 09:50:09.351   913  1026 I Interpreter: Didn't load native library: tensorflowlite_jni_gms_client
+12-26 09:50:09.351   913  1026 I tflite  : Initialized TensorFlow Lite runtime.
+12-26 09:50:09.356  1442  2054 I SP.AiAi : Scheduling: download registered, 0 started, 0 paused, 1 scheduled, 6 pending: manifests:kg_collections_table-21051103 {W:C:I:l, bg}, manifests:text-classifier-annotator-272525175 {W:C:I:l, bg}, manifests:text-classifier-actions-1140547708 {W:C:I:l, bg}, manifests:text-classifier-langid-1941001461 {W:C:I:l, bg}, manifests:spelling_correction-22110320 {W:C:I:l, bg}, manifests:captions_i18n_v0_background-20240604 * {W:b:u:l, bg}
+12-26 09:50:09.360   556   556 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+12-26 09:50:09.360   556   556 I ExplicitHealthCheckController: Service initialized, syncing requests
+12-26 09:50:09.360   556   556 I PackageWatchdog: Syncing health check requests for packages: {}
+12-26 09:50:09.360   556   556 D ExplicitHealthCheckController: Getting health check supported packages
+12-26 09:50:09.361  1442  1823 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-26 09:50:09.363   556  1701 I ExplicitHealthCheckController: Explicit health check supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-26 09:50:09.364   556  1701 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-26 09:50:09.364   556  1701 D ExplicitHealthCheckController: Getting health check requested packages
+12-26 09:50:09.365   556  1491 I ExplicitHealthCheckController: Explicit health check requested packages []
+12-26 09:50:09.365   556  1491 I ExplicitHealthCheckController: No more health check requests, unbinding...
+12-26 09:50:09.375  1442  1823 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-26 09:50:09.375   556   666 I RescueParty: Starting to observe: [android], updated namespace: media
+12-26 09:50:09.377   556  1491 I ExplicitHealthCheckController: Explicit health check service is unbound
+12-26 09:50:09.379   556   587 I PackageWatchdog: Syncing state, reason: observing new packages
+12-26 09:50:09.380   556   587 D PackageWatchdog: rescue-party-observer added the following packages to monitor [android]
+12-26 09:50:09.380   556   587 I PackageWatchdog: Syncing state, reason: updated observers
+12-26 09:50:09.380   556   587 I PackageWatchdog: Not pruning observers, elapsed time: 0ms
+12-26 09:50:09.380   556   587 I PackageWatchdog: Saving observer state to file
+12-26 09:50:09.382   556  1898 W ActivityManager: Unable to start service Intent { cmp=com.google.android.apps.tachyon/.clientapi.ClientApiService } U=0: not found
+12-26 09:50:09.388  1332  1577 I SP      : Sync for handwriting_recognition succeeded in 5485 ms: {added: [en_us_20230613_compact_fst_zip, qrnn_en_us_reco_20231010_fst_20230613_recospec_zip, scribe_latin_20231123_recospec_zip, scribe_latin_20231123_tflite_zip, transformer_latin_conf_tflite_20231010_zip, transformer_latin_seg_tflite_20231010_zip, transformer_latin_tflite_20231010_zip], metadata: false
+12-26 09:50:09.406   556   556 I PackageWatchdog: Syncing health check requests for packages: {}
+12-26 09:50:09.406   556   556 I ExplicitHealthCheckController: Service not ready to get health check supported packages. Binding...
+12-26 09:50:09.412  1407  1407 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.credential.manager.service.zeroparty.checkup.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsApiService }
+12-26 09:50:09.417   556   556 I ExplicitHealthCheckController: Explicit health check service is bound
+12-26 09:50:09.421   556   556 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+12-26 09:50:09.421   556   556 I ExplicitHealthCheckController: Service initialized, syncing requests
+12-26 09:50:09.421   556   556 I PackageWatchdog: Syncing health check requests for packages: {}
+12-26 09:50:09.421   556   556 D ExplicitHealthCheckController: Getting health check supported packages
+12-26 09:50:09.422   556  1701 I ExplicitHealthCheckController: Explicit health check supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-26 09:50:09.422   556  1701 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-26 09:50:09.424   556  1701 D ExplicitHealthCheckController: Getting health check requested packages
+12-26 09:50:09.425   556  1701 I ExplicitHealthCheckController: Explicit health check requested packages []
+12-26 09:50:09.425   556  1701 I ExplicitHealthCheckController: No more health check requests, unbinding...
+12-26 09:50:09.427   556  1701 I ExplicitHealthCheckController: Explicit health check service is unbound
+12-26 09:50:09.435  1332  1577 I SP      : GC for 'handwriting_recognition' (10) with ttl of 0 ms took 0 ms (0/0/0)
+12-26 09:50:09.438  1332  1673 I HandwritingOnlineSuperpacks: HandwritingOnlineSuperpacks$3.onSyncSuccess():252 syncInternal(): complete {old=[pack_mapping_v1_lstm_20231127], new=[en_us_20230613_compact_fst_zip, pack_mapping_v1_lstm_20231127, qrnn_en_us_reco_20231010_fst_20230613_recospec_zip, scribe_latin_20231123_recospec_zip, scribe_latin_20231123_tflite_zip, transformer_latin_conf_tflite_20231010_zip, transformer_latin_seg_tflite_20231010_zip, transformer_latin_tflite_20231010_zip], metadata=false, last batch=true}
+12-26 09:50:09.447  1332  1688 E HandwritingSuperpacksUtil: HandwritingSuperpacksUtil.getPackMappingPackName():40 No pack mapping pack found in []
+12-26 09:50:09.447  1332  1688 I HandwritingSuperpacks: HandwritingSuperpacks.lambda$reloadCache$0():237 updatePackMappingsCache(): pack mapping pack unavailable [OFFLINE]
+12-26 09:50:09.449  1442  1866 I SP.AiAi : Scheduling: job start ({W:b:u:l, bg}), 1 started, 0 paused, 0 scheduled, 6 pending: manifests:kg_collections_table-21051103 {W:C:I:l, bg}, manifests:text-classifier-annotator-272525175 {W:C:I:l, bg}, manifests:text-classifier-actions-1140547708 {W:C:I:l, bg}, manifests:text-classifier-langid-1941001461 {W:C:I:l, bg}, manifests:spelling_correction-22110320 {W:C:I:l, bg}, manifests:captions_i18n_v0_background-20240604 @ * {W:b:u:l, bg}
+12-26 09:50:09.450  1442  1866 I SP.AiAi : Requesting download of URL https://storage.googleapis.com/captions/captions_i18n_v0_20240604_manifest.json to captions_i18n_v0_background-20240604.fetched (constraints: W:b:u:l)
+12-26 09:50:09.453  1495  1808 I INV.SystemUI: setUiHints: finished successfully
+12-26 09:50:09.464  2048  2187 W System.err: Seeding context with ref: 17190982
+12-26 09:50:09.466  2048  2187 I HttpGrpcBindableService: Downloading requested for URL 'https://storage.googleapis.com/captions/captions_i18n_v0_20240604_manifest.json'
+12-26 09:50:09.476  2048  2187 I HttpGrpcBindableService: Responding with header information for URL 'https://storage.googleapis.com/captions/captions_i18n_v0_20240604_manifest.json'
+12-26 09:50:09.477  2048  3171 I HttpGrpcBindableService: [pfd-write] DOWNLOAD COMPLETE: Downloaded 19450 bytes from URL [https://storage.googleapis.com/captions/captions_i18n_v0_20240604_manifest.json].
+12-26 09:50:09.477  2048  3171 W System.err: val in interceptor: null
+12-26 09:50:09.478  1442  2171 I AstreaHttpConnection: Started download from url='https://storage.googleapis.com/captions/captions_i18n_v0_20240604_manifest.json'
+12-26 09:50:09.485  1442  2171 I AstreaHttpConnection: DOWNLOAD COMPLETE: Downloaded unknown number of bytes from https://storage.googleapis.com/captions/captions_i18n_v0_20240604_manifest.json.
+12-26 09:50:09.487  1442  1866 I SP.AiAi : <==== Finishing job {W:b:u:l, bg}, 151 ms. elapsed since start
+12-26 09:50:09.487  1442  1866 I SP.AiAi : Download stopped: manifests:captions_i18n_v0_background-20240604, succeeded, size: 19450
+12-26 09:50:09.501  1332  1577 I SP      : Sync for dynamic_art succeeded in 6697 ms: {added: [305f81355a729e382ea9f374dd286d9f, b1f6f47a53f7820be91b9fe247728980], metadata: false
+12-26 09:50:09.503  1495  3707 V ClearcutMetricXmitter: Transmission is done.
+12-26 09:50:09.508  1651  2413 W A       : (REDACTED) %s task was not run. Callback from Service received after client was disposed.
+12-26 09:50:09.513  3196  3308 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of com.google.android.apps.messaging.shared.experiments.receiver.BuglePhenotypeBroadcastReceiver@9c42f6e
+12-26 09:50:09.513  1495  1808 I NgaEntryPointEventSendr: (REDACTED) State changed: %s => %s (%s)
+12-26 09:50:09.516  3196  3196 I PhenotypeBackgroundRecv: Skipping com.google.android.apps.messaging.auto#com.google.android.apps.messaging which doesn't use ProcessStable flags.
+12-26 09:50:09.517  1174  3381 I PlatformConfigurator: updateFromConfigurations using legacy put method [CONTEXT service_id=204 ]
+12-26 09:50:09.517  1651  1914 I PBSessionCacheImpl: (REDACTED) Deleted sessionId[%d] from persistence.
+12-26 09:50:09.533  1332  1577 I SP      : Sync for emoji succeeded in 6419 ms: {added: [2ada3c9a4a17d6bb81b1fe8d51502d60], metadata: false
+12-26 09:50:09.543  1332  1577 I SP      : GC for 'dynamic_art' (10) with ttl of 0 ms took 0 ms (0/0/0)
+12-26 09:50:09.544  1332  1577 I SP      : GC for 'emoji' (10) with ttl of 0 ms took 0 ms (0/0/0)
+12-26 09:50:09.553  1332  1765 I EmojiSuperpacksManager: EmojiSuperpacksManager.processPackSet():504 processPackSet() : isBundled = false
+12-26 09:50:09.554  1332  1720 I EmojiShortcutsLoader: EmojiShortcutsLoader.call():71 0 emoji shortcut maps loaded.
+12-26 09:50:09.555  1332  1720 I EmojiShortcutsLoader: EmojiShortcutsLoader.call():82 Finished loading emoji shortcuts
+12-26 09:50:09.582  1332  1332 W JobService: onNetworkChanged() not implemented in androidx.work.impl.background.systemjob.SystemJobService. Must override in a subclass.
+12-26 09:50:09.641   913  1044 D EGL_emulation: app_time_stats: avg=9576.90ms min=9576.90ms max=9576.90ms count=1
+12-26 09:50:09.679  1651  2413 W SearchServiceCore: Abort, client detached.
+12-26 09:50:09.692  1651  2729 I PhenotypeBackgroundRecv: Successfully updated snapshot for com.google.android.libraries.consentverifier#com.google.android.googlequicksearchbox
+12-26 09:50:09.696  1651  1651 I PhenotypeBackgroundRecv: Skipping com.google.android.libraries.search.googleapp.device#com.google.android.googlequicksearchbox which doesn't use ProcessStable flags.
+12-26 09:50:09.721  3196  3270 W TimedProcessReaper: Scheduling killing of process to refresh configuration
+12-26 09:50:09.731  3196  3290 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of com.google.android.apps.messaging.shared.experiments.receiver.BuglePhenotypeBroadcastReceiver@8aebe46
+12-26 09:50:09.734  3196  3270 I PhenotypeBackgroundRecv: Successfully updated snapshot for com.google.android.libraries.consentverifier#com.google.android.apps.messaging
+12-26 09:50:09.748   556   596 W BatteryStatsImpl: Unexpected per uid modem model name ()
+12-26 09:50:09.764  3196  3308 I BuglePhenotype: onReceive for bugle package [CONTEXT package_name="com.google.android.apps.messaging#com.google.android.apps.messaging" ]
+12-26 09:50:09.767  3196  3308 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of com.google.android.apps.messaging.shared.experiments.receiver.BuglePhenotypeBroadcastReceiver@40878d2
+12-26 09:50:09.770  3196  3196 I PhenotypeBackgroundRecv: Skipping com.google.android.apps.messaging#com.google.android.apps.messaging which doesn't use ProcessStable flags.
+12-26 09:50:09.776  3196  3290 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of com.google.android.apps.messaging.shared.experiments.receiver.BuglePhenotypeBroadcastReceiver@845cc59
+12-26 09:50:09.782  3196  3196 I PhenotypeBackgroundRecv: Skipping com.google.lighter.android#com.google.android.apps.messaging which doesn't use ProcessStable flags.
+12-26 09:50:09.795  1651  2729 W TimedProcessReaper: Scheduling killing of process to refresh configuration
+12-26 09:50:09.800  1174  1431 I PackageUpdateTaskChimer: Scheduling Phenotype config package catchup updates to be 86400 seconds from now (1798278609800) [CONTEXT service_id=51 ]
+12-26 09:50:09.800  3196  3290 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of com.google.android.apps.messaging.shared.experiments.receiver.BuglePhenotypeBroadcastReceiver@ebe502a
