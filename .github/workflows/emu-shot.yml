@@ -114,7 +114,7 @@ jobs:
           echo "ACT=$ACT" >> "$GITHUB_ENV"
           echo "target: $PKG/$ACT"
 
-      - name: Emulator: install, launch, screenshot
+      - name: "Emulator: install, launch, screenshot"
         uses: reactivecircus/android-emulator-runner@v2
         with:
           api-level: 33
