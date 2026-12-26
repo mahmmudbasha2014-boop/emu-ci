@@ -33,6 +33,10 @@ on:
         description: 'Seconds to wait after launch before the screenshot'
         required: false
         default: '12'
+      api_level:
+        description: 'Android API level of the emulator (35 runs arm64-only apps via translation)'
+        required: false
+        default: '35'
       shot_name:
         description: 'Name for this run (no spaces), used in the file names'
         required: false
@@ -117,7 +121,7 @@ jobs:
       - name: "Emulator: install, launch, screenshot"
         uses: reactivecircus/android-emulator-runner@v2
         with:
-          api-level: 33
+          api-level: ${{ github.event.inputs.api_level }}
           target: google_apis
           arch: x86_64
           profile: pixel_5
