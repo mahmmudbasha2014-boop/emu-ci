@@ -57,6 +57,10 @@ curl -sS -X POST -H "Authorization: Bearer $T" -H "Accept: application/vnd.githu
 
 اتأكدت إن الـasset مش متاح من غير توكن: طلب مجهول على اللينك بيرجع **404**.
 
+**مصيدة مهمة:** رابط `github.com/<owner>/<repo>/releases/download/<tag>/<file>` بيرجع **404 على الريبو الخاص حتى لو معاك توكن سليم**. الـassets الخاصة بتتخدم من الـAPI بس:
+`https://api.github.com/repos/<owner>/<repo>/releases/assets/<id>` مع `Authorization` + `Accept: application/octet-stream`.
+الـworkflow بيحل ده لوحده: لو الـ`apk_url` على شكل `releases/download` بيدوّر على الـasset id الأول ويجيب من الـAPI.
+
 **ملاحظة مهمة عن `mushaf-apk`**: الريبو ده **public** فعلًا (اتأكدت من الـAPI: `private=false`)، وفيه APKs المصحف 2.0.5 لحد 2.4.3 منشورة. فرفع 2.8.0 هناك مش بيكشف حاجة جديدة — لكن لو المطلوب إنه يفضل خاص، استخدم `apk-staging`.
 
 ### الـoutputs
@@ -73,7 +77,11 @@ curl -sS -X POST -H "Authorization: Bearer $T" -H "Accept: application/vnd.githu
 
 | run | التطبيق | تفصيل | الإجمالي | النتيجة |
 |---|---|---|---|---|
-| [51925263716](https://github.com/mahmmudbasha2014-boop/emu-ci/actions/runs/51925263716) | mushaf 2.7.0 **unsigned** (CI وقّعه بـdebug) | تنزيل صورة النظام ٦٥ث · إقلاع الإمولاتور ١٠٧ث · تثبيت+فتح+انتظار ٥٠ث | **٢٧٤ ث = ٤:٣٤** | نجاح · لقطة ١٠٨٠×٢٣٤٠ · sd=٠.٢٨ · ١٤٧٧ لون |
+| [51925263716](https://github.com/mahmmudbasha2014-boop/emu-ci/actions/runs/51925263716) | mushaf 2.7.0 **unsigned** (CI وقّعه بـdebug) · api 33 | تنزيل صورة النظام ٦٥ث · إقلاع الإمولاتور ١٠٧ث · تثبيت+فتح+انتظار ٥٠ث | **٢٧٤ ث = ٤:٣٤** | نجاح · لقطة ١٠٨٠×٢٣٤٠ · sd=٠.٢٨ |
+| [51925933382](https://github.com/mahmmudbasha2014-boop/emu-ci/actions/runs/51925933382) | matube 1.22 (arm64-only) · api 35 | نفس المراحل، صورة أندرويد ١٥ | **~٢٧٠ ث** | نجاح · sd=٠.٠٨ (واجهة داكنة) · ٥١٠٩ لون |
+| [51926658962](https://github.com/mahmmudbasha2014-boop/emu-ci/actions/runs/51926658962) | adhkari 3.2 من **ريبو خاص** (`apk-staging`) · api 35 | حل الـasset عن طريق الـAPI + تنزيل بتوكن | **٢١٦ ث = ٣:٣٦** | نجاح · sd=٠.٢٧ · ٥٦١١ لون |
+
+**api 33 مابيشغّلش أي APK فيه مكتبات arm64 بس** — matube مثال، بيرفض بـ`INSTALL_FAILED_NO_MATCHING_ABIS`. api 35 (أندرويد ١٥) بيحوّل arm64 فبيشتغل.
 
 أول run على api level جديد بيطول ~دقيقة زيادة (تنزيل صورة النظام). الـruns اللي بعدها على نفس الـimage بتستغل الـcache.
 
