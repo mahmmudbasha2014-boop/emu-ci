@@ -1,0 +1,201 @@
+name: emu-shot
+
+# One path: boot an Android emulator (KVM), install an APK, launch it,
+# take a PNG screenshot, check the screenshot is a real frame, and publish
+# it back into this repo so any agent can fetch it with a plain curl.
+#
+# Trigger it with (token file comes from `tools vault write-file`):
+#   TOKEN="$(cat /home/sandbox/.vault/github-token-agent-app-builds-30-days-repo-workflow-087399/password)"
+#   curl -sS -X POST -H "Authorization: Bearer $TOKEN" \
+#     -H "Accept: application/vnd.github+json" \
+#     https://api.github.com/repos/mahmmudbasha2014-boop/emu-ci/actions/workflows/emu-shot.yml/dispatches \
+#     -d '{"ref":"main","inputs":{"apk_url":"https://.../app.apk","shot_name":"appname"}}'
+
+on:
+  workflow_dispatch:
+    inputs:
+      apk_url:
+        description: 'Direct URL of the .apk to test (must be fetchable without cookies)'
+        required: true
+      apk_sha256:
+        description: 'Expected SHA-256 of the APK (empty = skip the check)'
+        required: false
+        default: ''
+      package:
+        description: 'Package name (empty = auto-detect from the APK manifest)'
+        required: false
+        default: ''
+      activity:
+        description: 'Launch activity (empty = auto-detect)'
+        required: false
+        default: ''
+      wait_seconds:
+        description: 'Seconds to wait after launch before the screenshot'
+        required: false
+        default: '12'
+      shot_name:
+        description: 'Name for this run (no spaces), used in the file names'
+        required: false
+        default: 'shot'
+
+permissions:
+  contents: write
+
+jobs:
+  shot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      IN_PKG: ${{ github.event.inputs.package }}
+      IN_ACT: ${{ github.event.inputs.activity }}
+      WAIT_SECONDS: ${{ github.event.inputs.wait_seconds }}
+      SHOT_NAME: ${{ github.event.inputs.shot_name }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Clock start
+        run: echo "T0=$(date +%s)" >> "$GITHUB_ENV"
+
+      - name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' \
+            | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+          ls -l /dev/kvm
+
+      - name: Fetch the APK
+        env:
+          APK_URL: ${{ github.event.inputs.apk_url }}
+          APK_SHA: ${{ github.event.inputs.apk_sha256 }}
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/apk shots
+          curl -fL --retry 3 --retry-delay 3 -o /tmp/apk/app.apk "$APK_URL"
+          ls -l /tmp/apk/app.apk
+          sha256sum /tmp/apk/app.apk
+          if [ -n "$APK_SHA" ]; then
+            echo "$APK_SHA  /tmp/apk/app.apk" | sha256sum -c -
+          fi
+
+      - name: Signature check, debug-sign when unsigned
+        run: |
+          set -euo pipefail
+          BT="$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -1)"
+          echo "BUILD_TOOLS=$BT" >> "$GITHUB_ENV"
+          if "$BT/apksigner" verify /tmp/apk/app.apk >/dev/null 2>&1; then
+            echo "SIGNATURE: present, installing the APK unchanged"
+            cp /tmp/apk/app.apk /tmp/apk/install.apk
+          else
+            echo "SIGNATURE: absent -> zipalign + debug-key signing (emulator only, never for release)"
+            keytool -genkeypair -keystore /tmp/apk/debug.keystore -storepass android -keypass android \
+              -alias emuci -keyalg RSA -keysize 2048 -validity 10000 -dname "CN=emu-ci" >/dev/null 2>&1
+            "$BT/zipalign" -p -f 4 /tmp/apk/app.apk /tmp/apk/aligned.apk
+            "$BT/apksigner" sign --ks /tmp/apk/debug.keystore --ks-pass pass:android \
+              --key-pass pass:android --out /tmp/apk/install.apk /tmp/apk/aligned.apk
+            "$BT/apksigner" verify --print-certs /tmp/apk/install.apk | head -5
+          fi
+          echo "INSTALL_APK=/tmp/apk/install.apk" >> "$GITHUB_ENV"
+
+      - name: Detect package and launch activity
+        run: |
+          set -euo pipefail
+          BADGING="$("$BUILD_TOOLS/aapt2" dump badging "$INSTALL_APK" 2>/dev/null || true)"
+          printf '%s\n' "$BADGING" | grep -E '^package:|^launchable-activity:' || true
+          DET_PKG="$(printf '%s\n' "$BADGING" | sed -n "s/^package: name='\([^']*\)'.*/\1/p" | head -1)"
+          DET_ACT="$(printf '%s\n' "$BADGING" | sed -n "s/^launchable-activity: name='\([^']*\)'.*/\1/p" | head -1)"
+          PKG="${IN_PKG:-$DET_PKG}"
+          ACT="${IN_ACT:-$DET_ACT}"
+          if [ -z "$PKG" ] || [ -z "$ACT" ]; then
+            echo "COULD NOT DETERMINE PACKAGE/ACTIVITY (pkg='$PKG' act='$ACT')"
+            exit 1
+          fi
+          echo "PKG=$PKG" >> "$GITHUB_ENV"
+          echo "ACT=$ACT" >> "$GITHUB_ENV"
+          echo "target: $PKG/$ACT"
+
+      - name: Emulator: install, launch, screenshot
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 33
+          target: google_apis
+          arch: x86_64
+          profile: pixel_5
+          disable-animations: true
+          ram-size: 3072M
+          disk-size: 6144M
+          emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim
+          script: |
+            set -uo pipefail
+            echo "== adb devices"; timeout 20 adb devices
+            b=""
+            for i in $(seq 1 90); do
+              b="$(timeout 20 adb shell getprop sys.boot_completed 2>/dev/null | tr -d '\r')"
+              if [ "$b" = "1" ]; then echo "boot_completed=1 after $i polls"; break; fi
+              if [ $((i % 6)) -eq 0 ]; then echo "waiting for boot: $i polls ($(date +%T))"; timeout 20 adb devices; fi
+              sleep 5
+            done
+            if [ "$b" != "1" ]; then
+              echo "BOOT FAILED after 90 polls"
+              timeout 20 adb devices
+              exit 1
+            fi
+            timeout 20 adb shell input keyevent 82 || true
+            echo "== install"; timeout 300 adb install -r -g "$INSTALL_APK" 2>&1 | tail -5
+            echo "== launch $PKG/$ACT"
+            timeout 90 adb shell am start -W -n "$PKG/$ACT" 2>&1 | tail -12
+            sleep "${WAIT_SECONDS:-12}"
+            echo "== resumed activity"
+            timeout 20 adb shell dumpsys activity activities 2>/dev/null \
+              | grep -m3 -E 'mResumedActivity|topResumedActivity' || true
+            mkdir -p shots
+            timeout 40 adb exec-out screencap -p > "shots/${SHOT_NAME}-${GITHUB_RUN_ID}-01_launch.png"
+            ls -l shots/
+            timeout 60 adb shell uiautomator dump /sdcard/ui.xml >/dev/null 2>&1 || true
+            timeout 20 adb shell cat /sdcard/ui.xml > "shots/${SHOT_NAME}-${GITHUB_RUN_ID}-ui.xml" 2>/dev/null || true
+            timeout 20 adb logcat -d -t 500 > "shots/${SHOT_NAME}-${GITHUB_RUN_ID}-logcat.txt" 2>/dev/null || true
+            echo "== crash check"
+            grep -E 'FATAL EXCEPTION|ANR in' "shots/${SHOT_NAME}-${GITHUB_RUN_ID}-logcat.txt" | head -5 \
+              || echo "no FATAL EXCEPTION in the last 500 log lines"
+            echo "== ui text sample"
+            grep -o 'text="[^"]\+"' "shots/${SHOT_NAME}-${GITHUB_RUN_ID}-ui.xml" | head -20 || true
+
+      - name: Is the screenshot a real frame
+        if: always()
+        run: |
+          set -uo pipefail
+          f="$(ls shots/*-01_launch.png 2>/dev/null | head -1)"
+          if [ -z "$f" ]; then echo "NO SCREENSHOT FILE"; exit 1; fi
+          command -v identify >/dev/null 2>&1 || { sudo apt-get update -qq && sudo apt-get install -y -qq imagemagick; }
+          identify -format 'size=%wx%h mean=%[fx:mean] sd=%[fx:standard_deviation] colors=%k\n' "$f"
+          sd="$(identify -format '%[fx:standard_deviation]' "$f")"
+          awk -v sd="$sd" 'BEGIN{ if (sd+0 < 0.02) { print "BLANK-ISH FRAME (sd<0.02) - not proof of anything"; exit 1 } print "FRAME OK (sd=" sd ")" }'
+
+      - name: Publish shots to the repo
+        if: always()
+        run: |
+          set -uo pipefail
+          ls -l shots/ || { echo "no shots dir"; exit 0; }
+          git config user.name "emu-ci"
+          git config user.email "emu-ci@users.noreply.github.com"
+          git add -A shots
+          if git diff --cached --quiet; then echo "nothing to commit"; exit 0; fi
+          git commit -q -m "shots: ${SHOT_NAME} run ${GITHUB_RUN_ID}"
+          for i in 1 2 3; do
+            if git push -q origin "HEAD:${GITHUB_REF_NAME}"; then echo "PUSHED to ${GITHUB_REF_NAME}"; break; fi
+            echo "push retry $i"
+            git pull -q --rebase origin "${GITHUB_REF_NAME}" || true
+            sleep 3
+          done
+          echo "RAW base: https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/${GITHUB_REF_NAME}/shots/"
+          ls -l shots/
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: emu-shot-${{ github.event.inputs.shot_name }}-${{ github.run_id }}
+          path: shots
+
+      - name: Runtime
+        if: always()
+        run: echo "TOTAL_SECONDS=$(( $(date +%s) - T0 ))"
