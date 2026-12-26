@@ -1,0 +1,30 @@
+## files under the app data dir (depth 3)
+/data/data/com.instinct.mushaf/cache/pack/part00
+/data/data/com.instinct.mushaf/cache/pack/part01
+/data/data/com.instinct.mushaf/cache/pack/part02
+/data/data/com.instinct.mushaf/cache/pack/part03
+/data/data/com.instinct.mushaf/cache/pack/pack.zip
+/data/data/com.instinct.mushaf/shared_prefs/mushaf_prefs.xml
+## page image count (p*.webp)
+0
+## du + ls of files dir
+8.0K	/data/data/com.instinct.mushaf/files
+total 0
+## cache/pack listing (the staging copies) + sizes
+total 20
+-rw------- 1 u0_a209 u0_a209_cache 0 2026-12-26 09:33 pack.zip
+-rw------- 1 u0_a209 u0_a209_cache 0 2026-12-26 09:33 part00
+-rw------- 1 u0_a209 u0_a209_cache 0 2026-12-26 09:33 part01
+-rw------- 1 u0_a209 u0_a209_cache 0 2026-12-26 09:33 part02
+-rw------- 1 u0_a209 u0_a209_cache 0 2026-12-26 09:33 part03
+## sha256 of every file in cache/pack
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  /data/data/com.instinct.mushaf/cache/pack/pack.zip
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  /data/data/com.instinct.mushaf/cache/pack/part00
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  /data/data/com.instinct.mushaf/cache/pack/part01
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  /data/data/com.instinct.mushaf/cache/pack/part02
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  /data/data/com.instinct.mushaf/cache/pack/part03
+## expected part size from the apk: 22895036 bytes each
+## sha256 of anything the app wrote (.bin/.pack/.zip, depth 1-2)
+installed apk: /data/app/~~wDLc_w3r1ilzinM1V52URw==/com.instinct.mushaf-K0tVKuJrA-MKqV0Eu5_VBA==/base.apk
+-rw-r--r-- 1 runner runner 91580144 Dec 26 09:34 /tmp/pack.bin
+7c496709439899eba42f0acfa9dafd38666c76f6a3d7ed632809af56e2422f59  /tmp/pack.bin

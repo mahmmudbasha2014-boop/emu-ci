@@ -1,0 +1,27 @@
+--------- beginning of main
+12-26 09:33:54.814  2498  2498 I instinct.mushaf: Using CollectorTypeCMC GC.
+12-26 09:33:54.814  2498  2498 W instinct.mushaf: Unexpected CPU variant for x86: x86_64.
+12-26 09:33:54.814  2498  2498 W instinct.mushaf: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, default
+12-26 09:33:54.816  2498  2498 E instinct.mushaf: Not starting debugger since process cannot load the jdwp agent.
+12-26 09:33:54.817  2498  2498 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-26 09:33:54.977  2498  2498 W ziparchive: Unable to open '/data/app/~~wDLc_w3r1ilzinM1V52URw==/com.instinct.mushaf-K0tVKuJrA-MKqV0Eu5_VBA==/base.dm': No such file or directory
+12-26 09:33:54.977  2498  2498 W ziparchive: Unable to open '/data/app/~~wDLc_w3r1ilzinM1V52URw==/com.instinct.mushaf-K0tVKuJrA-MKqV0Eu5_VBA==/base.dm': No such file or directory
+12-26 09:33:55.701  2498  2498 D nativeloader: Configuring clns-7 for other apk /data/app/~~wDLc_w3r1ilzinM1V52URw==/com.instinct.mushaf-K0tVKuJrA-MKqV0Eu5_VBA==/base.apk. target_sdk_version=33, uses_libraries=, library_path=/data/app/~~wDLc_w3r1ilzinM1V52URw==/com.instinct.mushaf-K0tVKuJrA-MKqV0Eu5_VBA==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.instinct.mushaf
+12-26 09:33:55.737  2498  2498 V GraphicsEnvironment: Currently set values for:
+12-26 09:33:55.737  2498  2498 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+12-26 09:33:55.737  2498  2498 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+12-26 09:33:55.737  2498  2498 V GraphicsEnvironment: Global.Settings values are invalid: number of packages: 0, number of values: 0
+12-26 09:33:55.737  2498  2498 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+12-26 09:33:55.896  2498  2498 D AppCompatDelegate: Checking for metadata for AppLocalesMetadataHolderService : Service not found
+12-26 09:33:55.939  2498  2498 D CompatChangeReporter: Compat change id reported: 210923482; UID 10209; state: ENABLED
+12-26 09:33:56.081  2498  2498 W HWUI    : Unknown dataspace 0
+12-26 09:33:56.190  2498  2533 I EGL_emulation: Opening libGLESv1_CM_emulation.so
+12-26 09:33:56.190  2498  2533 I EGL_emulation: Opening libGLESv2_emulation.so
+12-26 09:33:56.194  2498  2498 W RecyclerView: No adapter attached; skipping layout
+12-26 09:33:56.195  2498  2533 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-26 09:33:56.241  2498  2533 I Gralloc4: mapper 4.x is not supported
+12-26 09:33:56.849  2498  2498 I Choreographer: Skipped 39 frames!  The application may be doing too much work on its main thread.
+12-26 09:33:56.864  2498  2507 I HWUI    : Davey! duration=747ms; Flags=1, FrameTimelineVsyncId=3989, IntendedVsync=50796249142, Vsync=50796249142, InputEventId=0, HandleInputStart=50810660380, AnimationStart=50810660730, PerformTraversalsStart=50810660901, DrawStart=50986503208, FrameDeadline=50812915808, FrameInterval=50810657906, FrameStartTime=16666666, SyncQueued=50997271832, SyncStart=50999575142, IssueDrawCommandsStart=51000964727, SwapBuffers=51357064914, FrameCompleted=51545557442, DequeueBufferDuration=37279, QueueBufferDuration=27996648, GpuCompleted=51545450943, SwapBuffersCompleted=51545557442, DisplayPresentTime=72904454231359566, CommandSubmissionCompleted=51357064914, 
+12-26 09:33:56.933  2498  2571 I HWUI    : Davey! duration=716ms; Flags=0, FrameTimelineVsyncId=4027, IntendedVsync=50896249138, Vsync=51546249112, InputEventId=0, HandleInputStart=51546663427, AnimationStart=51546663818, PerformTraversalsStart=51546837101, DrawStart=51546857790, FrameDeadline=51562915778, FrameInterval=51546543754, FrameStartTime=16666666, SyncQueued=51547354317, SyncStart=51547629821, IssueDrawCommandsStart=51547713477, SwapBuffers=51562869853, FrameCompleted=51613311753, DequeueBufferDuration=2554, QueueBufferDuration=487139, GpuCompleted=51613311753, SwapBuffersCompleted=51608197828, DisplayPresentTime=144115222452437076, CommandSubmissionCompleted=51562869853, 
+12-26 09:33:58.347  2498  2533 D EGL_emulation: app_time_stats: avg=282.32ms min=39.98ms max=951.48ms count=4
+12-26 09:34:05.488  2498  2503 I instinct.mushaf: Background concurrent mark compact GC freed 12MB AllocSpace bytes, 68(19MB) LOS objects, 49% free, 14MB/28MB, paused 319us,3.234ms total 141.823ms
