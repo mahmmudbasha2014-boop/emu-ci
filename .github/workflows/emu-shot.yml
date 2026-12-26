@@ -33,6 +33,10 @@ on:
         description: 'Seconds to wait after launch before the screenshot'
         required: false
         default: '12'
+      probe:
+        description: "'true' = after the screenshot, dump app data, page count, on-device hashes, app log"
+        required: false
+        default: 'true'
       second_wait:
         description: 'Extra seconds, then a second screenshot (-02_later.png). 0 = off'
         required: false
@@ -62,6 +66,7 @@ jobs:
       IN_ACT: ${{ github.event.inputs.activity }}
       WAIT_SECONDS: ${{ github.event.inputs.wait_seconds }}
       SECOND_WAIT: ${{ github.event.inputs.second_wait }}
+      PROBE: ${{ github.event.inputs.probe }}
       SHOT_NAME: ${{ github.event.inputs.shot_name }}
     steps:
       - uses: actions/checkout@v4
