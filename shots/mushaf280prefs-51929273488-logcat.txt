@@ -1,0 +1,606 @@
+--------- beginning of main
+12-26 09:40:19.364  1352  1352 I InputMethodEntryManager: InputMethodEntryManager$4.onSuccess():806 Success load entries: [LanguageTagVariantTuple{languageTag=en-US, variant=qwerty}], resetImplicitlyEnabledEntries=false, initialized=true
+12-26 09:40:19.364  1352  1352 I InputMethodEntryManager: InputMethodEntryManager.updateEnabledInputMethodEntries():1001 Enabled entries are not changed: current=kct{languageTag=en-US, variant=qwerty, hasLocalizedResources=true, conditionCacheKey=_cache_additional_ime_defs_for_condition_change=false_cache_ime_defs_for_condition_change=false_device=phone_device_size=default_enable_flick_symbols=false_enable_more_candidates_view_for_multilingual=false_enable_number_row=false_enable_preemptive_decode=true_enable_secondary_digits=true_enable_secondary_symbols=false_enable_show_foldable_layout_on_small_tablet=true_expressions=normal_four_or_more_letter_rows=false_keyboard_mode=normal_language=en-US_orientation=portrait_physical_keyboard=qwerty_rtl_layout=false_show_secondary_digits=true_show_suggestions=true_split_with_duplicate_keys=true_variant=qwerty, imeDef.stringId=ime_english_united_states, imeDef.className=com.google.android.apps.inputmethod.libs.latin5.LatinIme, imeDef.languageTag=en-US}, pending=null, enabled=[kct{languageTag=en-US, variant=qwerty, hasLocalizedResources=true, conditionCacheKey=_cache_additional_ime_defs_for_condition_change=false_cache_ime_defs_for_condition_change=false_device=phone_device_size=default_enable_flick_symbols=false_enable_more_candidates_view_for_multilingual=false_enable_number_row=false_enable_preemptive_decode=true_enable_secondary_digits=true_enable_secondary_symbols=false_enable_show_foldable_layout_on_small_tablet=true_expressions=normal_four_or_more_letter_rows=false_keyboard_mode=normal_language=en-US_orientation=portrait_physical_keyboard=qwerty_rtl_layout=false_show_secondary_digits=true_show_suggestions=true_split_with_duplicate_keys=true_variant=qwerty, imeDef.stringId=ime_english_united_states, imeDef.className=com.google.android.apps.inputmethod.libs.latin5.LatinIme, imeDef.languageTag=en-US}]
+12-26 09:40:19.364  1352  1352 I InputMethodEntryManager: InputMethodEntryManager.resetLanguages():2621 resetLanguages(): languages={ja-JP}, conditionName=ja_enable_12keys_longpress_delay
+12-26 09:40:19.364  1352  1352 I ImeDefCache: ImeDefCache.clearCacheForLanguages():387 clearCacheForLanguages(): []
+12-26 09:40:19.364  1352  1352 I AdditionalImeDefCache: AdditionalImeDefCache.clearAdditionalImeDefsForCondition():420 clearAdditionalImeDefsForCondition() clear tasks: []
+12-26 09:40:19.364  1352  1352 I AdditionalImeDefCache: AdditionalImeDefCache.clearAdditionalImeDefsForCondition():435 clearAdditionalImeDefsForCondition() clear additional ImeDefs: []
+12-26 09:40:19.364  1352  1352 I InputMethodEntryManager: InputMethodEntryManager.resetLanguages():2634 Clear cache for languages: {ja-JP}, changed=false
+12-26 09:40:19.364  1352  1352 I InputMethodEntryManager: InputMethodEntryManager.startLoadingInputMethodEntrySettings():700 Start loading input method entry settings: [LanguageTagVariantTuple{languageTag=en-US, variant=qwerty}]
+12-26 09:40:19.364  1352  1352 I InputMethodEntryManager: InputMethodEntryManager.updateInputMethodEntrySettingsLoadingTask():787 update loading task with resetImplicitlyEnabledEntries is false
+12-26 09:40:19.364  1352  1352 I InputMethodEntryManager: InputMethodEntryManager$4.onSuccess():806 Success load entries: [LanguageTagVariantTuple{languageTag=en-US, variant=qwerty}], resetImplicitlyEnabledEntries=false, initialized=true
+12-26 09:40:19.365  1352  1352 I InputMethodEntryManager: InputMethodEntryManager.updateEnabledInputMethodEntries():1001 Enabled entries are not changed: current=kct{languageTag=en-US, variant=qwerty, hasLocalizedResources=true, conditionCacheKey=_cache_additional_ime_defs_for_condition_change=false_cache_ime_defs_for_condition_change=false_device=phone_device_size=default_enable_flick_symbols=false_enable_more_candidates_view_for_multilingual=false_enable_number_row=false_enable_preemptive_decode=true_enable_secondary_digits=true_enable_secondary_symbols=false_enable_show_foldable_layout_on_small_tablet=true_expressions=normal_four_or_more_letter_rows=false_keyboard_mode=normal_language=en-US_orientation=portrait_physical_keyboard=qwerty_rtl_layout=false_show_secondary_digits=true_show_suggestions=true_split_with_duplicate_keys=true_variant=qwerty, imeDef.stringId=ime_english_united_states, imeDef.className=com.google.android.apps.inputmethod.libs.latin5.LatinIme, imeDef.languageTag=en-US}, pending=null, enabled=[kct{languageTag=en-US, variant=qwerty, hasLocalizedResources=true, conditionCacheKey=_cache_additional_ime_defs_for_condition_change=false_cache_ime_defs_for_condition_change=false_device=phone_device_size=default_enable_flick_symbols=false_enable_more_candidates_view_for_multilingual=false_enable_number_row=false_enable_preemptive_decode=true_enable_secondary_digits=true_enable_secondary_symbols=false_enable_show_foldable_layout_on_small_tablet=true_expressions=normal_four_or_more_letter_rows=false_keyboard_mode=normal_language=en-US_orientation=portrait_physical_keyboard=qwerty_rtl_layout=false_show_secondary_digits=true_show_suggestions=true_split_with_duplicate_keys=true_variant=qwerty, imeDef.stringId=ime_english_united_states, imeDef.className=com.google.android.apps.inputmethod.libs.latin5.LatinIme, imeDef.languageTag=en-US}]
+12-26 09:40:19.365  1352  1352 I InputMethodEntryManager: InputMethodEntryManager.resetLanguages():2621 resetLanguages(): languages={ja-JP}, conditionName=ja_enable_popup_slideup_padding
+12-26 09:40:19.365  1173  1185 I .gms.persistent: Background concurrent mark compact GC freed 22MB AllocSpace bytes, 14(404KB) LOS objects, 49% free, 20MB/41MB, paused 7.178ms,1.689ms total 260.975ms
+12-26 09:40:19.365  1352  1751 I PhenotypeBackgroundRecv: Successfully updated snapshot for com.google.android.gms.icing.mdd#com.google.android.inputmethod.latin
+12-26 09:40:19.365  1352  1352 I ImeDefCache: ImeDefCache.clearCacheForLanguages():387 clearCacheForLanguages(): []
+12-26 09:40:19.365  1352  1352 I AdditionalImeDefCache: AdditionalImeDefCache.clearAdditionalImeDefsForCondition():420 clearAdditionalImeDefsForCondition() clear tasks: []
+12-26 09:40:19.365  1352  1352 I AdditionalImeDefCache: AdditionalImeDefCache.clearAdditionalImeDefsForCondition():435 clearAdditionalImeDefsForCondition() clear additional ImeDefs: []
+12-26 09:40:19.365  1352  1352 I InputMethodEntryManager: InputMethodEntryManager.resetLanguages():2634 Clear cache for languages: {ja-JP}, changed=false
+12-26 09:40:19.366  1352  1352 I InputMethodEntryManager: InputMethodEntryManager.startLoadingInputMethodEntrySettings():700 Start loading input method entry settings: [LanguageTagVariantTuple{languageTag=en-US, variant=qwerty}]
+12-26 09:40:19.366  1352  1352 I InputMethodEntryManager: InputMethodEntryManager.updateInputMethodEntrySettingsLoadingTask():787 update loading task with resetImplicitlyEnabledEntries is false
+12-26 09:40:19.366  1352  1352 I InputMethodEntryManager: InputMethodEntryManager$4.onSuccess():806 Success load entries: [LanguageTagVariantTuple{languageTag=en-US, variant=qwerty}], resetImplicitlyEnabledEntries=false, initialized=true
+12-26 09:40:19.366  1352  1352 I InputMethodEntryManager: InputMethodEntryManager.updateEnabledInputMethodEntries():1001 Enabled entries are not changed: current=kct{languageTag=en-US, variant=qwerty, hasLocalizedResources=true, conditionCacheKey=_cache_additional_ime_defs_for_condition_change=false_cache_ime_defs_for_condition_change=false_device=phone_device_size=default_enable_flick_symbols=false_enable_more_candidates_view_for_multilingual=false_enable_number_row=false_enable_preemptive_decode=true_enable_secondary_digits=true_enable_secondary_symbols=false_enable_show_foldable_layout_on_small_tablet=true_expressions=normal_four_or_more_letter_rows=false_keyboard_mode=normal_language=en-US_orientation=portrait_physical_keyboard=qwerty_rtl_layout=false_show_secondary_digits=true_show_suggestions=true_split_with_duplicate_keys=true_variant=qwerty, imeDef.stringId=ime_english_united_states, imeDef.className=com.google.android.apps.inputmethod.libs.latin5.LatinIme, imeDef.languageTag=en-US}, pending=null, enabled=[kct{languageTag=en-US, variant=qwerty, hasLocalizedResources=true, conditionCacheKey=_cache_additional_ime_defs_for_condition_change=false_cache_ime_defs_for_condition_change=false_device=phone_device_size=default_enable_flick_symbols=false_enable_more_candidates_view_for_multilingual=false_enable_number_row=false_enable_preemptive_decode=true_enable_secondary_digits=true_enable_secondary_symbols=false_enable_show_foldable_layout_on_small_tablet=true_expressions=normal_four_or_more_letter_rows=false_keyboard_mode=normal_language=en-US_orientation=portrait_physical_keyboard=qwerty_rtl_layout=false_show_secondary_digits=true_show_suggestions=true_split_with_duplicate_keys=true_variant=qwerty, imeDef.stringId=ime_english_united_states, imeDef.className=com.google.android.apps.inputmethod.libs.latin5.LatinIme, imeDef.languageTag=en-US}]
+12-26 09:40:19.367  1352  1352 I InputMethodEntryManager: InputMethodEntryManager.resetLanguages():2621 resetLanguages(): languages={zh-HK}, conditionName=spread_cantonese_romanization_keyboards
+12-26 09:40:19.367  1352  1352 I ImeDefCache: ImeDefCache.clearCacheForLanguages():387 clearCacheForLanguages(): []
+12-26 09:40:19.368  1352  1352 I AdditionalImeDefCache: AdditionalImeDefCache.clearAdditionalImeDefsForCondition():420 clearAdditionalImeDefsForCondition() clear tasks: []
+12-26 09:40:19.368  1352  1352 I AdditionalImeDefCache: AdditionalImeDefCache.clearAdditionalImeDefsForCondition():435 clearAdditionalImeDefsForCondition() clear additional ImeDefs: []
+12-26 09:40:19.368  1352  1352 I InputMethodEntryManager: InputMethodEntryManager.resetLanguages():2634 Clear cache for languages: {zh-HK}, changed=false
+12-26 09:40:19.369   555   832 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-26 09:40:19.369   555   832 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-26 09:40:19.370  1352  1352 I InputMethodEntryManager: InputMethodEntryManager.startLoadingInputMethodEntrySettings():700 Start loading input method entry settings: [LanguageTagVariantTuple{languageTag=en-US, variant=qwerty}]
+12-26 09:40:19.370  1352  1352 I InputMethodEntryManager: InputMethodEntryManager.updateInputMethodEntrySettingsLoadingTask():787 update loading task with resetImplicitlyEnabledEntries is false
+12-26 09:40:19.370  1352  1352 I InputMethodEntryManager: InputMethodEntryManager$4.onSuccess():806 Success load entries: [LanguageTagVariantTuple{languageTag=en-US, variant=qwerty}], resetImplicitlyEnabledEntries=false, initialized=true
+12-26 09:40:19.370  1352  1352 I InputMethodEntryManager: InputMethodEntryManager.updateEnabledInputMethodEntries():1001 Enabled entries are not changed: current=kct{languageTag=en-US, variant=qwerty, hasLocalizedResources=true, conditionCacheKey=_cache_additional_ime_defs_for_condition_change=false_cache_ime_defs_for_condition_change=false_device=phone_device_size=default_enable_flick_symbols=false_enable_more_candidates_view_for_multilingual=false_enable_number_row=false_enable_preemptive_decode=true_enable_secondary_digits=true_enable_secondary_symbols=false_enable_show_foldable_layout_on_small_tablet=true_expressions=normal_four_or_more_letter_rows=false_keyboard_mode=normal_language=en-US_orientation=portrait_physical_keyboard=qwerty_rtl_layout=false_show_secondary_digits=true_show_suggestions=true_split_with_duplicate_keys=true_variant=qwerty, imeDef.stringId=ime_english_united_states, imeDef.className=com.google.android.apps.inputmethod.libs.latin5.LatinIme, imeDef.languageTag=en-US}, pending=null, enabled=[kct{languageTag=en-US, variant=qwerty, hasLocalizedResources=true, conditionCacheKey=_cache_additional_ime_defs_for_condition_change=false_cache_ime_defs_for_condition_change=false_device=phone_device_size=default_enable_flick_symbols=false_enable_more_candidates_view_for_multilingual=false_enable_number_row=false_enable_preemptive_decode=true_enable_secondary_digits=true_enable_secondary_symbols=false_enable_show_foldable_layout_on_small_tablet=true_expressions=normal_four_or_more_letter_rows=false_keyboard_mode=normal_language=en-US_orientation=portrait_physical_keyboard=qwerty_rtl_layout=false_show_secondary_digits=true_show_suggestions=true_split_with_duplicate_keys=true_variant=qwerty, imeDef.stringId=ime_english_united_states, imeDef.className=com.google.android.apps.inputmethod.libs.latin5.LatinIme, imeDef.languageTag=en-US}]
+12-26 09:40:19.371  1352  1352 W AccessPointsManager: AccessPointsManager.addAccessPoint():806 The holder controller #0x7f0b2066 is not registered
+12-26 09:40:19.373   555   832 D InetDiagMessage: Destroyed live tcp sockets for uids={10128} in 5ms
+12-26 09:40:19.375  1173  1187 W .gms.persistent: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/YouTube/YouTube.apk' with 1 weak references
+12-26 09:40:19.375  1173  1187 W .gms.persistent: ApkAssets: Deleting an ApkAssets object '<empty> and /product/priv-app/Velvet/Velvet.apk' with 1 weak references
+12-26 09:40:19.376  1173  1187 W .gms.persistent: ApkAssets: Deleting an ApkAssets object '<empty> and /product/priv-app/PrebuiltBugle/PrebuiltBugle.apk' with 1 weak references
+12-26 09:40:19.376  1173  1187 W .gms.persistent: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/SoundPickerPrebuilt/SoundPickerPrebuilt.apk' with 1 weak references
+12-26 09:40:19.377  1173  1187 W .gms.persistent: ApkAssets: Deleting an ApkAssets object '<empty> and /product/priv-app/ConfigUpdater/ConfigUpdater.apk' with 1 weak references
+12-26 09:40:19.381  1173  1187 W .gms.persistent: ApkAssets: Deleting an ApkAssets object '<empty> and /product/priv-app/SafetyHubPrebuilt/SafetyHubPrebuilt.apk' with 1 weak references
+12-26 09:40:19.390  1648  3098 W TimedProcessReaper: Scheduling killing of process to refresh configuration
+12-26 09:40:19.391  1352  1730 I PhenotypeModule: PhenotypeModule.handlePhenotypeConfigurationUpdatesInternal():538 Latency of updating configurations from phenotype (experiment v4): 84
+12-26 09:40:19.392  1352  1730 I PhenotypeModule: PhenotypeModule.handlePhenotypeConfigurationUpdates():478 Latency of updating configurations from phenotype (ExperimentV4): 84
+12-26 09:40:19.393  1352  1730 I PhenotypeModule: PhenotypeModule.handleResult():319 fetchAndUpdate() : Success, hasFlags=true, fetchStatus=2026-12-26 09:40:19{reason=BROADCAST, isFullFetch=true, isEmpty=false, registeredFormFactor=phone, fetchedFormFactor=phone, success=true, failureMessage=null, isDelta=false, fetchedFlagsCount=1039, deletedFlagsCount=0, totalTime=384}
+12-26 09:40:19.397  1648  1648 I PhenotypeBackgroundRecv: Skipping com.google.android.libraries.search.searchbox.user#com.google.android.googlequicksearchbox which doesn't use ProcessStable flags.
+12-26 09:40:19.412  1352  1352 I SpeechPackManager: SpeechPackManager.refreshManifest():374 refreshManifest()
+12-26 09:40:19.412  1352  1352 I SpeechPackManager: SpeechPackManager.registerManifest():473 registerManifest() : https://dl.google.com/android/voice/gboard/terse/superpacks-manifest-20210519.json
+12-26 09:40:19.413  1352  1352 W AccessPointsManager: AccessPointsManager.addAccessPoint():806 The holder controller #0x7f0b2066 is not registered
+12-26 09:40:19.413  1352  1352 I NetworkInfoNotification: NetworkInfoNotification$Listener.onReceive():107 onNetworkAvailable: networkState = NON_METERED, isAirplaneModeOn = false
+12-26 09:40:19.415  1352  1352 I GoogleInputMethodService: GoogleInputMethodService.setShouldResetInputView():4197 Reset input view at next onStartInput()
+12-26 09:40:19.415  1352  1352 I EmojiExtensionHelper: EmojiExtensionHelper.flagsUpdated():142 Received flag change: enable_emoji_tall_view{type=Boolean, finalValue=true, DEFAULT=false, PHENOTYPE=true}.
+12-26 09:40:19.415  1352  1352 I EmojiExtensionHelper: EmojiExtensionHelper.flagsUpdated():142 Received flag change: enable_expression_tablet_layout{type=Boolean, finalValue=true, DEFAULT=false, PHENOTYPE=true}.
+12-26 09:40:19.415  1352  1352 I AbstractOpenableExtension: AbstractOpenableExtension.maybeDestroyExistingKeyboardGroupManager():538 Destroy existing keyboard group manager in fvq
+12-26 09:40:19.415  1352  1352 I AbstractOpenableExtension: AbstractOpenableExtension.createKeyboardGroupManagerListenableFuture():120 Create keyboard group manager listenable future in fvq
+12-26 09:40:19.416  1329  3636 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-26 09:40:19.416  1329  3636 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-26 09:40:19.417  1352  1685 I KeyboardGroupDefParser: KeyboardGroupDefParser.parseKeyboardGroupDef():83 parseKeyboardGroupDef() 2132214033 -> 0_resource_name_obfuscated : WaitTime = 2 ms : RunTime = 0 ms
+12-26 09:40:19.417  1352  1685 I KeyboardGroupDefParser: KeyboardGroupDefParser.parseKeyboardGroupDef():83 parseKeyboardGroupDef() 2132214034 -> 0_resource_name_obfuscated : WaitTime = 1 ms : RunTime = 0 ms
+12-26 09:40:19.420  1352  1352 I AccessPointsListHolderController: AccessPointsListHolderController.removeAccessPoint():304 The access point share is not added
+12-26 09:40:19.422  1352  1352 I HardKeyTracker: HardKeyTracker.registerKeySequence():139 Register key sequence lnk{labelResId=2132019799, callback=cfr@3501389, lastModifier=2, keyCodes=[50], actions=[0]}
+12-26 09:40:19.423  1352  1352 I HardKeyTracker: HardKeyTracker.registerKeySequence():139 Register key sequence lnk{labelResId=2132019804, callback=cfr@b9d5f45, lastModifier=2, keyCodes=[48], actions=[0]}
+12-26 09:40:19.423  1352  1352 I HardKeyTracker: HardKeyTracker.registerKeySequence():139 Register key sequence lnk{labelResId=2132018371, callback=cfr@fb9aac1, lastModifier=2, keyCodes=[39], actions=[0]}
+12-26 09:40:19.423  1352  1352 I HardKeyTracker: HardKeyTracker.registerKeySequence():139 Register key sequence lnk{labelResId=2132019802, callback=cfr@34f8ef2, lastModifier=2, keyCodes=[37], actions=[0]}
+12-26 09:40:19.423  1352  1352 I HardKeyTracker: HardKeyTracker.registerKeySequence():139 Register key sequence lnk{labelResId=2132019803, callback=cfr@405b69f, lastModifier=65536, keyCodes=[76], actions=[0]}
+12-26 09:40:19.424  1352  1352 I HardKeyTracker: HardKeyTracker.unregisterKeySequence():183 Unregister key sequence lnk{labelResId=2132019802, callback=cfr@34f8ef2, lastModifier=2, keyCodes=[37], actions=[0]}
+12-26 09:40:19.424  1352  1352 I HardKeyTracker: HardKeyTracker.registerKeySequence():139 Register key sequence lnk{labelResId=2132019802, callback=cfr@431da97, lastModifier=2, keyCodes=[37], actions=[0]}
+12-26 09:40:19.424  1352  1352 I HardKeyTracker: HardKeyTracker.unregisterKeySequence():183 Unregister key sequence lnk{labelResId=2132019803, callback=cfr@405b69f, lastModifier=65536, keyCodes=[76], actions=[0]}
+12-26 09:40:19.424  1352  1352 I HardKeyTracker: HardKeyTracker.registerKeySequence():139 Register key sequence lnk{labelResId=2132019803, callback=cfr@bc89cee, lastModifier=65536, keyCodes=[76], actions=[0]}
+12-26 09:40:19.424  1352  1352 I WidgetAccessPointsPanelHolderController: WidgetAccessPointsPanelHolderController.removeAccessPoint():188 The access point widget_space does not exist
+12-26 09:40:19.426  1352  1352 I HardKeyTracker: HardKeyTracker.registerKeySequence():139 Register key sequence lnk{labelResId=2132019806, callback=null, lastModifier=2, keyCodes=[8], actions=[0]}
+12-26 09:40:19.426   355   403 I netd    : tetherGetStats() -> {[]} <1.20ms>
+12-26 09:40:19.426  1352  1352 I HardKeyTracker: HardKeyTracker.registerKeySequence():139 Register key sequence lnk{labelResId=2132019808, callback=gnd@8c1d9e, lastModifier=2, keyCodes=[62], actions=[0]}
+12-26 09:40:19.430  1173  3689 I PTCommittedOperation: Receive new configuration for com.google.android.gms.auth_cryptauth
+12-26 09:40:19.431  1352  1684 I AbstractOpenableExtension: AbstractOpenableExtension.createKeyboardGroupManagerListenableFuture():120 Create keyboard group manager listenable future in eid
+12-26 09:40:19.431  1352  1684 I KeyboardGroupDefParser: KeyboardGroupDefParser.parseKeyboardGroupDef():83 parseKeyboardGroupDef() 2132214039 -> 0_resource_name_obfuscated : WaitTime = 0 ms : RunTime = 0 ms
+12-26 09:40:19.435  1352  1730 I DelightKLPDownloader: DelightKLPDownloader.downloadKLPInternal():185 downloading KLP for en_840
+12-26 09:40:19.435  1352  1730 I ManifestedDataDownloader: ManifestedDataDownloader.download():57 downloading manifest https://www.gstatic.com/android/keyboard/dictionarypack/2024070918/metadata.json-perlang/en-840.json?v=2024071002
+12-26 09:40:19.435  1352  1352 I PhenotypeModule: PhenotypeModule.receiveBroadcast():563 onReceive() urgent = false
+12-26 09:40:19.436  1352  1352 I PhenotypeModule: PhenotypeModule.maybeFetchAndUpdate():222 maybeFetchAndUpdate: start new task to fetch
+12-26 09:40:19.436  1352  1730 I DataFileManager: DataFileManager.removeDataWithoutNotify():219 removing data en-US delight
+12-26 09:40:19.437  1352  1352 I BaseClearcutAdapter: BaseClearcutAdapter.lambda$queryAndUpdateUserCheckboxOptIn$1():273 Checkbox = false
+12-26 09:40:19.437  1352  1352 I AbstractOpenableExtension: AbstractOpenableExtension$3.onSuccess():552 KeyboardGroupManager destroyed in fvq.
+12-26 09:40:19.437  1352  1751 I PhenotypeBackgroundRecv: Successfully updated snapshot for com.google.android.libraries.performance.primes#com.google.android.inputmethod.latin
+12-26 09:40:19.441  1352  1541 I HandwritingSuperpacks: HandwritingSuperpacks.register():273 register(): version '86', url 'https://dl.google.com/handwriting/models/handwriting_release.superpack_manifest.20231127.json' [ONLINE]
+12-26 09:40:19.445  1352  1615 I SP      : Scheduling job with delay of 0s for {W:b:u:l, bg}, 1 candidates
+12-26 09:40:19.445  1329  3575 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-26 09:40:19.446  1352  1541 I HandwritingOfflineSuperpacks: HandwritingOfflineSuperpacks.syncInternal():80 no bundled lm for handwriting.
+12-26 09:40:19.447  1352  1541 I HandwritingSuperpacks: HandwritingSuperpacks.register():273 register(): version '86', url 'https://dl.google.com/handwriting/models/handwriting_release.superpack_manifest.20231127.json' [ONLINE]
+12-26 09:40:19.447  1352  1541 I HandwritingOfflineSuperpacks: HandwritingOfflineSuperpacks.syncInternal():80 no bundled lm for handwriting.
+12-26 09:40:19.447  1329  3576 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-26 09:40:19.448  1329  2354 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-26 09:40:19.449  1329  3237 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-26 09:40:19.451  1329  3237 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.auth_cryptauth [CONTEXT service_id=340 ]
+12-26 09:40:19.451  1329  3237 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-26 09:40:19.453  1329  2354 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-26 09:40:19.454  1329  3575 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-26 09:40:19.454  1329  3575 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-26 09:40:19.455  1329  3575 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-26 09:40:19.465  1352  1352 I PhenotypeModule: PhenotypeModule.receiveBroadcast():563 onReceive() urgent = false
+12-26 09:40:19.468  1352  1806 I DownloadManager: DownloadManager.downloadInternal():390 Download for __KLP_manifest_delight__en-840 scheduled with params DownloadParams{allowMetered=true, requireCharging=false, foreground=false, immediately=true, priority=0}
+12-26 09:40:19.468  1352  1806 I DownloadManager: DownloadManager.startDownload():484 start download of __KLP_manifest_delight__en-840
+12-26 09:40:19.478  1173  2085 W PlatformConfigurator: Update for unknown DeviceConfig package com.google.android.gms.auth_cryptauth [CONTEXT service_id=204 ]
+12-26 09:40:19.478  1173  2085 W PlatformConfigurator: daaf: No package exists for config package: com.google.android.gms.auth_cryptauth
+12-26 09:40:19.478  1173  2085 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.b(:com.google.android.gms@242335041@24.23.35 (190800-646585959):233)
+12-26 09:40:19.478  1173  2085 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.a(:com.google.android.gms@242335041@24.23.35 (190800-646585959):29)
+12-26 09:40:19.478  1173  2085 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):207)
+12-26 09:40:19.478  1173  2085 W PlatformConfigurator: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):2)
+12-26 09:40:19.478  1173  2085 W PlatformConfigurator: 	at ajom.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):8)
+12-26 09:40:19.478  1173  2085 W PlatformConfigurator: 	at pkf.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):70)
+12-26 09:40:19.478  1173  2085 W PlatformConfigurator: 	at pke.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):152)
+12-26 09:40:19.478  1173  2085 W PlatformConfigurator: 	at emsz.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):21)
+12-26 09:40:19.478  1173  2085 W PlatformConfigurator: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-26 09:40:19.478  1173  2085 W PlatformConfigurator: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-26 09:40:19.478  1173  2085 W PlatformConfigurator: 	at java.lang.Thread.run(Thread.java:1012)
+12-26 09:40:19.483  1352  1615 I SP      : Scheduling: download registered, 0 started, 0 paused, 1 scheduled, 1 pending: manifests:emoticon_content_description-2022081613 * {W:b:u:l, bg}
+12-26 09:40:19.483  1352  1615 I SuperpacksManagerImpl: SuperpacksManagerImpl$3$1.onFailure():588 emoji.registerManifest() cancelled
+12-26 09:40:19.483  1352  1615 I SP      : Requesting download of URL https://www.gstatic.com/android/keyboard/modelpack/emoji/20240513200046/superpacks_manifest.zip to emoji-2024051320.zip.fetched (constraints: m:b:u:l)
+12-26 09:40:19.486  1352  1615 I SuperpacksManagerImpl: SuperpacksManagerImpl$3$1.onFailure():588 emoticon_content_description.registerManifest() cancelled
+12-26 09:40:19.487  1352  1615 I SP      : Registering emoticon_content_description.2022081613, url: https://www.gstatic.com/android/keyboard/emoticon_content_desc/202208161305/superpacks_manifest.json, constraints: W:*:*:*, flags: bg, requested: 2022081613, current: -1
+12-26 09:40:19.492  1352  1615 I SP      : Registering emoticon_content_description.2022081613, url: https://www.gstatic.com/android/keyboard/emoticon_content_desc/202208161305/superpacks_manifest.json, constraints: W:*:*:*, flags: bg, requested: 2022081613, current: -1
+12-26 09:40:19.493  1352  1755 I SpeechPackManager: SpeechPackManager.lambda$registerManifest$4():483 registerManifest() : Fetching hash 1327534105
+12-26 09:40:19.496  1352  1730 E HandwritingSuperpacksUtil: HandwritingSuperpacksUtil.getPackMappingPackName():40 No pack mapping pack found in []
+12-26 09:40:19.497  1352  1730 I HandwritingSuperpacks: HandwritingSuperpacks.lambda$reloadCache$0():237 updatePackMappingsCache(): pack mapping pack unavailable [ONLINE]
+12-26 09:40:19.498  1352  1756 E HandwritingSuperpacksUtil: HandwritingSuperpacksUtil.getPackMappingPackName():40 No pack mapping pack found in []
+12-26 09:40:19.498  1352  1756 I HandwritingSuperpacks: HandwritingSuperpacks.lambda$reloadCache$0():237 updatePackMappingsCache(): pack mapping pack unavailable [OFFLINE]
+12-26 09:40:19.499  1352  1615 I SP      : Registering dynamic_art.20220108, url: https://www.gstatic.com/android/keyboard/dynamic_art/20220108002302/manifest.json, constraints: *:*:*:*, flags: *, requested: 20220108, current: -1
+12-26 09:40:19.500  1352  1615 I SP      : Registering transformer_concept.2023011913, url: https://www.gstatic.com/android/keyboard/modelpack/transformer_concept/2023011913/superpacks_manifest.json, constraints: *:*:*:*, flags: *, requested: 2023011913, current: -1
+12-26 09:40:19.501  3026  3721 I ConfigUpdater: Update started
+12-26 09:40:19.503  1352  1615 I SP      : Registering handwriting_recognition.86, url: https://dl.google.com/handwriting/models/handwriting_release.superpack_manifest.20231127.json, constraints: m:*:*:*, flags: fg, requested: 86, current: -1
+12-26 09:40:19.506  1352  1615 I SP      : Registering handwriting_recognition.86, url: https://dl.google.com/handwriting/models/handwriting_release.superpack_manifest.20231127.json, constraints: m:*:*:*, flags: fg, requested: 86, current: -1
+12-26 09:40:19.511  1173  2699 I PhenotypeResourceReader: unable to find any Phenotype resource metadata for com.google.android.devicelockcontroller
+12-26 09:40:19.531   355  3814 I resolv  : GetAddrInfoHandler::run: {100 100 100 983140 10152 0}
+12-26 09:40:19.532   355  3815 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-26 09:40:19.532   355  3816 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-26 09:40:19.532   355  3815 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7173914b17f0
+12-26 09:40:19.532   355  3815 I resolv  : doQuery: rcode=0, ancount=8, return value=377
+12-26 09:40:19.533   355  3816 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7172314b0450
+12-26 09:40:19.533   355  3816 I resolv  : doQuery: rcode=0, ancount=8, return value=281
+12-26 09:40:19.534  1352  1615 I SP      : Scheduling job with delay of 0s for {W:b:u:l, bg}, 1 candidates
+12-26 09:40:19.567  1352  1751 I PhenotypeBackgroundRecv: Successfully updated snapshot for com.google.android.gms.learning#com.google.android.inputmethod.latin
+12-26 09:40:19.568  1352  1352 I PhenotypeModule: PhenotypeModule.receiveBroadcast():563 onReceive() urgent = false
+12-26 09:40:19.569  1352  1352 I PhenotypeBackgroundRecv: Skipping com.google.android.inputmethod.latin#com.google.android.inputmethod.latin which doesn't use ProcessStable flags.
+12-26 09:40:19.577  1173  2741 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 83 [CONTEXT service_id=218 ]
+12-26 09:40:19.585  1352  1615 I SP      : Scheduling: download registered, 0 started, 0 paused, 1 scheduled, 1 pending: manifests:emoticon_content_description-2022081613 * {W:b:u:l, bg}
+12-26 09:40:19.586  1352  1615 I SuperpacksManagerImpl: SuperpacksManagerImpl$3$1.onFailure():588 emoticon_content_description.registerManifest() cancelled
+12-26 09:40:19.586  1352  1615 I SuperpacksManagerImpl: SuperpacksManagerImpl$3$1.onFailure():588 emoticon_content_description.registerManifest() cancelled
+12-26 09:40:19.592  1648  1648 I PhenotypeBackgroundRecv: Skipping com.google.android.apps.search.assistant.user#com.google.android.googlequicksearchbox which doesn't use ProcessStable flags.
+12-26 09:40:19.595  1352  1615 I SP      : Registering gboard-small-speech-packs.1327534105, url: https://dl.google.com/android/voice/gboard/terse/superpacks-manifest-20210519.json, constraints: m:b:*:*, flags: *, requested: 1327534105, current: 758538843
+12-26 09:40:19.598  1173  2740 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 80 uptime_millis: 80 exec_start_elapsed_seconds: 83 [CONTEXT service_id=218 ]
+12-26 09:40:19.602  1352  1785 I DownloadManager: DownloadManager$3.onProgress():503 Downloading __KLP_manifest_delight__en-840 with size 467
+12-26 09:40:19.608  1352  1756 I AbstractSyncResultCallback: AbstractSyncResultCallback.onFailure():38 onFailure(): handwriting_recognition.sync cancelled; expected if new request supersedes pending one.
+12-26 09:40:19.615  1352  1615 I SP      : Requesting download of URL https://www.gstatic.com/android/keyboard/dynamic_art/20220108002302/manifest.json to dynamic_art-20220108.fetched (constraints: m:b:u:l)
+12-26 09:40:19.615  1352  1615 I SP      : Requesting download of URL https://www.gstatic.com/android/keyboard/modelpack/transformer_concept/2023011913/superpacks_manifest.json to transformer_concept-2023011913.fetched (constraints: m:b:u:l)
+12-26 09:40:19.615  1352  1615 I SuperpacksManagerImpl: SuperpacksManagerImpl$3$1.onFailure():588 handwriting_recognition.registerManifest() cancelled
+12-26 09:40:19.615  1352  1615 I SP      : Requesting download of URL https://dl.google.com/handwriting/models/handwriting_release.superpack_manifest.20231127.json to handwriting_recognition-86.fetched (constraints: m:b:u:l)
+12-26 09:40:19.642  1352  1615 I SP      : Requesting download of URL https://dl.google.com/android/voice/gboard/terse/superpacks-manifest-20210519.json to gboard-small-speech-packs-1327534105.fetched (constraints: m:b:u:l)
+12-26 09:40:19.644  1173  2699 I PhenotypeResourceReader: unable to find any Phenotype resource metadata for com.google.android.modulemetadata
+12-26 09:40:19.650  1352  1806 I DownloadManager: DownloadManager.downloadInternal():390 Download for __KLP_delight__en-840 scheduled with params DownloadParams{allowMetered=true, requireCharging=false, foreground=true, immediately=false, priority=500}
+--------- beginning of system
+12-26 09:40:19.659   555   647 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-26 09:40:19.660   555   647 D PackageManager: Clear ephemeral installer activity
+12-26 09:40:19.665  1352  1730 E PhenotypeModule: PhenotypeModule.handlePhenotypeConfigurationUpdates():469 Get empty configurations.
+12-26 09:40:19.666  1352  1756 I PhenotypeModule: PhenotypeModule.handleResult():319 fetchAndUpdate() : Success, hasFlags=false, fetchStatus=2026-12-26 09:40:19{reason=BROADCAST, isFullFetch=false, isEmpty=true, registeredFormFactor=phone, fetchedFormFactor=phone, success=true, failureMessage=null, isDelta=false, fetchedFlagsCount=0, deletedFlagsCount=0, totalTime=231}
+12-26 09:40:19.675  3026  3721 I ConfigUpdater: Update started
+12-26 09:40:19.677  1648  2549 W TimedProcessReaper: Scheduling killing of process to refresh configuration
+12-26 09:40:19.678  1173  2328 W PlatformConfigurator: Update for unknown DeviceConfig package com.google.android.gms.kidssettings#com.google.android.gms [CONTEXT service_id=204 ]
+12-26 09:40:19.678  1173  2328 W PlatformConfigurator: daaf: No package exists for config package: com.google.android.gms.kidssettings#com.google.android.gms
+12-26 09:40:19.678  1173  2328 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.b(:com.google.android.gms@242335041@24.23.35 (190800-646585959):233)
+12-26 09:40:19.678  1173  2328 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.a(:com.google.android.gms@242335041@24.23.35 (190800-646585959):29)
+12-26 09:40:19.678  1173  2328 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):207)
+12-26 09:40:19.678  1173  2328 W PlatformConfigurator: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):2)
+12-26 09:40:19.678  1173  2328 W PlatformConfigurator: 	at ajom.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):8)
+12-26 09:40:19.678  1173  2328 W PlatformConfigurator: 	at pkf.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):70)
+12-26 09:40:19.678  1173  2328 W PlatformConfigurator: 	at pke.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):152)
+12-26 09:40:19.678  1173  2328 W PlatformConfigurator: 	at emsz.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):21)
+12-26 09:40:19.678  1173  2328 W PlatformConfigurator: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-26 09:40:19.678  1173  2328 W PlatformConfigurator: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-26 09:40:19.678  1173  2328 W PlatformConfigurator: 	at java.lang.Thread.run(Thread.java:1012)
+12-26 09:40:19.680  1917  3817 D DownloadManager: [7] Starting
+12-26 09:40:19.715  1352  1352 I DownloadManager: DownloadManager.startDownload():484 start download of __KLP_delight__en-840
+12-26 09:40:19.721   355  3818 I resolv  : GetAddrInfoHandler::run: {100 983140 100 983140 10095 0}
+12-26 09:40:19.721   355  3820 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-26 09:40:19.721   355  3820 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7172314b0450
+12-26 09:40:19.721   355  3820 I resolv  : doQuery: rcode=0, ancount=8, return value=281
+12-26 09:40:19.724   355  3819 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-26 09:40:19.724   355  3819 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7173914b17f0
+12-26 09:40:19.724   355  3819 I resolv  : doQuery: rcode=0, ancount=8, return value=377
+12-26 09:40:19.725   555  1698 D ConnectivityService: requestNetwork for uid/pid:10152/1352 activeRequest: null callbackRequest: 125 [NetworkRequest [ REQUEST id=126, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10152 RequestorUid: 10152 RequestorPkg: com.google.android.inputmethod.latin UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647 isUidTracked: false
+12-26 09:40:19.729   555   832 D ConnectivityService: NetReassign [126 : null → 100] [c 0] [a 1] [i 1]
+12-26 09:40:19.731   555   825 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=126, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10152 RequestorUid: 10152 RequestorPkg: com.google.android.inputmethod.latin UnderlyingNetworks: Null] ]
+12-26 09:40:19.731   555   825 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=126, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10152 RequestorUid: 10152 RequestorPkg: com.google.android.inputmethod.latin UnderlyingNetworks: Null] ]
+12-26 09:40:19.732   555   825 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=126, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10152 RequestorUid: 10152 RequestorPkg: com.google.android.inputmethod.latin UnderlyingNetworks: Null] ]
+12-26 09:40:19.732   555   825 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=126, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10152 RequestorUid: 10152 RequestorPkg: com.google.android.inputmethod.latin UnderlyingNetworks: Null] ]
+12-26 09:40:19.732  1917  3817 D TrafficStats: tagSocket(94) with statsTag=0xffffff01, statsUid=10136
+12-26 09:40:19.738  1173  2086 W PlatformConfigurator: Update for unknown DeviceConfig package com.google.android.gms.gaia_experiments#com.google.android.gms [CONTEXT service_id=204 ]
+12-26 09:40:19.738  1173  2086 W PlatformConfigurator: daaf: No package exists for config package: com.google.android.gms.gaia_experiments#com.google.android.gms
+12-26 09:40:19.738  1173  2086 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.b(:com.google.android.gms@242335041@24.23.35 (190800-646585959):233)
+12-26 09:40:19.738  1173  2086 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.a(:com.google.android.gms@242335041@24.23.35 (190800-646585959):29)
+12-26 09:40:19.738  1173  2086 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):207)
+12-26 09:40:19.738  1173  2086 W PlatformConfigurator: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):2)
+12-26 09:40:19.738  1173  2086 W PlatformConfigurator: 	at ajom.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):8)
+12-26 09:40:19.738  1173  2086 W PlatformConfigurator: 	at pkf.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):70)
+12-26 09:40:19.738  1173  2086 W PlatformConfigurator: 	at pke.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):152)
+12-26 09:40:19.738  1173  2086 W PlatformConfigurator: 	at emsz.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):21)
+12-26 09:40:19.738  1173  2086 W PlatformConfigurator: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-26 09:40:19.738  1173  2086 W PlatformConfigurator: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-26 09:40:19.738  1173  2086 W PlatformConfigurator: 	at java.lang.Thread.run(Thread.java:1012)
+12-26 09:40:19.779  1352  1615 I SP      : Successfully got manifest for dynamic_art-manifest: manifests:dynamic_art-20220108
+12-26 09:40:19.784  1352  1359 I putmethod.latin: Background concurrent mark compact GC freed 6764KB AllocSpace bytes, 45(2252KB) LOS objects, 49% free, 10MB/21MB, paused 1.343ms,2.961ms total 102.025ms
+12-26 09:40:19.785  1352  1361 W SP      : File ref is being finalized but wasn't closed, file: main_en_us_2024022600_2[2]
+12-26 09:40:19.785  1352  1361 W SP      : File ref is being finalized but wasn't closed, file: main_en_us_2024022600_2[2]
+12-26 09:40:19.785  1352  1361 W SP      : File ref is being finalized but wasn't closed, file: main_en_us_2024051500_1[2]
+12-26 09:40:19.785  1352  1361 W SP      : File ref is being finalized but wasn't closed, file: main_en_us_2024051500_1[2]
+12-26 09:40:19.788  1352  1615 I SP      : Successfully got manifest for emoji-manifest: manifests:emoji-2024051320
+12-26 09:40:19.790   355  3823 I resolv  : GetAddrInfoHandler::run: {100 100 100 983140 10152 0}
+12-26 09:40:19.790   355  3824 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-26 09:40:19.790   355  3825 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-26 09:40:19.791   355  3825 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7172314aebd0
+12-26 09:40:19.791   355  3825 I resolv  : doQuery: rcode=0, ancount=8, return value=263
+12-26 09:40:19.795  1173  2741 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 83 [CONTEXT service_id=218 ]
+12-26 09:40:19.795   355  3824 I resolv  : res_nsend: used send_dg 359 terrno: 0
+12-26 09:40:19.795   355  3824 I resolv  : doQuery: rcode=0, ancount=8, return value=359
+12-26 09:40:19.798  1173  2699 I PhenotypeResourceReader: unable to find any Phenotype resource metadata for com.google.android.gsf
+12-26 09:40:19.799  1173  2699 I PhenotypeResourceReader: unable to find any Phenotype resource metadata for com.google.android.tag
+12-26 09:40:19.803  1173  2328 W PlatformConfigurator: Update for unknown DeviceConfig package com.google.android.gms.thunderbird [CONTEXT service_id=204 ]
+12-26 09:40:19.803  1173  2328 W PlatformConfigurator: daaf: No package exists for config package: com.google.android.gms.thunderbird
+12-26 09:40:19.803  1173  2328 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.b(:com.google.android.gms@242335041@24.23.35 (190800-646585959):233)
+12-26 09:40:19.803  1173  2328 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.a(:com.google.android.gms@242335041@24.23.35 (190800-646585959):29)
+12-26 09:40:19.803  1173  2328 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):207)
+12-26 09:40:19.803  1173  2328 W PlatformConfigurator: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):2)
+12-26 09:40:19.803  1173  2328 W PlatformConfigurator: 	at ajom.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):8)
+12-26 09:40:19.803  1173  2328 W PlatformConfigurator: 	at pkf.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):70)
+12-26 09:40:19.803  1173  2328 W PlatformConfigurator: 	at pke.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):152)
+12-26 09:40:19.803  1173  2328 W PlatformConfigurator: 	at emsz.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):21)
+12-26 09:40:19.803  1173  2328 W PlatformConfigurator: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-26 09:40:19.803  1173  2328 W PlatformConfigurator: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-26 09:40:19.803  1173  2328 W PlatformConfigurator: 	at java.lang.Thread.run(Thread.java:1012)
+12-26 09:40:19.810  3026  3721 I ConfigUpdater: Update started
+12-26 09:40:19.816  1917  3822 D DownloadManager: [8] Starting
+12-26 09:40:19.822  1352  1615 I SP      : Syncing dynamic_art (20220108) with slices: [b1f6f47a53f7820be91b9fe247728980, 305f81355a729e382ea9f374dd286d9f], metadata: false
+12-26 09:40:19.831  1352  1615 I SP      : Successfully got manifest for transformer_concept-manifest: manifests:transformer_concept-2023011913
+12-26 09:40:19.837  1648  3093 I PhenotypeBackgroundRecv: Successfully updated snapshot for com.google.android.gms.icing.mdd#com.google.android.googlequicksearchbox
+12-26 09:40:19.838  1173  3646 W PlatformConfigurator: Update for unknown DeviceConfig package com.google.android.gms.magictether [CONTEXT service_id=204 ]
+12-26 09:40:19.838  1173  3646 W PlatformConfigurator: daaf: No package exists for config package: com.google.android.gms.magictether
+12-26 09:40:19.838  1173  3646 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.b(:com.google.android.gms@242335041@24.23.35 (190800-646585959):233)
+12-26 09:40:19.838  1173  3646 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.a(:com.google.android.gms@242335041@24.23.35 (190800-646585959):29)
+12-26 09:40:19.838  1173  3646 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):207)
+12-26 09:40:19.838  1173  3646 W PlatformConfigurator: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):2)
+12-26 09:40:19.838  1173  3646 W PlatformConfigurator: 	at ajom.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):8)
+12-26 09:40:19.838  1173  3646 W PlatformConfigurator: 	at pkf.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):70)
+12-26 09:40:19.838  1173  3646 W PlatformConfigurator: 	at pke.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):152)
+12-26 09:40:19.838  1173  3646 W PlatformConfigurator: 	at emsz.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):21)
+12-26 09:40:19.838  1173  3646 W PlatformConfigurator: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-26 09:40:19.838  1173  3646 W PlatformConfigurator: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-26 09:40:19.838  1173  3646 W PlatformConfigurator: 	at java.lang.Thread.run(Thread.java:1012)
+12-26 09:40:19.844  1648  2549 I PhenotypeBackgroundRecv: Successfully updated snapshot for com.google.android.libraries.notifications#com.google.android.googlequicksearchbox
+12-26 09:40:19.849  1648  1648 I PhenotypeBackgroundRecv: Skipping com.google.android.apps.search.smartsetup#com.google.android.googlequicksearchbox which doesn't use ProcessStable flags.
+12-26 09:40:19.850  1917  3822 D TrafficStats: tagSocket(97) with statsTag=0xffffff01, statsUid=10136
+12-26 09:40:19.867  1352  1615 I SP      : Scheduling job with delay of 0s for {m:b:u:l, bg}, 1 candidates
+12-26 09:40:19.880  1352  1352 I SpBackgroundTask: SuperpacksBackgroundJobService.onStartJob():26 onStartJob: android.app.job.JobParameters@e0d7bbf
+12-26 09:40:19.882  1352  1352 I SP      : ====> Starting job {m:b:u:l, bg}
+12-26 09:40:19.883  1648  3098 W TimedProcessReaper: Scheduling killing of process to refresh configuration
+12-26 09:40:19.892  1352  1615 I SP      : Scheduling job with delay of 0s for {W:b:u:l, bg}, 1 candidates
+12-26 09:40:19.914   555  1564 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-26 09:40:19.914   555  1564 D PackageManager: Clear ephemeral installer activity
+12-26 09:40:19.917  1917  1935 W d.process.media: Suspending all threads took: 16.577ms
+12-26 09:40:19.937   555  1564 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-26 09:40:19.937   555  1564 D PackageManager: Clear ephemeral installer activity
+12-26 09:40:19.954  1352  1615 I SP      : Scheduling: download registered, 0 started, 0 paused, 2 scheduled, 2 pending: manifests:emoticon_content_description-2022081613 * {W:b:u:l, bg}, dynamic_art:b1f6f47a53f7820be91b9fe247728980 * {m:b:u:l, bg}
+12-26 09:40:19.975  1352  1615 I SP      : Scheduling job with delay of 0s for {m:b:u:l, bg}, 2 candidates
+12-26 09:40:19.988  1352  1615 I SP      : Scheduling job with delay of 0s for {W:b:u:l, bg}, 1 candidates
+12-26 09:40:19.998  1173  2158 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 247 uptime_millis: 247 exec_start_elapsed_seconds: 83 [CONTEXT service_id=218 ]
+12-26 09:40:20.001   555   661 D ActivityManager: freezing 2188 com.android.imsserviceentitlement
+12-26 09:40:20.003  1917  1935 I d.process.media: Background concurrent mark compact GC freed 2400KB AllocSpace bytes, 4(80KB) LOS objects, 49% free, 3154KB/6309KB, paused 31.924ms,7.911ms total 140.817ms
+12-26 09:40:20.008   555   661 D ActivityManager: freezing 2017 com.android.managedprovisioning
+12-26 09:40:20.012   555   832 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-26 09:40:20.017   555   832 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-26 09:40:20.018   555   832 D InetDiagMessage: Destroyed live tcp sockets for uids={10138} in 7ms
+12-26 09:40:20.020  1917  1937 W d.process.media: ApkAssets: Deleting an ApkAssets object '<empty> and /product/priv-app/ConfigUpdater/ConfigUpdater.apk' with 1 weak references
+12-26 09:40:20.027  1352  1615 I SP      : Scheduling: download registered, 0 started, 0 paused, 3 scheduled, 3 pending: manifests:emoticon_content_description-2022081613 * {W:b:u:l, bg}, dynamic_art:b1f6f47a53f7820be91b9fe247728980 * {m:b:u:l, bg}, dynamic_art:305f81355a729e382ea9f374dd286d9f * {m:b:u:l, bg}
+12-26 09:40:20.028  1352  1615 I SP      : Scheduling job with delay of 0s for {W:b:u:l, bg}, 1 candidates
+12-26 09:40:20.031  1917  3829 D DownloadManager: [9] Starting
+12-26 09:40:20.037  1173  2699 I PhenotypeResourceReader: unable to find any Phenotype resource metadata for com.google.android.apps.nexuslauncher
+12-26 09:40:20.038  1648  1648 I PhenotypeBackgroundRecv: Skipping com.google.android.apps.podcasts_android.device#com.google.android.googlequicksearchbox which doesn't use ProcessStable flags.
+12-26 09:40:20.062  1352  1615 I SP      : Scheduling: job start ({m:b:u:l, bg}), 2 started, 0 paused, 1 scheduled, 3 pending: manifests:emoticon_content_description-2022081613 * {W:b:u:l, bg}, dynamic_art:b1f6f47a53f7820be91b9fe247728980 @ * {m:b:u:l, bg}, dynamic_art:305f81355a729e382ea9f374dd286d9f @ * {m:b:u:l, bg}
+12-26 09:40:20.068   555   832 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-26 09:40:20.072   555   832 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-26 09:40:20.072   555   832 D InetDiagMessage: Destroyed live tcp sockets for uids={10102} in 6ms
+12-26 09:40:20.103  1352  1615 I EmojiSlicingStrategy: EmojiSlicingStrategy.matchEnabledLocalesWithPackLocales():129 matchEnabledLocalesWithPackLocales() : User enabled 1 locales; returning 1 slices
+12-26 09:40:20.103  1352  1615 I SP      : Syncing emoji (2024051320) with slices: [{2ada3c9a4a17d6bb81b1fe8d51502d60, m:*:*:*}], metadata: false
+12-26 09:40:20.104  1352  1615 I SP      : Requesting download of URL https://www.gstatic.com/android/keyboard/dynamic_art/20220108002302/animation.zip to b1f6f47a53f7820be91b9fe247728980.zip.fetched (constraints: m:b:u:l)
+12-26 09:40:20.104  1352  1615 I SP      : Requesting download of URL https://www.gstatic.com/android/keyboard/dynamic_art/20220108002302/fonts.zip to 305f81355a729e382ea9f374dd286d9f.zip.fetched (constraints: m:b:u:l)
+12-26 09:40:20.121  1173  2699 I PhenotypeResourceReader: unable to find any Phenotype resource metadata for com.google.android.feedback
+12-26 09:40:20.130   355  3832 I resolv  : GetAddrInfoHandler::run: {100 100 100 983140 10152 0}
+12-26 09:40:20.131   355  3833 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-26 09:40:20.131   355  3833 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7173914b17f0
+12-26 09:40:20.131   355  3834 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-26 09:40:20.131   355  3833 I resolv  : doQuery: rcode=0, ancount=8, return value=377
+12-26 09:40:20.132   355  3834 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7172314b0450
+12-26 09:40:20.132   355  3834 I resolv  : doQuery: rcode=0, ancount=8, return value=281
+12-26 09:40:20.135  1352  3831 D TrafficStats: tagSocket(169) with statsTag=0xffffffff, statsUid=-1
+12-26 09:40:20.182  1516  1960 W MediaProvider: isAppCloneUserPair for user 0: false
+12-26 09:40:20.194  1173  3689 W PlatformConfigurator: Update for unknown DeviceConfig package com.google.android.metrics [CONTEXT service_id=204 ]
+12-26 09:40:20.194  1173  3689 W PlatformConfigurator: daaf: No package exists for config package: com.google.android.metrics
+12-26 09:40:20.194  1173  3689 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.b(:com.google.android.gms@242335041@24.23.35 (190800-646585959):233)
+12-26 09:40:20.194  1173  3689 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.a(:com.google.android.gms@242335041@24.23.35 (190800-646585959):29)
+12-26 09:40:20.194  1173  3689 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):207)
+12-26 09:40:20.194  1173  3689 W PlatformConfigurator: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):2)
+12-26 09:40:20.194  1173  3689 W PlatformConfigurator: 	at ajom.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):8)
+12-26 09:40:20.194  1173  3689 W PlatformConfigurator: 	at pkf.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):70)
+12-26 09:40:20.194  1173  3689 W PlatformConfigurator: 	at pke.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):152)
+12-26 09:40:20.194  1173  3689 W PlatformConfigurator: 	at emsz.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):21)
+12-26 09:40:20.194  1173  3689 W PlatformConfigurator: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-26 09:40:20.194  1173  3689 W PlatformConfigurator: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-26 09:40:20.194  1173  3689 W PlatformConfigurator: 	at java.lang.Thread.run(Thread.java:1012)
+12-26 09:40:20.205  1648  3093 W TimedProcessReaper: Scheduling killing of process to refresh configuration
+12-26 09:40:20.208  3772  3772 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@16484; boundsInParent: Rect(0, 0 - 1080, 1582); boundsInScreen: Rect(0, 378 - 0, 1960); boundsInWindow: Rect(0, 378 - 0, 1960); packageName: com.instinct.mushaf; className: android.view.View; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; granularScrollingSupported: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-26 09:40:20.211  1917  3829 D TrafficStats: tagSocket(99) with statsTag=0xffffff01, statsUid=10136
+12-26 09:40:20.237  1648  1648 I PhenotypeBackgroundRecv: Skipping com.google.android.apps.podcasts_android.user#com.google.android.googlequicksearchbox which doesn't use ProcessStable flags.
+12-26 09:40:20.250  1352  1615 I SP      : Scheduling job with delay of 0s for {W:b:u:l, bg}, 1 candidates
+12-26 09:40:20.255  3772  3772 W AccessibilityNodeInfoDumper: Fetch time: 149ms
+12-26 09:40:20.266  1917  3817 D DownloadManager: [7] Finished with status SUCCESS
+12-26 09:40:20.270   555  1573 W MagnificationConnectionManager: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+12-26 09:40:20.271   555  1573 D AccessibilityManagerService: restoreCurrentUserForTestAutomationIfNeededLocked(): ignoring because device doesn't support visible background users
+12-26 09:40:20.272   555   555 W IPCThreadState: Sending oneway calls to frozen process.
+12-26 09:40:20.272   555   555 W IPCThreadState: Sending oneway calls to frozen process.
+12-26 09:40:20.272  1533  2093 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+12-26 09:40:20.273   555   555 W IPCThreadState: Sending oneway calls to frozen process.
+12-26 09:40:20.274  1533  1852 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-26 09:40:20.274  1533  1852 I AiAiEcho: EchoTargets: 
+12-26 09:40:20.274  1533  1852 I AiAiEcho: Filtered by AiAi flag check: 
+12-26 09:40:20.274  1533  1852 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-26 09:40:20.275  1533  1852 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-26 09:40:20.275  1533  1852 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-26 09:40:20.275   555   555 W IPCThreadState: Sending oneway calls to frozen process.
+12-26 09:40:20.276  1533  1852 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-26 09:40:20.276  1533  1852 I AiAiEcho: EchoTargets: 
+12-26 09:40:20.276  1533  1852 I AiAiEcho: Filtered by AiAi flag check: 
+12-26 09:40:20.276  1533  1852 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-26 09:40:20.276  1533  1852 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-26 09:40:20.276  1533  1852 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-26 09:40:20.276  1533  1852 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-26 09:40:20.276  1533  1852 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-26 09:40:20.283  3772  3772 D AndroidRuntime: Shutting down VM
+12-26 09:40:20.290   555   555 W IPCThreadState: Sending oneway calls to frozen process.
+12-26 09:40:20.291   555   555 W IPCThreadState: Sending oneway calls to frozen process.
+12-26 09:40:20.293   555   555 D BatterySaverPolicy: accessibility changed to false, updating policy.
+12-26 09:40:20.306  1236  1236 D SsBaseTemplateCard: No text view can be set up
+12-26 09:40:20.306  1236  1236 D SsBaseTemplateCard: Passed-in item info is null
+12-26 09:40:20.306  1236  1236 D SsBaseTemplateCard: Passed-in item info is null
+12-26 09:40:20.306  1236  1236 D SsBaseTemplateCard: Passed-in item info is null
+12-26 09:40:20.307  1236  1236 I SsBaseTemplateCard: Secondary card pane is null
+12-26 09:40:20.315   914   914 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-26 09:40:20.332  1352  1615 I SP      : Scheduling: download registered, 1 started, 0 paused, 1 scheduled, 4 pending: manifests:emoticon_content_description-2022081613 * {W:b:u:l, bg}, dynamic_art:b1f6f47a53f7820be91b9fe247728980 @ {m:b:u:l, bg}, dynamic_art:305f81355a729e382ea9f374dd286d9f @ {m:b:u:l, bg}, emoji:2ada3c9a4a17d6bb81b1fe8d51502d60 @ * {m:b:u:l, bg}
+12-26 09:40:20.334  1352  1615 I SP      : Syncing transformer_concept (2023011913) with slices: [2023011913_en], metadata: false
+12-26 09:40:20.337  1352  1615 I SP      : Requesting download of URL https://www.gstatic.com/android/keyboard/emoji/20240513200046/en_us.zip to 2ada3c9a4a17d6bb81b1fe8d51502d60.zip.fetched (constraints: m:b:u:l)
+12-26 09:40:20.338  1352  1615 I SP      : Successfully got manifest for handwriting_recognition-manifest: manifests:handwriting_recognition-86
+12-26 09:40:20.387  1648  1899 I A       : NGA enabled in interactor.
+12-26 09:40:20.390  1648  1899 I A       : (REDACTED) Nga state changed to %s
+12-26 09:40:20.400  1173  2085 W PlatformConfigurator: Update for unknown DeviceConfig package com.google.android.gms.matchstick [CONTEXT service_id=204 ]
+12-26 09:40:20.400  1173  2085 W PlatformConfigurator: daaf: No package exists for config package: com.google.android.gms.matchstick
+12-26 09:40:20.400  1173  2085 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.b(:com.google.android.gms@242335041@24.23.35 (190800-646585959):233)
+12-26 09:40:20.400  1173  2085 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.a(:com.google.android.gms@242335041@24.23.35 (190800-646585959):29)
+12-26 09:40:20.400  1173  2085 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):207)
+12-26 09:40:20.400  1173  2085 W PlatformConfigurator: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):2)
+12-26 09:40:20.400  1173  2085 W PlatformConfigurator: 	at ajom.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):8)
+12-26 09:40:20.400  1173  2085 W PlatformConfigurator: 	at pkf.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):70)
+12-26 09:40:20.400  1173  2085 W PlatformConfigurator: 	at pke.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):152)
+12-26 09:40:20.400  1173  2085 W PlatformConfigurator: 	at emsz.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):21)
+12-26 09:40:20.400  1173  2085 W PlatformConfigurator: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-26 09:40:20.400  1173  2085 W PlatformConfigurator: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-26 09:40:20.400  1173  2085 W PlatformConfigurator: 	at java.lang.Thread.run(Thread.java:1012)
+12-26 09:40:20.423  1648  1899 I A       : (REDACTED) isTngActive=%s
+12-26 09:40:20.435  1352  1756 I HandwritingOnlineSuperpacks: HandwritingOnlineSuperpacks$2.apply():184 syncPackMapping()
+12-26 09:40:20.448   555   661 D ActivityManager: freezing 1527 com.android.providers.calendar
+12-26 09:40:20.461   555   832 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-26 09:40:20.461   555   832 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-26 09:40:20.461   555   832 D InetDiagMessage: Destroyed live tcp sockets for uids={10101} in 1ms
+12-26 09:40:20.478  1173  2740 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 84 [CONTEXT service_id=218 ]
+12-26 09:40:20.507  1648  1648 I PhenotypeBackgroundRecv: Skipping googledata.experiments.mobile.assistant.client_packages.component.assistant_suw.user#com.google.android.googlequicksearchbox which doesn't use ProcessStable flags.
+12-26 09:40:20.521  1173  2099 W ChimeraUtils: Module com.google.android.gms.tapandpay missing resource null(0)
+12-26 09:40:20.529  1352  1615 I SP      : Scheduling job with delay of 0s for {W:b:u:l, bg}, 1 candidates
+12-26 09:40:20.542  1579  1878 I A       : (REDACTED) on opa visibility changed %s
+12-26 09:40:20.561  1352  1615 I SP      : Scheduling: download registered, 1 started, 0 paused, 1 scheduled, 5 pending: manifests:emoticon_content_description-2022081613 * {W:b:u:l, bg}, dynamic_art:b1f6f47a53f7820be91b9fe247728980 @ {m:b:u:l, bg}, dynamic_art:305f81355a729e382ea9f374dd286d9f @ {m:b:u:l, bg}, emoji:2ada3c9a4a17d6bb81b1fe8d51502d60 @ {m:b:u:l, bg}, transformer_concept:2023011913_en @ * {m:b:u:l, bg}
+12-26 09:40:20.590  1352  1615 I SP      : Requesting download of URL https://www.gstatic.com/android/keyboard/modelpack/transformer_concept/2023011913/en.zip to 2023011913_en.zip.fetched (constraints: m:b:u:l)
+12-26 09:40:20.591  1352  1615 I SP      : Successfully got manifest for gboard-small-speech-packs-manifest: manifests:gboard-small-speech-packs-1327534105
+12-26 09:40:20.591  1579  1878 I A       : (REDACTED) on opa visibility changed %s
+12-26 09:40:20.618  1352  1615 I SP      : Download stopped: dynamic_art:b1f6f47a53f7820be91b9fe247728980, succeeded, size: 557904
+12-26 09:40:20.619  1352  1806 I SpeechPackManager: SpeechPackManager$2.onSuccess():381 refreshManifest() : Refreshed URL = https://dl.google.com/android/voice/gboard/terse/superpacks-manifest-20210519.json
+12-26 09:40:20.646  1352  1615 I SP      : Scheduling job with delay of 0s for {W:b:u:l, bg}, 1 candidates
+12-26 09:40:20.671  1329  3573 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-26 09:40:20.671  1329  3573 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-26 09:40:20.688  1329  3575 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-26 09:40:20.711  1329  2354 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-26 09:40:20.722  1352  1806 I DownloadManager: DownloadManager$3.onProgress():503 Downloading __KLP_delight__en-840 with size 3084460
+12-26 09:40:20.747  1173  2328 I PTCommittedOperation: Receive new configuration for com.google.android.mainline.release
+12-26 09:40:20.761  1352  1615 I SP      : Scheduling: download stopped, 0 started, 0 paused, 1 scheduled, 4 pending: manifests:emoticon_content_description-2022081613 * {W:b:u:l, bg}, dynamic_art:305f81355a729e382ea9f374dd286d9f @ {m:b:u:l, bg}, emoji:2ada3c9a4a17d6bb81b1fe8d51502d60 @ {m:b:u:l, bg}, transformer_concept:2023011913_en @ {m:b:u:l, bg}
+12-26 09:40:20.761  1352  1615 I SP      : Download stopped: dynamic_art:305f81355a729e382ea9f374dd286d9f, succeeded, size: 30514
+12-26 09:40:20.764  1917  3822 D DownloadManager: [8] Finished with status SUCCESS
+12-26 09:40:20.768   555   613 I AppsFilter: interaction: PackageSetting{dd9f0e7 com.android.microdroid.empty_payload/10185} -> PackageSetting{d49d6dc com.google.android.apps.messaging/10134} BLOCKED
+12-26 09:40:20.770  1329  3576 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-26 09:40:20.772  1329  3575 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-26 09:40:20.774  1173  2086 W PlatformConfigurator: Update for unknown DeviceConfig package com.google.android.mainline.release [CONTEXT service_id=204 ]
+12-26 09:40:20.774  1173  2086 W PlatformConfigurator: daaf: No package exists for config package: com.google.android.mainline.release
+12-26 09:40:20.774  1173  2086 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.b(:com.google.android.gms@242335041@24.23.35 (190800-646585959):233)
+12-26 09:40:20.774  1173  2086 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.a(:com.google.android.gms@242335041@24.23.35 (190800-646585959):29)
+12-26 09:40:20.774  1173  2086 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):207)
+12-26 09:40:20.774  1173  2086 W PlatformConfigurator: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):2)
+12-26 09:40:20.774  1173  2086 W PlatformConfigurator: 	at ajom.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):8)
+12-26 09:40:20.774  1173  2086 W PlatformConfigurator: 	at pkf.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):70)
+12-26 09:40:20.774  1173  2086 W PlatformConfigurator: 	at pke.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):152)
+12-26 09:40:20.774  1173  2086 W PlatformConfigurator: 	at emsz.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):21)
+12-26 09:40:20.774  1173  2086 W PlatformConfigurator: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-26 09:40:20.774  1173  2086 W PlatformConfigurator: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-26 09:40:20.774  1173  2086 W PlatformConfigurator: 	at java.lang.Thread.run(Thread.java:1012)
+12-26 09:40:20.777  1329  3636 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-26 09:40:20.777  1329  3636 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.mainline.release [CONTEXT service_id=340 ]
+12-26 09:40:20.777  1329  3636 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-26 09:40:20.778  1352  1615 I SP      : Scheduling job with delay of 0s for {W:b:u:l, bg}, 1 candidates
+12-26 09:40:20.792  1329  2354 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-26 09:40:20.797   555   859 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-26 09:40:20.815  1329  2354 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-26 09:40:20.815   555   664 I RoleService: Granting default roles...
+12-26 09:40:20.819  1081  1081 D CarrierSvcBindHelper: onPackageModified: com.google.android.apps.messaging
+12-26 09:40:20.822  1329  2354 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-26 09:40:20.823  1081  1081 D CarrierSvcBindHelper: No carrier app for: 0
+12-26 09:40:20.841   918  2253 I PermissionControllerServiceImpl: Updating user sensitive for uid 10134
+12-26 09:40:20.848   555   859 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+12-26 09:40:20.853   914   914 D ControlsListingControllerImpl: ServiceConfig reloaded, count: 0
+12-26 09:40:20.868   555  1040 W Role    : Default holder doesn't have required signing certificate: com.google.android.retaildemo:6547c73dee150c103980bfdffe55cc9a011d785dd694a5f99afd8205bcaf1f80
+12-26 09:40:20.869   555  1040 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
+12-26 09:40:20.874   918  2253 I PermissionControllerServiceImpl: Updating user sensitive for uid 10143
+12-26 09:40:20.878   555  1040 W Role    : Default holder doesn't have required signing certificate: com.google.android.apps.work.clouddpc:23962F4B43B9857638EA66F4D419518EAE282491ACDA4B94707BD59003C45E58
+12-26 09:40:20.886  1081  1081 E SmsApplication: com.google.android.apps.messaging lost android:read_cell_broadcasts:  (fixing)
+12-26 09:40:20.886   555   818 W AppOpService: Ignored setUidMode call for runtime permission app op: uid = 10134, code = READ_CELL_BROADCASTS, mode = allow, callingUid = 1001, oldMode = allow
+12-26 09:40:20.889   555   876 D ShortcutService: received package broadcast intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package: flg=0x45000010 (has extras) }
+12-26 09:40:20.889   555   876 D ShortcutService: changing package: com.google.android.apps.messaging userId0
+12-26 09:40:20.889   555   876 D ShortcutService: handlePackageChanged: com.google.android.apps.messaging user=0
+12-26 09:40:20.889   555   876 D ShortcutService: rescanPackageIfNeeded 0@com.google.android.apps.messaging, forceRescan=true , isNewApp=false
+12-26 09:40:20.906   555   876 E system_server: No package ID 7f found for resource ID 0x7f0803ff.
+12-26 09:40:20.906   555   876 E system_server: No package ID 7f found for resource ID 0x7f1510ad.
+12-26 09:40:20.906   555   876 E system_server: No package ID 7f found for resource ID 0x7f1510ad.
+12-26 09:40:20.906   555   876 E system_server: No package ID 7f found for resource ID 0x7f1510ac.
+12-26 09:40:20.907   555   876 D ShortcutService: Package com.google.android.apps.messaging has 1 manifest shortcut(s), and 2 share target(s)
+12-26 09:40:20.908   555   876 D ShortcutService: Package com.google.android.apps.messaging updated, version 235003880 -> 235003880
+12-26 09:40:20.908   555   876 D ShortcutService: Package com.google.android.apps.messaging: publishing manifest shortcuts
+12-26 09:40:20.921  1081  1081 E CellBroadcastUtils: getDefaultCellBroadcastReceiverPackageName: no package found
+12-26 09:40:20.922   555  1702 W AppOpService: Ignored setUidMode call for runtime permission app op: uid = 1001, code = READ_SMS, mode = allow, callingUid = 1001, oldMode = allow
+12-26 09:40:20.925  1352  1615 I SP      : Scheduling: download stopped, 0 started, 0 paused, 1 scheduled, 3 pending: manifests:emoticon_content_description-2022081613 * {W:b:u:l, bg}, emoji:2ada3c9a4a17d6bb81b1fe8d51502d60 @ {m:b:u:l, bg}, transformer_concept:2023011913_en @ {m:b:u:l, bg}
+12-26 09:40:20.937   555   647 W AppOpService: Ignored setUidMode call for runtime permission app op: uid = 1001, code = RECEIVE_SMS, mode = allow, callingUid = 1001, oldMode = allow
+12-26 09:40:20.942   555   647 W AppOpService: Ignored setUidMode call for runtime permission app op: uid = 1001, code = RECEIVE_WAP_PUSH, mode = allow, callingUid = 1001, oldMode = allow
+12-26 09:40:20.944   555  1629 W AppOpService: Ignored setUidMode call for runtime permission app op: uid = 1001, code = SEND_SMS, mode = allow, callingUid = 1001, oldMode = allow
+12-26 09:40:20.945   555  2337 W AppOpService: Ignored setUidMode call for runtime permission app op: uid = 1001, code = READ_CELL_BROADCASTS, mode = allow, callingUid = 1001, oldMode = allow
+12-26 09:40:20.952   555   876 D ShortcutService: received package broadcast intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package: flg=0x45000010 (has extras) }
+12-26 09:40:20.952   555   876 D ShortcutService: changing package: com.google.android.gms userId0
+12-26 09:40:20.954   555   876 D ShortcutService: handlePackageChanged: com.google.android.gms user=0
+12-26 09:40:20.954   555   876 D ShortcutService: rescanPackageIfNeeded 0@com.google.android.gms, forceRescan=true , isNewApp=false
+12-26 09:40:20.962  1352  1615 I HandwritingSlicingStrategy: HandwritingSlicingStrategy.getSlices():44 getSlices(): handwriting_recognition.86 useForeground=true
+12-26 09:40:20.962  1352  1615 E HandwritingSlicingStrategy: HandwritingSlicingStrategy.getSlices():85 getSlices(): packMapping unavailable for en-US
+12-26 09:40:20.962  1352  1615 E HandwritingSlicingStrategy: HandwritingSlicingStrategy.getSlices():85 getSlices(): packMapping unavailable for en-US-x-gesture
+12-26 09:40:20.963  1352  1615 I HandwritingSlicingStrategy: HandwritingSlicingStrategy.getSlices():103 getSlices(): result {slices=[{handwriting_recognition:pack_mapping_v1_lstm_20231127, m:*:*:*, fg}], last batch=true, sync metadata=false}
+12-26 09:40:20.963  1352  1615 I SP      : Syncing handwriting_recognition (86) with slices: [{pack_mapping_v1_lstm_20231127, m:*:*:*, fg}], metadata: false
+12-26 09:40:20.963  1352  1615 I SP      : Download stopped: emoji:2ada3c9a4a17d6bb81b1fe8d51502d60, succeeded, size: 91822
+12-26 09:40:20.971  1579  3809 I A       : Initializing all components
+12-26 09:40:20.973  1579  1878 I A       : (REDACTED) Nga on-device enabled based on TNG:MA active state: %b
+12-26 09:40:20.979  1352  1615 I SP      : Scheduling job with delay of 0s for {W:b:u:l, bg}, 1 candidates
+12-26 09:40:20.981  1579  1842 I A       : (REDACTED) onIsEnabledChanged, isEnabled: %s
+12-26 09:40:20.982  1579  1842 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-26 09:40:20.982  1579  1842 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-26 09:40:20.983  1579  1842 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-26 09:40:20.988  1579  1842 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-26 09:40:20.988  1579  1842 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-26 09:40:20.988   555   589 W system_server: Long monitor contention with owner PackageManagerBg (611) at void com.android.server.pm.Settings.writePackageRestrictions(int, long, boolean)(Settings.java:2497) waiters=0 in void com.android.server.pm.PackageManagerService.notifyPackageUseInternal(java.lang.String, int) for 150ms
+12-26 09:40:20.992  1579  1842 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-26 09:40:20.995  1579  1842 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-26 09:40:20.997  1917  3829 D DownloadManager: [9] Finished with status SUCCESS
+12-26 09:40:20.998  1579  1878 I A       : (REDACTED) Nga on-device enabled based on TNG:MA active state: %b
+12-26 09:40:21.000  1579  1842 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-26 09:40:21.002  1579  1842 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-26 09:40:21.004   555   588 I AppBindingService: Stopping: com.google.android.apps.messaging/com.google.android.ims.binding.SystemBindingService u0
+12-26 09:40:21.005  1579  1842 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-26 09:40:21.015  1579  1842 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-26 09:40:21.019  1579  1878 I ALT.ARCProvider: (REDACTED) #audio# activating audio request client(%s)
+12-26 09:40:21.019  1579  1878 I ALT.ClientsRegy: (REDACTED) #audio# activating audio client(token(%d), %s)
+12-26 09:40:21.022  1579  1878 I ALT.ClientsRegy: (REDACTED) #audio# enforcing concurrency state on a new client(%s, token(%d))
+12-26 09:40:21.023  1579  1878 I ALT.AudioRoutesRegy: (REDACTED) #audio# initializing the default route(%d) for %s
+12-26 09:40:21.027  1579  1878 I ALT.ARClient: (REDACTED) #audio# routing audio request client(token(%d)) to(%s)
+12-26 09:40:21.028  1081  1285 D ImsResolver: maybeAddedImsService, packageName: com.google.android.apps.messaging
+12-26 09:40:21.028  1579  1878 I ALT.HotwordRoutesRegy: (REDACTED) #audio# initializing the default route(%s) for hotword
+12-26 09:40:21.028  1579  1878 I ALT.AudioRoutesRegy: (REDACTED) #audio# updating to audio route(token(%d), %s) for %s
+12-26 09:40:21.030  1579  1842 I A       : (REDACTED) Setting session to type: %s
+12-26 09:40:21.031   914   914 D ControlsListingControllerImpl: ServiceConfig reloaded, count: 0
+12-26 09:40:21.032  1579  1878 I ALT.AudioRoutesRegy: (REDACTED) #audio# audio route(token(%d), %s) OK to update
+12-26 09:40:21.032  1579  1878 I ALT.AudioRoutesRegy: (REDACTED) #audio# enforcing concurrency state on a new audio route of %s
+12-26 09:40:21.033  1579  1842 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-26 09:40:21.035  1579  1842 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-26 09:40:21.035  1579  1842 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-26 09:40:21.042  1579  1842 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-26 09:40:21.051   555   876 D ShortcutService: Package com.google.android.gms has 0 manifest shortcut(s), and 1 share target(s)
+12-26 09:40:21.051   555   876 D ShortcutService: Package com.google.android.gms updated, version 242335041 -> 242335041
+12-26 09:40:21.051   555   876 D ShortcutService: Package com.google.android.gms: publishing manifest shortcuts
+12-26 09:40:21.052   555   876 D ShortcutService: Saving package item com.google.android.apps.messaging to /data/system_ce/0/shortcut_service/packages/com.google.android.apps.messaging.xml
+12-26 09:40:21.055  1579  1842 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-26 09:40:21.056  3505  3505 I CarrierServices: SystemBindingService onDestroy
+12-26 09:40:21.059  1579  1842 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-26 09:40:21.066  1579  1842 I A       : (REDACTED) setNavBarVisible: %s
+12-26 09:40:21.078  1579  1878 I ALT.AudioRoutesRegy: (REDACTED) #audio# disconnecting(%s) audio %s for %s
+12-26 09:40:21.090  1081  1081 D CarrierSvcBindHelper: onPackageModified: com.google.android.gms
+12-26 09:40:21.092   555  1040 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.WALLET
+12-26 09:40:21.097   555  1040 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.devicelockcontroller, role: android.app.role.SYSTEM_FINANCED_DEVICE_CONTROLLER
+12-26 09:40:21.102  1579  1842 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-26 09:40:21.102  1579  1842 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-26 09:40:21.102  1579  1842 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-26 09:40:21.102  1579  1842 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-26 09:40:21.114  1081  1081 D CarrierSvcBindHelper: No carrier app for: 0
+12-26 09:40:21.117  1579  1842 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-26 09:40:21.117  1579  1842 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-26 09:40:21.118  1579  1842 I A       : (REDACTED) Nga on-device enabled based on TNG:MA active state: %b
+12-26 09:40:21.134   355   403 I netd    : tetherGetStats() -> {[]} <1.20ms>
+12-26 09:40:21.135  1173  2740 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 795 uptime_millis: 795 exec_start_elapsed_seconds: 84 [CONTEXT service_id=218 ]
+12-26 09:40:21.135  1081  1081 E SmsApplication: com.google.android.apps.messaging lost android:read_cell_broadcasts:  (fixing)
+12-26 09:40:21.139   555  2337 W AppOpService: Ignored setUidMode call for runtime permission app op: uid = 10134, code = READ_CELL_BROADCASTS, mode = allow, callingUid = 1001, oldMode = allow
+12-26 09:40:21.141  1579  1878 I ALT.AudioRoutesRegy: (REDACTED) #audio# starting connection to audio route(token(%d), %s) for %s
+12-26 09:40:21.158   555   876 D ShortcutService: Saving package item com.google.android.gms to /data/system_ce/0/shortcut_service/packages/com.google.android.gms.xml
+12-26 09:40:21.164  1533  2093 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+12-26 09:40:21.164  1579  1878 I A       : (REDACTED) State changed: %s => %s by %s and %s with %s
+12-26 09:40:21.165  1533  1852 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-26 09:40:21.165  1533  1852 I AiAiEcho: EchoTargets: 
+12-26 09:40:21.165  1533  1852 I AiAiEcho: Filtered by AiAi flag check: 
+12-26 09:40:21.165  1533  1852 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-26 09:40:21.165  1533  1852 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-26 09:40:21.165  1533  1852 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-26 09:40:21.165  1533  1852 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-26 09:40:21.165  1533  1852 I AiAiEcho: EchoTargets: 
+12-26 09:40:21.165  1533  1852 I AiAiEcho: Filtered by AiAi flag check: 
+12-26 09:40:21.165  1533  1852 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-26 09:40:21.165  1533  1852 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-26 09:40:21.165  1533  1852 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-26 09:40:21.166  1533  1852 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-26 09:40:21.166  1533  1852 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-26 09:40:21.173   914   914 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-26 09:40:21.174   555   588 W MagnificationConnectionManager: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+12-26 09:40:21.174   555   555 W IPCThreadState: Sending oneway calls to frozen process.
+12-26 09:40:21.174   555   555 W IPCThreadState: Sending oneway calls to frozen process.
+12-26 09:40:21.180  1236  1264 D PackageUpdatedTask: Package updated: mOp=UPDATE packages=[com.google.android.apps.messaging]
+12-26 09:40:21.180   355   403 I netd    : tetherGetStats() -> {[]} <0.49ms>
+12-26 09:40:21.181  1533  1533 I AiAiEcho: AppFetcherImpl onPackageChanged com.google.android.apps.messaging.
+12-26 09:40:21.182  1533  2173 I AiAiEcho: AppIndexer Package:[com.google.android.apps.messaging] UserProfile:[0] Enabled:[true].
+12-26 09:40:21.182  1533  2173 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.google.android.apps.messaging], userId:[0], reason:[package is updated.].
+12-26 09:40:21.182  1236  1236 D SsBaseTemplateCard: No text view can be set up
+12-26 09:40:21.183  1236  1236 D SsBaseTemplateCard: Passed-in item info is null
+12-26 09:40:21.188  1236  1236 D SsBaseTemplateCard: Passed-in item info is null
+12-26 09:40:21.188  1236  1236 D SsBaseTemplateCard: Passed-in item info is null
+12-26 09:40:21.188  1236  1236 I SsBaseTemplateCard: Secondary card pane is null
+12-26 09:40:21.188  3505  3505 I CarrierServices: SystemBindingService onCreate
+12-26 09:40:21.189  1352  1615 I SP      : Scheduling: download stopped, 0 started, 0 paused, 1 scheduled, 2 pending: manifests:emoticon_content_description-2022081613 * {W:b:u:l, bg}, transformer_concept:2023011913_en @ {m:b:u:l, bg}
+12-26 09:40:21.191   555   588 W MagnificationConnectionManager: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+12-26 09:40:21.191   555   555 W IPCThreadState: Sending oneway calls to frozen process.
+12-26 09:40:21.191   555   555 W IPCThreadState: Sending oneway calls to frozen process.
+12-26 09:40:21.193  1533  1533 I AiAiEcho: AppFetcherImpl onPackageChanged com.google.android.gms.
+12-26 09:40:21.194  1533  2494 I AiAiEcho: AppIndexer Package:[com.google.android.gms] UserProfile:[0] Enabled:[true].
+12-26 09:40:21.195  1533  2494 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.google.android.gms], userId:[0], reason:[package is updated.].
+12-26 09:40:21.197   555  1629 D ConnectivityService: requestNetwork for uid/pid:10134/3505 activeRequest: null callbackRequest: 127 [NetworkRequest [ TRACK_DEFAULT id=128, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10134 RequestorUid: 10134 RequestorPkg: com.google.android.apps.messaging UnderlyingNetworks: Null] ], NetworkRequest [ REQUEST id=129, [ Transports: SATELLITE Capabilities: INTERNET&TRUSTED&NOT_VCN_MANAGED Uid: 10134 RequestorUid: 10134 RequestorPkg: com.google.android.apps.messaging UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647 isUidTracked: false
+12-26 09:40:21.200  3505  3549 I CarrierServices: SystemBindingService: Starting JibeService
+12-26 09:40:21.201  1081  1081 E CellBroadcastUtils: getDefaultCellBroadcastReceiverPackageName: no package found
+12-26 09:40:21.201   555  1250 W AppOpService: Ignored setUidMode call for runtime permission app op: uid = 1001, code = READ_SMS, mode = allow, callingUid = 1001, oldMode = allow
+12-26 09:40:21.205   555   588 I CredentialManager: CredentialManagerServiceImpl constructed for: com.google.android.gms/.auth.api.credentials.credman.service.PasswordAndPasskeyService
+12-26 09:40:21.205   555   588 I CredentialManager: newServiceInfoLocked, mInfo null, com.google.android.gms/com.google.android.gms.auth.api.credentials.credman.service.PasswordAndPasskeyService
+12-26 09:40:21.205   555  1573 W AppOpService: Ignored setUidMode call for runtime permission app op: uid = 1001, code = RECEIVE_SMS, mode = allow, callingUid = 1001, oldMode = allow
+12-26 09:40:21.207   555   588 D ShortcutService: Getting shortcuts for launcher= com.google.android.apps.nexuslauncheruser=0 pkg=com.google.android.apps.messaging
+12-26 09:40:21.208   555   588 D ShortcutService: Getting shortcuts for launcher= com.android.systemuiuser=0 pkg=com.google.android.apps.messaging
+12-26 09:40:21.208   555   588 D ShortcutService: Getting shortcuts for launcher= com.google.android.asuser=0 pkg=com.google.android.apps.messaging
+12-26 09:40:21.209   555  1573 W AppOpService: Ignored setUidMode call for runtime permission app op: uid = 1001, code = RECEIVE_WAP_PUSH, mode = allow, callingUid = 1001, oldMode = allow
+12-26 09:40:21.212  1579  1878 I A       : (REDACTED) Recognizer choice: (recognizer_type: %s, recognizer_mode: %s, choice_reason: %s)
+12-26 09:40:21.213   555  1573 W AppOpService: Ignored setUidMode call for runtime permission app op: uid = 1001, code = SEND_SMS, mode = allow, callingUid = 1001, oldMode = allow
+12-26 09:40:21.215   555  2337 W AppOpService: Ignored setUidMode call for runtime permission app op: uid = 1001, code = READ_CELL_BROADCASTS, mode = allow, callingUid = 1001, oldMode = allow
+12-26 09:40:21.217  1173  2699 I PhenotypeResourceReader: unable to find any Phenotype resource metadata for com.google.android.gms.supervision
+12-26 09:40:21.218  1352  1615 I SP      : Pausing download transformer_concept:2023011913_en, reason: PREEMPTED
+12-26 09:40:21.218  1352  1615 I SP      : Scheduling job with delay of 0s for {m:b:u:l, fg}, 1 candidates
+12-26 09:40:21.218   555  1629 I ActivityManager: Background started FGS: Allowed [callingPackage: com.google.android.inputmethod.latin; callingUid: 10152; uidState: IMPB; uidBFSL: n/a; intent: Intent { cmp=com.google.android.inputmethod.latin/com.google.android.apps.inputmethod.libs.dataservice.superpacks.SuperpacksForegroundTaskService }; code:CURRENT_INPUT_METHOD; tempAllowListReason:<null>; targetSdkVersion:34; callerTargetSdkVersion:34; startForegroundCount:0; bindFromPackage:null: isBindService:false]
+12-26 09:40:21.220  3505  3549 I BugleRcsEngine: Broadcasting provisioning intent rcs.intent.action.rcsSystemBinding to Bugle with extras redacted-pii:[null] from source SYSTEM_BINDING_SERVICE [CONTEXT log_prefix="EngineBroadcaster" thread_id=58 ]
+12-26 09:40:21.221  1352  1352 I SuperpacksForegroundTaskService: SuperpacksForegroundTaskService.onStartCommand():43 SuperpacksForegroundTaskService.onStartCommand(): 1
+12-26 09:40:21.226  3505  3608 W BugleRcsEngine: Unable to send diagnostic log [CONTEXT thread_id=64 ]
+12-26 09:40:21.228  1648  2549 I PhenotypeBackgroundRecv: Successfully updated snapshot for com.google.android.libraries.notifications.platform#com.google.android.googlequicksearchbox
+12-26 09:40:21.229   555   647 W ActivityManager: Foreground service started from background can not have location/camera/microphone access: service com.google.android.inputmethod.latin/com.google.android.apps.inputmethod.libs.dataservice.superpacks.SuperpacksForegroundTaskService
+12-26 09:40:21.229  1648  2549 W TimedProcessReaper: Scheduling killing of process to refresh configuration
+12-26 09:40:21.230   555   588 D ShortcutService: Getting shortcuts for launcher= com.google.android.apps.nexuslauncheruser=0 pkg=com.google.android.gms
+12-26 09:40:21.230   555   588 D ShortcutService: Getting shortcuts for launcher= com.android.systemuiuser=0 pkg=com.google.android.gms
+12-26 09:40:21.230   555   588 D ShortcutService: Getting shortcuts for launcher= com.google.android.asuser=0 pkg=com.google.android.gms
+12-26 09:40:21.231  1579  1878 I A       : (REDACTED) onActiveStateChangeEvent: %s => %s
+12-26 09:40:21.232   555   647 W ForegroundServiceTypeLoggerModule: Foreground service start for UID: 10152 does not have any types
+12-26 09:40:21.236  1352  1352 I SP      : ====> Starting job {m:b:u:l, fg}
+12-26 09:40:21.236   555   832 D ConnectivityService: NetReassign [128 : null → 100] [c 0] [a 0] [i 12]
+12-26 09:40:21.237  1579  1878 W A       : (REDACTED) Missing generator mapping for generator %s
+12-26 09:40:21.237  1579  1878 W A       : (REDACTED) Missing generator mapping for generator %s
+12-26 09:40:21.237  1579  1878 W A       : (REDACTED) Missing generator mapping for generator %s
+12-26 09:40:21.240  1579  1878 I A       : (REDACTED) #onActiveStateChangeEvent, newState: %s, previousState: %s.
+12-26 09:40:21.241  1329  1504 I Pay     : External corp badge is enabled: true [CONTEXT service_id=198 ]
+12-26 09:40:21.247  3266  3266 I BugleDataModel: ActionExecutorImpl: Starting ActionService
+12-26 09:40:21.250   555   824 W system_server: Long monitor contention with owner NetworkStats (821) at void android.net.connectivity.com.android.server.net.NetworkStatsService.performPoll(int, android.net.connectivity.com.android.server.net.NetworkStatsEventLogger$PollEvent)(NetworkStatsService.java:2590) waiters=0 in void android.net.connectivity.com.android.server.net.NetworkStatsService.noteUidForeground(int, boolean) for 125ms
+12-26 09:40:21.251  1081  1285 D ImsResolver: maybeAddedImsService, packageName: com.google.android.gms
+12-26 09:40:21.251   555   588 I AppBindingService: Connected: com.google.android.apps.messaging/com.google.android.ims.binding.SystemBindingService u0
+12-26 09:40:21.252   355   403 I netd    : bandwidthSetGlobalAlert(2097152) <0.11ms>
+12-26 09:40:21.253  1579  1878 I A       : (REDACTED) stopListening(%s, %s)
