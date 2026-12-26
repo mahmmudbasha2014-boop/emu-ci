@@ -60,8 +60,15 @@ if ! file "$SHOT" | grep -q "PNG image data"; then
   exit 1
 fi
 
-timeout 60 adb shell uiautomator dump /sdcard/ui.xml > /dev/null 2>&1 || true
-adbq shell cat /sdcard/ui.xml > "$OUT/${NAME}-${RUN}-ui.xml" 2>/dev/null || true
+# text on screen: uiautomator dump, retry once, pull the file
+timeout 60 adb shell uiautomator dump /sdcard/ui.xml > /tmp/uiauto.txt 2>&1 || true
+tail -2 /tmp/uiauto.txt
+if ! timeout 20 adb pull /sdcard/ui.xml "$OUT/${NAME}-${RUN}-ui.xml" > /dev/null 2>&1; then
+  sleep 2
+  timeout 60 adb shell uiautomator dump /sdcard/ui.xml > /tmp/uiauto.txt 2>&1 || true
+  timeout 20 adb pull /sdcard/ui.xml "$OUT/${NAME}-${RUN}-ui.xml" > /dev/null 2>&1 || true
+fi
+ls -l "$OUT/${NAME}-${RUN}-ui.xml" 2>/dev/null || echo "UI DUMP MISSING (screenshot is still the evidence)"
 adbq logcat -d -t 500 > "$OUT/${NAME}-${RUN}-logcat.txt" 2>/dev/null || true
 
 echo "== crash check"
