@@ -1,0 +1,932 @@
+--------- beginning of main
+01-02 06:42:20.104  1409  1862 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+01-02 06:42:20.104  1409  3985 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+01-02 06:42:20.104  1409  1862 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+01-02 06:42:20.105  1190  4019 I PTCommittedOperation: Receive new configuration for com.google.android.gms.findmydevice
+01-02 06:42:20.107  1409  1862 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+01-02 06:42:20.115  1409  1862 I EnterpriseLoader: [ConditionsChecker] ZT config not present. [CONTEXT service_id=225 ]
+01-02 06:42:20.117  1190  3824 W PlatformConfigurator: Update for unknown DeviceConfig package com.google.android.gms.enterprise [CONTEXT service_id=204 ]
+01-02 06:42:20.117  1190  3824 W PlatformConfigurator: daaf: No package exists for config package: com.google.android.gms.enterprise
+01-02 06:42:20.117  1190  3824 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.b(:com.google.android.gms@242335041@24.23.35 (190800-646585959):233)
+01-02 06:42:20.117  1190  3824 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.a(:com.google.android.gms@242335041@24.23.35 (190800-646585959):29)
+01-02 06:42:20.117  1190  3824 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):207)
+01-02 06:42:20.117  1190  3824 W PlatformConfigurator: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):2)
+01-02 06:42:20.117  1190  3824 W PlatformConfigurator: 	at ajom.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):8)
+01-02 06:42:20.117  1190  3824 W PlatformConfigurator: 	at pkf.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):70)
+01-02 06:42:20.117  1190  3824 W PlatformConfigurator: 	at pke.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):152)
+01-02 06:42:20.117  1190  3824 W PlatformConfigurator: 	at emsz.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):21)
+01-02 06:42:20.117  1190  3824 W PlatformConfigurator: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+01-02 06:42:20.117  1190  3824 W PlatformConfigurator: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+01-02 06:42:20.117  1190  3824 W PlatformConfigurator: 	at java.lang.Thread.run(Thread.java:1012)
+01-02 06:42:20.129  1190  4023 I PTCommittedOperation: Receive new configuration for com.google.android.gms.checkin
+01-02 06:42:20.131  1409  3820 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+01-02 06:42:20.132  1409  1862 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+01-02 06:42:20.132  1409  1862 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+01-02 06:42:20.133  1409  1862 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+01-02 06:42:20.133  1190  4007 W PlatformConfigurator: Update for unknown DeviceConfig package com.google.android.gms.checkin [CONTEXT service_id=204 ]
+01-02 06:42:20.133  1190  4007 W PlatformConfigurator: daaf: No package exists for config package: com.google.android.gms.checkin
+01-02 06:42:20.133  1190  4007 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.b(:com.google.android.gms@242335041@24.23.35 (190800-646585959):233)
+01-02 06:42:20.133  1190  4007 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.a(:com.google.android.gms@242335041@24.23.35 (190800-646585959):29)
+01-02 06:42:20.133  1190  4007 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):207)
+01-02 06:42:20.133  1190  4007 W PlatformConfigurator: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):2)
+01-02 06:42:20.133  1190  4007 W PlatformConfigurator: 	at ajom.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):8)
+01-02 06:42:20.133  1190  4007 W PlatformConfigurator: 	at pkf.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):70)
+01-02 06:42:20.133  1190  4007 W PlatformConfigurator: 	at pke.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):152)
+01-02 06:42:20.133  1190  4007 W PlatformConfigurator: 	at emsz.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):21)
+01-02 06:42:20.133  1190  4007 W PlatformConfigurator: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+01-02 06:42:20.133  1190  4007 W PlatformConfigurator: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+01-02 06:42:20.133  1190  4007 W PlatformConfigurator: 	at java.lang.Thread.run(Thread.java:1012)
+01-02 06:42:20.134  1409  3075 I MdiSyncModule: flag handling is skipping irrelevant intent.
+01-02 06:42:20.134  1409  3982 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+01-02 06:42:20.134  1409  3982 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.checkin [CONTEXT service_id=340 ]
+01-02 06:42:20.134  1409  2488 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+01-02 06:42:20.134  1409  3982 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+01-02 06:42:20.135  1409  2488 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+01-02 06:42:20.135  1409  2488 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+01-02 06:42:20.136  1409  2488 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+01-02 06:42:20.141  1409  2488 I SettingsChangedIntentOp: telephonyspam phenotype flag changed [CONTEXT service_id=150 ]
+01-02 06:42:20.141  1409  2488 I SpamListSync: schedulePeriodicTask [CONTEXT service_id=150 ]
+01-02 06:42:20.143  1190  4007 W PlatformConfigurator: Update for unknown DeviceConfig package com.google.android.gms.telephonyspam [CONTEXT service_id=204 ]
+01-02 06:42:20.143  1190  4007 W PlatformConfigurator: daaf: No package exists for config package: com.google.android.gms.telephonyspam
+01-02 06:42:20.143  1190  4007 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.b(:com.google.android.gms@242335041@24.23.35 (190800-646585959):233)
+01-02 06:42:20.143  1190  4007 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.a(:com.google.android.gms@242335041@24.23.35 (190800-646585959):29)
+01-02 06:42:20.143  1190  4007 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):207)
+01-02 06:42:20.143  1190  4007 W PlatformConfigurator: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):2)
+01-02 06:42:20.143  1190  4007 W PlatformConfigurator: 	at ajom.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):8)
+01-02 06:42:20.143  1190  4007 W PlatformConfigurator: 	at pkf.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):70)
+01-02 06:42:20.143  1190  4007 W PlatformConfigurator: 	at pke.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):152)
+01-02 06:42:20.143  1190  4007 W PlatformConfigurator: 	at emsz.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):21)
+01-02 06:42:20.143  1190  4007 W PlatformConfigurator: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+01-02 06:42:20.143  1190  4007 W PlatformConfigurator: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+01-02 06:42:20.143  1190  4007 W PlatformConfigurator: 	at java.lang.Thread.run(Thread.java:1012)
+01-02 06:42:20.148  1190  4007 W PlatformConfigurator: Update for unknown DeviceConfig package com.google.android.gms.reachability [CONTEXT service_id=204 ]
+01-02 06:42:20.148  1190  4007 W PlatformConfigurator: daaf: No package exists for config package: com.google.android.gms.reachability
+01-02 06:42:20.148  1190  4007 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.b(:com.google.android.gms@242335041@24.23.35 (190800-646585959):233)
+01-02 06:42:20.148  1190  4007 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.a(:com.google.android.gms@242335041@24.23.35 (190800-646585959):29)
+01-02 06:42:20.148  1190  4007 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):207)
+01-02 06:42:20.148  1190  4007 W PlatformConfigurator: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):2)
+01-02 06:42:20.148  1190  4007 W PlatformConfigurator: 	at ajom.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):8)
+01-02 06:42:20.148  1190  4007 W PlatformConfigurator: 	at pkf.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):70)
+01-02 06:42:20.148  1190  4007 W PlatformConfigurator: 	at pke.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):152)
+01-02 06:42:20.148  1190  4007 W PlatformConfigurator: 	at emsz.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):21)
+01-02 06:42:20.148  1190  4007 W PlatformConfigurator: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+01-02 06:42:20.148  1190  4007 W PlatformConfigurator: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+01-02 06:42:20.148  1190  4007 W PlatformConfigurator: 	at java.lang.Thread.run(Thread.java:1012)
+01-02 06:42:20.155  1409  3075 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+01-02 06:42:20.155  1409  3075 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+01-02 06:42:20.157  1409  2488 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+01-02 06:42:20.158  1409  2488 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+01-02 06:42:20.158  1409  3635 I MdiSyncModule: handling relevant flag change...
+01-02 06:42:20.159  1409  3075 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+01-02 06:42:20.159  1409  3075 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.mdisync [CONTEXT service_id=340 ]
+01-02 06:42:20.159  1409  3821 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+01-02 06:42:20.159  1409  2488 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+01-02 06:42:20.160  1409  3821 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+01-02 06:42:20.160  1190  4020 W PlatformConfigurator: Update for unknown DeviceConfig package com.google.android.gms.mdisync [CONTEXT service_id=204 ]
+01-02 06:42:20.160  1190  4020 W PlatformConfigurator: daaf: No package exists for config package: com.google.android.gms.mdisync
+01-02 06:42:20.160  1190  4020 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.b(:com.google.android.gms@242335041@24.23.35 (190800-646585959):233)
+01-02 06:42:20.160  1190  4020 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.a(:com.google.android.gms@242335041@24.23.35 (190800-646585959):29)
+01-02 06:42:20.160  1190  4020 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):207)
+01-02 06:42:20.160  1190  4020 W PlatformConfigurator: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):2)
+01-02 06:42:20.160  1190  4020 W PlatformConfigurator: 	at ajom.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):8)
+01-02 06:42:20.160  1190  4020 W PlatformConfigurator: 	at pkf.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):70)
+01-02 06:42:20.160  1190  4020 W PlatformConfigurator: 	at pke.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):152)
+01-02 06:42:20.160  1190  4020 W PlatformConfigurator: 	at emsz.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):21)
+01-02 06:42:20.160  1190  4020 W PlatformConfigurator: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+01-02 06:42:20.160  1190  4020 W PlatformConfigurator: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+01-02 06:42:20.160  1190  4020 W PlatformConfigurator: 	at java.lang.Thread.run(Thread.java:1012)
+01-02 06:42:20.160  1190  4000 I PTCommittedOperation: Receive new configuration for com.google.android.gms.mdisync
+01-02 06:42:20.161  1409  3821 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+01-02 06:42:20.162  1409  3635 I MdiSyncModule: flag handling completed
+01-02 06:42:20.163  1190  2518 E ctxmgr  : [WorkManager] Ongoing task not found: HandleSystemStateOnReceive [CONTEXT service_id=47 ]
+01-02 06:42:20.163  1409  3821 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+01-02 06:42:20.181  1190  4020 W PlatformConfigurator: Update for unknown DeviceConfig package com.google.android.gms.admob [CONTEXT service_id=204 ]
+01-02 06:42:20.181  1190  4020 W PlatformConfigurator: daaf: No package exists for config package: com.google.android.gms.admob
+01-02 06:42:20.181  1190  4020 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.b(:com.google.android.gms@242335041@24.23.35 (190800-646585959):233)
+01-02 06:42:20.181  1190  4020 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.a(:com.google.android.gms@242335041@24.23.35 (190800-646585959):29)
+01-02 06:42:20.181  1190  4020 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):207)
+01-02 06:42:20.181  1190  4020 W PlatformConfigurator: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):2)
+01-02 06:42:20.181  1190  4020 W PlatformConfigurator: 	at ajom.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):8)
+01-02 06:42:20.181  1190  4020 W PlatformConfigurator: 	at pkf.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):70)
+01-02 06:42:20.181  1190  4020 W PlatformConfigurator: 	at pke.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):152)
+01-02 06:42:20.181  1190  4020 W PlatformConfigurator: 	at emsz.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):21)
+01-02 06:42:20.181  1190  4020 W PlatformConfigurator: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+01-02 06:42:20.181  1190  4020 W PlatformConfigurator: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+01-02 06:42:20.181  1190  4020 W PlatformConfigurator: 	at java.lang.Thread.run(Thread.java:1012)
+01-02 06:42:20.188  1409  3821 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+01-02 06:42:20.188  1409  3821 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+01-02 06:42:20.189  1409  3821 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+01-02 06:42:20.189  1409  3821 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+01-02 06:42:20.189  1409  2486 I MdiSyncModule: flag handling is skipping irrelevant intent.
+01-02 06:42:20.189  1409  2486 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+01-02 06:42:20.189  1409  2486 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.audit [CONTEXT service_id=340 ]
+01-02 06:42:20.189  1409  2486 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+01-02 06:42:20.190  1409  3802 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+01-02 06:42:20.190  1409  1855 I GmsDebugLogger: [78] 
+01-02 06:42:20.192  1409  2486 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+01-02 06:42:20.192  1190  4000 I PTCommittedOperation: Receive new configuration for com.google.android.gms.audit
+01-02 06:42:20.192  1409  2486 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+01-02 06:42:20.192  1190  4020 W PlatformConfigurator: Update for unknown DeviceConfig package com.google.android.gms.audit [CONTEXT service_id=204 ]
+01-02 06:42:20.192  1190  4020 W PlatformConfigurator: daaf: No package exists for config package: com.google.android.gms.audit
+01-02 06:42:20.192  1190  4020 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.b(:com.google.android.gms@242335041@24.23.35 (190800-646585959):233)
+01-02 06:42:20.192  1190  4020 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.a(:com.google.android.gms@242335041@24.23.35 (190800-646585959):29)
+01-02 06:42:20.192  1190  4020 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):207)
+01-02 06:42:20.192  1190  4020 W PlatformConfigurator: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):2)
+01-02 06:42:20.192  1190  4020 W PlatformConfigurator: 	at ajom.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):8)
+01-02 06:42:20.192  1190  4020 W PlatformConfigurator: 	at pkf.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):70)
+01-02 06:42:20.192  1190  4020 W PlatformConfigurator: 	at pke.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):152)
+01-02 06:42:20.192  1190  4020 W PlatformConfigurator: 	at emsz.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):21)
+01-02 06:42:20.192  1190  4020 W PlatformConfigurator: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+01-02 06:42:20.192  1190  4020 W PlatformConfigurator: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+01-02 06:42:20.192  1190  4020 W PlatformConfigurator: 	at java.lang.Thread.run(Thread.java:1012)
+01-02 06:42:20.193  1409  2486 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+01-02 06:42:20.215  1409  2486 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+01-02 06:42:20.215  1409  2486 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+01-02 06:42:20.215  1409  3075 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+01-02 06:42:20.215  1409  3075 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+01-02 06:42:20.216  1409  3984 I MdiSyncModule: flag handling is skipping irrelevant intent.
+01-02 06:42:20.216  1409  3984 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+01-02 06:42:20.216  1409  3984 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.drive [CONTEXT service_id=340 ]
+01-02 06:42:20.216  1409  3984 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+01-02 06:42:20.216  1409  3985 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+01-02 06:42:20.217  1409  3984 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+01-02 06:42:20.218  1190  3823 I PTCommittedOperation: Receive new configuration for com.google.android.gms.drive
+01-02 06:42:20.222  1409  3984 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+01-02 06:42:20.222  1409  1855 I ChimeraConfigurator: Detected pending changes for urgent request: []. Pending module sets: container:2423359190800+maps_core+mlkit.barcode.ui+vision.barcode,tflite_dynamite:2640104055100800+tflite_dynamite
+01-02 06:42:20.222  1409  3984 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+01-02 06:42:20.223  1190  4020 W PlatformConfigurator: Update for unknown DeviceConfig package com.google.android.gms.drive [CONTEXT service_id=204 ]
+01-02 06:42:20.223  1190  4020 W PlatformConfigurator: daaf: No package exists for config package: com.google.android.gms.drive
+01-02 06:42:20.223  1190  4020 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.b(:com.google.android.gms@242335041@24.23.35 (190800-646585959):233)
+01-02 06:42:20.223  1190  4020 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.a(:com.google.android.gms@242335041@24.23.35 (190800-646585959):29)
+01-02 06:42:20.223  1190  4020 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):207)
+01-02 06:42:20.223  1190  4020 W PlatformConfigurator: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):2)
+01-02 06:42:20.223  1190  4020 W PlatformConfigurator: 	at ajom.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):8)
+01-02 06:42:20.223  1190  4020 W PlatformConfigurator: 	at pkf.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):70)
+01-02 06:42:20.223  1190  4020 W PlatformConfigurator: 	at pke.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):152)
+01-02 06:42:20.223  1190  4020 W PlatformConfigurator: 	at emsz.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):21)
+01-02 06:42:20.223  1190  4020 W PlatformConfigurator: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+01-02 06:42:20.223  1190  4020 W PlatformConfigurator: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+01-02 06:42:20.223  1190  4020 W PlatformConfigurator: 	at java.lang.Thread.run(Thread.java:1012)
+01-02 06:42:20.226  1190  4020 W PlatformConfigurator: Update for unknown DeviceConfig package com.google.android.gms.fonts [CONTEXT service_id=204 ]
+01-02 06:42:20.226  1190  4020 W PlatformConfigurator: daaf: No package exists for config package: com.google.android.gms.fonts
+01-02 06:42:20.226  1190  4020 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.b(:com.google.android.gms@242335041@24.23.35 (190800-646585959):233)
+01-02 06:42:20.226  1190  4020 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.a(:com.google.android.gms@242335041@24.23.35 (190800-646585959):29)
+01-02 06:42:20.226  1190  4020 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):207)
+01-02 06:42:20.226  1190  4020 W PlatformConfigurator: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):2)
+01-02 06:42:20.226  1190  4020 W PlatformConfigurator: 	at ajom.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):8)
+01-02 06:42:20.226  1190  4020 W PlatformConfigurator: 	at pkf.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):70)
+01-02 06:42:20.226  1190  4020 W PlatformConfigurator: 	at pke.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):152)
+01-02 06:42:20.226  1190  4020 W PlatformConfigurator: 	at emsz.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):21)
+01-02 06:42:20.226  1190  4020 W PlatformConfigurator: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+01-02 06:42:20.226  1190  4020 W PlatformConfigurator: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+01-02 06:42:20.226  1190  4020 W PlatformConfigurator: 	at java.lang.Thread.run(Thread.java:1012)
+--------- beginning of system
+01-02 06:42:20.256   550   654 D ActivityManager: freezing 1510 com.android.providers.calendar
+01-02 06:42:20.257   550   821 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+01-02 06:42:20.257   550   821 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+01-02 06:42:20.257   550   821 D InetDiagMessage: Destroyed live tcp sockets for uids={10100} in 1ms
+01-02 06:42:20.266  1409  1855 I GmsDebugLogger: [73] 1801
+01-02 06:42:20.267  1409  1855 W ZappDownloader: No successful Zapp module downloads for requested modules [VisionBarcode.optional:242335100800:permitMetered, MapsCoreDynamite.integ:241610202100800, TfliteDynamiteDynamite.integ:264010405100800, MlkitBarcodeUi.optional:242335100800:permitMetered].
+01-02 06:42:20.267  1409  1855 I GmsDebugLogger: [30] [VisionBarcode.optional:242335100800],[MapsCoreDynamite.integ:241610202100800],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitBarcodeUi.optional:242335100800]
+01-02 06:42:20.268  1409  3821 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+01-02 06:42:20.268  1409  3821 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+01-02 06:42:20.268  1409  3821 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+01-02 06:42:20.268  1409  3821 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+01-02 06:42:20.269  1409  3075 I MdiSyncModule: flag handling is skipping irrelevant intent.
+01-02 06:42:20.269  1409  3075 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+01-02 06:42:20.269  1409  3075 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.games [CONTEXT service_id=340 ]
+01-02 06:42:20.269  1409  3075 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+01-02 06:42:20.269  1409  1859 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+01-02 06:42:20.269  1409  3075 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+01-02 06:42:20.270  1409  3075 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+01-02 06:42:20.270  1409  3075 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+01-02 06:42:20.273  1190  4023 W PlatformConfigurator: Update for unknown DeviceConfig package com.google.android.gms.games [CONTEXT service_id=204 ]
+01-02 06:42:20.273  1190  4023 W PlatformConfigurator: daaf: No package exists for config package: com.google.android.gms.games
+01-02 06:42:20.273  1190  4023 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.b(:com.google.android.gms@242335041@24.23.35 (190800-646585959):233)
+01-02 06:42:20.273  1190  4023 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.a(:com.google.android.gms@242335041@24.23.35 (190800-646585959):29)
+01-02 06:42:20.273  1190  4023 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):207)
+01-02 06:42:20.273  1190  4023 W PlatformConfigurator: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):2)
+01-02 06:42:20.273  1190  4023 W PlatformConfigurator: 	at ajom.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):8)
+01-02 06:42:20.273  1190  4023 W PlatformConfigurator: 	at pkf.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):70)
+01-02 06:42:20.273  1190  4023 W PlatformConfigurator: 	at pke.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):152)
+01-02 06:42:20.273  1190  4023 W PlatformConfigurator: 	at emsz.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):21)
+01-02 06:42:20.273  1190  4023 W PlatformConfigurator: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+01-02 06:42:20.273  1190  4023 W PlatformConfigurator: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+01-02 06:42:20.273  1190  4023 W PlatformConfigurator: 	at java.lang.Thread.run(Thread.java:1012)
+01-02 06:42:20.274  1409  1855 I ChimeraConfigService: Scheduling checkin for one-off execution between [3300,43201] seconds from now (1798872140274) [CONTEXT service_id=264 ]
+01-02 06:42:20.274  1409  1855 I ChimeraConfigurator: Update complete: success
+01-02 06:42:20.280  1190  4007 I PTCommittedOperation: Receive new configuration for com.google.android.gms.games
+01-02 06:42:20.284  1409  1422 W gle.android.gms: Suspending all threads took: 5.041ms
+01-02 06:42:20.300  1409  1855 I GmsModuleFndr: Beginning GMS chimera module scan
+01-02 06:42:20.302  1409  1855 I ModuleSetResolution: Computing pending module set with APKs: [[AdsFdrDynamite.integ:241199801100000], [Cronetdynamite:242335190800], [Dynamiteloader:242335190000], [Dynamitemodulesa:242335190000], [Dynamitemodulesc:242335190000], [Googlecertificates:242335190000], [Mapsdynamite:242335190000], [Measurementdynamite:242335190000]]
+01-02 06:42:20.308  1409  1855 I ModuleSetResolution: Pending container module APKs: []
+01-02 06:42:20.308  1409  1855 I ModuleSetResolution: Pending non-container module APKs: []
+01-02 06:42:20.321  1190  1198 I .gms.persistent: Background concurrent mark compact GC freed 26MB AllocSpace bytes, 2(40KB) LOS objects, 50% free, 20MB/41MB, paused 7.089ms,1.508ms total 128.092ms
+01-02 06:42:20.334  1427  2926 W MediaProvider: isAppCloneUserPair for user 0: false
+01-02 06:42:20.336  1190  1190 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.presencemanager.service.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentApiService }
+01-02 06:42:20.336  1190  1190 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.presencemanager.service.INTERNAL_IDENTITY dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentApiService }
+01-02 06:42:20.338  1409  1855 I ChimeraCfgMgr: Features changed, regenerating config
+01-02 06:42:20.345  4031  4031 I AccessibilityNodeInfoDumper: Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@106ae; boundsInParent: Rect(0, 0 - 193, 93); boundsInScreen: Rect(1151, 564 - 1080, 657); boundsInWindow: Rect(1151, 564 - 1080, 657); packageName: app.mahmoud.downloader; className: android.widget.LinearLayout; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; granularScrollingSupported: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_FOCUS - null, AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+01-02 06:42:20.352  1190  3112 W PlatformConfigurator: Update for unknown DeviceConfig package com.google.android.gms.icing [CONTEXT service_id=204 ]
+01-02 06:42:20.352  1190  3112 W PlatformConfigurator: daaf: No package exists for config package: com.google.android.gms.icing
+01-02 06:42:20.352  1190  3112 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.b(:com.google.android.gms@242335041@24.23.35 (190800-646585959):233)
+01-02 06:42:20.352  1190  3112 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.a(:com.google.android.gms@242335041@24.23.35 (190800-646585959):29)
+01-02 06:42:20.352  1190  3112 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):207)
+01-02 06:42:20.352  1190  3112 W PlatformConfigurator: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):2)
+01-02 06:42:20.352  1190  3112 W PlatformConfigurator: 	at ajom.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):8)
+01-02 06:42:20.352  1190  3112 W PlatformConfigurator: 	at pkf.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):70)
+01-02 06:42:20.352  1190  3112 W PlatformConfigurator: 	at pke.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):152)
+01-02 06:42:20.352  1190  3112 W PlatformConfigurator: 	at emsz.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):21)
+01-02 06:42:20.352  1190  3112 W PlatformConfigurator: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+01-02 06:42:20.352  1190  3112 W PlatformConfigurator: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+01-02 06:42:20.352  1190  3112 W PlatformConfigurator: 	at java.lang.Thread.run(Thread.java:1012)
+01-02 06:42:20.352  1409  1422 I gle.android.gms: Background concurrent mark compact GC freed 20MB AllocSpace bytes, 124(4792KB) LOS objects, 49% free, 20MB/40MB, paused 5.550ms,1.966ms total 150.174ms
+01-02 06:42:20.354  1409  1424 W gle.android.gms: ApkAssets: Deleting an ApkAssets object '<empty> and /product/priv-app/Velvet/Velvet.apk' with 1 weak references
+01-02 06:42:20.363  4031  4031 W AccessibilityNodeInfoDumper: Fetch time: 35ms
+01-02 06:42:20.367  1435  1728 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+01-02 06:42:20.368   550  1905 W MagnificationConnectionManager: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+01-02 06:42:20.368   550  1905 D AccessibilityManagerService: restoreCurrentUserForTestAutomationIfNeededLocked(): ignoring because device doesn't support visible background users
+01-02 06:42:20.368   550   550 W IPCThreadState: Sending oneway calls to frozen process.
+01-02 06:42:20.368   550   550 W IPCThreadState: Sending oneway calls to frozen process.
+01-02 06:42:20.368  1435  1576 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+01-02 06:42:20.368  1435  1576 I AiAiEcho: EchoTargets: 
+01-02 06:42:20.368  1435  1576 I AiAiEcho: Filtered by AiAi flag check: 
+01-02 06:42:20.368  1435  1576 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+01-02 06:42:20.368  1435  1576 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+01-02 06:42:20.368  1435  1576 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+01-02 06:42:20.368  1435  1576 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+01-02 06:42:20.368  1435  1576 I AiAiEcho: EchoTargets: 
+01-02 06:42:20.368  1435  1576 I AiAiEcho: Filtered by AiAi flag check: 
+01-02 06:42:20.368  1435  1576 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+01-02 06:42:20.368  1435  1576 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+01-02 06:42:20.369  1435  1576 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+01-02 06:42:20.369  1435  1576 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+01-02 06:42:20.369   550   550 W IPCThreadState: Sending oneway calls to frozen process.
+01-02 06:42:20.369   550   550 W IPCThreadState: Sending oneway calls to frozen process.
+01-02 06:42:20.369   550   550 W IPCThreadState: Sending oneway calls to frozen process.
+01-02 06:42:20.369   550   550 W IPCThreadState: Sending oneway calls to frozen process.
+01-02 06:42:20.369   550   550 D BatterySaverPolicy: accessibility changed to false, updating policy.
+01-02 06:42:20.369  1435  1576 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+01-02 06:42:20.372   898   898 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+01-02 06:42:20.372  1206  1206 D SsBaseTemplateCard: No text view can be set up
+01-02 06:42:20.372  1206  1206 D SsBaseTemplateCard: Passed-in item info is null
+01-02 06:42:20.372  1206  1206 D SsBaseTemplateCard: Passed-in item info is null
+01-02 06:42:20.372  1206  1206 D SsBaseTemplateCard: Passed-in item info is null
+01-02 06:42:20.372  1206  1206 I SsBaseTemplateCard: Secondary card pane is null
+01-02 06:42:20.375  4031  4031 D AndroidRuntime: Shutting down VM
+01-02 06:42:20.384  1528  1817 I A       : NGA enabled in interactor.
+01-02 06:42:20.384  1528  1817 I A       : (REDACTED) Nga state changed to %s
+01-02 06:42:20.384  1528  1817 I A       : (REDACTED) isTngActive=%s
+01-02 06:42:20.385   550   568 D CompatChangeReporter: Compat change id reported: 161145287; UID 10144; state: ENABLED
+01-02 06:42:20.389  1461  1806 I A       : (REDACTED) on opa visibility changed %s
+01-02 06:42:20.391  1461  1806 I A       : (REDACTED) on opa visibility changed %s
+01-02 06:42:20.404  1409  3821 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+01-02 06:42:20.405  1409  3821 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+01-02 06:42:20.405  1409  3821 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+01-02 06:42:20.412  1409  1855 I ChimeraCfgMgr: Updating module config: container:2423359190800 -> container:2423359190800
+01-02 06:42:20.413  1409  1855 E DowngradeHelper: isModuleDowngradeRequired false
+01-02 06:42:20.419  1409  2488 I MdiSyncModule: flag handling is skipping irrelevant intent.
+01-02 06:42:20.420  1409  3982 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+01-02 06:42:20.420  1409  3982 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.droidguard [CONTEXT service_id=340 ]
+01-02 06:42:20.420  1409  3801 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+01-02 06:42:20.420  1409  1862 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+01-02 06:42:20.421  1409  1862 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+01-02 06:42:20.421  1190  4020 I PTCommittedOperation: Receive new configuration for com.google.android.gms.droidguard
+01-02 06:42:20.424  1409  3982 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+01-02 06:42:20.424  1409  1862 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+01-02 06:42:20.425  1190  3823 W PlatformConfigurator: Update for unknown DeviceConfig package com.google.android.gms.droidguard [CONTEXT service_id=204 ]
+01-02 06:42:20.425  1190  3823 W PlatformConfigurator: daaf: No package exists for config package: com.google.android.gms.droidguard
+01-02 06:42:20.425  1190  3823 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.b(:com.google.android.gms@242335041@24.23.35 (190800-646585959):233)
+01-02 06:42:20.425  1190  3823 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.a(:com.google.android.gms@242335041@24.23.35 (190800-646585959):29)
+01-02 06:42:20.425  1190  3823 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):207)
+01-02 06:42:20.425  1190  3823 W PlatformConfigurator: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):2)
+01-02 06:42:20.425  1190  3823 W PlatformConfigurator: 	at ajom.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):8)
+01-02 06:42:20.425  1190  3823 W PlatformConfigurator: 	at pkf.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):70)
+01-02 06:42:20.425  1190  3823 W PlatformConfigurator: 	at pke.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):152)
+01-02 06:42:20.425  1190  3823 W PlatformConfigurator: 	at emsz.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):21)
+01-02 06:42:20.425  1190  3823 W PlatformConfigurator: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+01-02 06:42:20.425  1190  3823 W PlatformConfigurator: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+01-02 06:42:20.425  1190  3823 W PlatformConfigurator: 	at java.lang.Thread.run(Thread.java:1012)
+01-02 06:42:20.425  1409  1862 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+01-02 06:42:20.440  1461  1806 I A       : (REDACTED) Nga on-device enabled based on TNG:MA active state: %b
+01-02 06:42:20.441  1409  1855 I GmsDebugLogger: [46] container:2423359190800
+01-02 06:42:20.441  1461  1470 I A       : Initializing all components
+01-02 06:42:20.442  1461  1856 I A       : (REDACTED) onIsEnabledChanged, isEnabled: %s
+01-02 06:42:20.442  1461  1856 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+01-02 06:42:20.442  1461  1856 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+01-02 06:42:20.442  1461  1856 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+01-02 06:42:20.442  1461  1856 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+01-02 06:42:20.442  1461  1856 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+01-02 06:42:20.442  1461  1856 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+01-02 06:42:20.442  1461  1856 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+01-02 06:42:20.442  1461  1856 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+01-02 06:42:20.442  1461  1856 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+01-02 06:42:20.442  1461  1856 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+01-02 06:42:20.442  1461  1856 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+01-02 06:42:20.442  1461  1856 I A       : (REDACTED) Setting session to type: %s
+01-02 06:42:20.442  1461  1856 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+01-02 06:42:20.442  1461  1856 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+01-02 06:42:20.442  1461  1856 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+01-02 06:42:20.442  1461  1856 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+01-02 06:42:20.442  1461  1856 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+01-02 06:42:20.442  1461  1856 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+01-02 06:42:20.443  1461  1856 I A       : (REDACTED) setNavBarVisible: %s
+01-02 06:42:20.443  1461  1856 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+01-02 06:42:20.443  1461  1856 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+01-02 06:42:20.443  1461  1856 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+01-02 06:42:20.443  1461  1856 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+01-02 06:42:20.443  1461  1856 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+01-02 06:42:20.443  1461  1856 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+01-02 06:42:20.444  1461  1806 I A       : (REDACTED) Nga on-device enabled based on TNG:MA active state: %b
+01-02 06:42:20.446  1409  1855 I ChimeraConfigurator: Checking 1 listeners. All downloaded: false
+01-02 06:42:20.446  1409  1855 I GmsDebugLogger: [83] 1 []
+01-02 06:42:20.450  1461  1856 I A       : (REDACTED) Nga on-device enabled based on TNG:MA active state: %b
+01-02 06:42:20.452  1409  1855 I ChimeraConfigService: Scheduling checkin every 120 seconds, with flex of 60 seconds [CONTEXT service_id=264 ]
+01-02 06:42:20.456  1461  1856 I A       : Initialize
+01-02 06:42:20.456  1461  1856 I NgaEntryPointEventSendr: setupConnection
+01-02 06:42:20.456  1461  1806 I ALT.ARCProvider: (REDACTED) #audio# activating audio request client(%s)
+01-02 06:42:20.456  1461  1806 I ALT.ClientsRegy: (REDACTED) #audio# activating audio client(token(%d), %s)
+01-02 06:42:20.457  1461  1806 I ALT.ClientsRegy: (REDACTED) #audio# enforcing concurrency state on a new client(%s, token(%d))
+01-02 06:42:20.458  1409  3076 W gle.android.gms: Long monitor contention with owner [com.google.android.gms.chimera.container.intentoperation.GmsIntentOperationChimeraService-Executor] processing com.google.android.gms.chimera.container.InitConfigOperation for action com.google.android.gms.chimera.container.CONTAINER_UPDATED (1855) at void pkf.run()(:com.google.android.gms@242335041@24.23.35 (190800-646585959):73) waiters=0 in void pkf.run() for 27.501s
+01-02 06:42:20.458  1409  3076 I ChimeraConfigurator: Starting update, reason: 4 urgentFeatures: tflite_dynamite:-1
+01-02 06:42:20.462   550  1109 D FileUtils: Rounded bytes from 3121676288 to 4000000000
+01-02 06:42:20.463  1461  1806 I ALT.AudioRoutesRegy: (REDACTED) #audio# initializing the default route(%d) for %s
+01-02 06:42:20.470  1461  1806 I ALT.ARClient: (REDACTED) #audio# routing audio request client(token(%d)) to(%s)
+01-02 06:42:20.472  1461  1806 I ALT.HotwordRoutesRegy: (REDACTED) #audio# initializing the default route(%s) for hotword
+01-02 06:42:20.473  1409  3985 E PhenotypeRegOp: Attempting to overwrite config package for com.google.android.finder_shared#com.google.android.gms [CONTEXT service_id=231 ]
+01-02 06:42:20.475  1409  3985 E PhenotypeRegOp: Attempting to overwrite config package for com.google.android.gms.games [CONTEXT service_id=231 ]
+01-02 06:42:20.475  1461  1806 I ALT.AudioRoutesRegy: (REDACTED) #audio# updating to audio route(token(%d), %s) for %s
+01-02 06:42:20.475  1461  1856 I NgaEntryPointEventSendr: (REDACTED) State changed: %s => %s
+01-02 06:42:20.476  1461  1856 I NgaEntryPointEventSendr: onServiceConnected
+01-02 06:42:20.476  1528  4013 I A       : Calling beginBinderSession().
+01-02 06:42:20.477  1528  4013 I A       : beginBinderSession(): calling binder
+01-02 06:42:20.477  1461  1856 I NgaEntryPointEventSendr: (REDACTED) State changed: %s => %s
+01-02 06:42:20.479  1461  1806 I ALT.AudioRoutesRegy: (REDACTED) #audio# audio route(token(%d), %s) OK to update
+01-02 06:42:20.479  1461  1806 I ALT.AudioRoutesRegy: (REDACTED) #audio# enforcing concurrency state on a new audio route of %s
+01-02 06:42:20.479  1461  1806 I ALT.AudioRoutesRegy: (REDACTED) #audio# disconnecting(%s) audio %s for %s
+01-02 06:42:20.479  1461  1806 I ALT.AudioRoutesRegy: (REDACTED) #audio# starting connection to audio route(token(%d), %s) for %s
+01-02 06:42:20.479  1461  1806 I A       : (REDACTED) State changed: %s => %s by %s and %s with %s
+01-02 06:42:20.480  1461  1806 I A       : (REDACTED) Recognizer choice: (recognizer_type: %s, recognizer_mode: %s, choice_reason: %s)
+01-02 06:42:20.480  1461  1806 I A       : (REDACTED) onActiveStateChangeEvent: %s => %s
+01-02 06:42:20.481  1409  3985 E PhenotypeRegOp: Attempting to overwrite config package for com.google.android.gms.maps#com.google.android.gms [CONTEXT service_id=231 ]
+01-02 06:42:20.481  1461  1856 I A       : (REDACTED) stopListening(%s, %s)
+01-02 06:42:20.482  1409  3985 E PhenotypeRegOp: Attempting to overwrite config package for com.google.android.gms.mobile_data_plan [CONTEXT service_id=231 ]
+01-02 06:42:20.483  1409  3985 E PhenotypeRegOp: Attempting to overwrite config package for com.google.android.libraries.spot#com.google.android.gms [CONTEXT service_id=231 ]
+01-02 06:42:20.483  1409  3985 E PhenotypeRegOp: Attempting to overwrite config package for com.google.android.gms.udc [CONTEXT service_id=231 ]
+01-02 06:42:20.485  1409  3076 I ChimeraConfigurator: Detected pending changes for urgent request: [tflite_dynamite]. Pending module sets: container:2423359190800,tflite_dynamite:2640104055100800+tflite_dynamite
+01-02 06:42:20.498   550  1109 W ActivityManager: Unable to start service Intent { cmp=com.google.android.apps.tachyon/.clientapi.ClientApiService } U=0: not found
+01-02 06:42:20.499  1409  1421 W gle.android.gms: Missing inline cache for ptf ptn.a()
+01-02 06:42:20.499  1409  1421 W gle.android.gms: Missing inline cache for ptf ptn.a()
+01-02 06:42:20.499  1409  1421 W gle.android.gms: Missing inline cache for ptf ptn.a()
+01-02 06:42:20.501  1461  1856 I ALT.RefManager: (REDACTED) #audio# referencing(%s) to(%s), (%s)
+01-02 06:42:20.504  1461  1806 W A       : (REDACTED) Missing generator mapping for generator %s
+01-02 06:42:20.504  1461  1806 W A       : (REDACTED) Missing generator mapping for generator %s
+01-02 06:42:20.504  1461  1806 W A       : (REDACTED) Missing generator mapping for generator %s
+01-02 06:42:20.505  1409  3076 I GmsDebugLogger: [73] 1801
+01-02 06:42:20.507  1461  1806 I A       : (REDACTED) #onActiveStateChangeEvent, newState: %s, previousState: %s.
+01-02 06:42:20.507  1409  3076 W ZappDownloader: No successful Zapp module downloads for requested modules [TfliteDynamiteDynamite.integ:264010405100800:permitMetered].
+01-02 06:42:20.507  1409  3076 I GmsDebugLogger: [30] [TfliteDynamiteDynamite.integ:264010405100800]
+01-02 06:42:20.512  1461  1806 I A       : (REDACTED) #audio# audio routing(%s) took %d(ms)
+01-02 06:42:20.513  1409  3076 W ChimeraConfigService: Retry attempt was throttled. [CONTEXT service_id=264 ]
+01-02 06:42:20.513  1409  3076 I GmsDebugLogger: [83] 1 [tflite_dynamite]
+01-02 06:42:20.514  1409  3982 I ChimeraConfigurator: Starting update, reason: 4 urgentFeatures: maps_core:-1
+01-02 06:42:20.516  1461  1856 I ALT.AudioEventsHolder: (REDACTED) #audio# route(%s) for audio request client(token(%d)) updated with status(%s)
+01-02 06:42:20.516  1461  1856 I INV.SystemUI: showGestureNav
+01-02 06:42:20.522  1461  1856 I INV.SystemUI: (REDACTED) setUiHints(hints = %s)
+01-02 06:42:20.527  1528  2277 W A       : (REDACTED) %s task was not run. Callback from Service received after client was disposed.
+01-02 06:42:20.527  1528  2277 W A       : (REDACTED) %s task was not run. Callback from Service received after client was disposed.
+01-02 06:42:20.527  1461  1806 I A       : Successfully initialized all components
+01-02 06:42:20.529  1528  2320 I PBSessionCacheImpl: (REDACTED) Deleted sessionId[%d] from persistence.
+01-02 06:42:20.529  1461  1856 I NgaEntryPointEventSendr: (REDACTED) State changed: %s => %s (%s)
+01-02 06:42:20.530  1461  1856 I INV.SystemUI: setUiHints: finished successfully
+01-02 06:42:20.530  1528  2277 W A       : (REDACTED) %s task was not run. Callback from Service received after client was disposed.
+01-02 06:42:20.532  1409  3982 I ChimeraConfigurator: Detected pending changes for urgent request: [maps_core]. Pending module sets: container:2423359190800+maps_core
+01-02 06:42:20.534  1190  1651 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 78 [CONTEXT service_id=218 ]
+01-02 06:42:20.535  1528  2277 W SearchServiceCore: Abort, client detached.
+01-02 06:42:20.537  1190  2004 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.phenotype.service.sync.PhenotypeConfigurator started execution. cause:9 exec_start_elapsed_seconds: 78 [CONTEXT service_id=218 ]
+01-02 06:42:20.539  1190  2004 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 70 uptime_millis: 70 exec_start_elapsed_seconds: 78 [CONTEXT service_id=218 ]
+01-02 06:42:20.543  1409  3982 I GmsDebugLogger: [73] 1801
+01-02 06:42:20.545  1409  3982 W ZappDownloader: No successful Zapp module downloads for requested modules [MapsCoreDynamite.integ:241610202100800:permitMetered].
+01-02 06:42:20.545  1409  3982 I GmsDebugLogger: [30] [MapsCoreDynamite.integ:241610202100800]
+01-02 06:42:20.550  1409  3982 W ChimeraConfigService: Retry attempt was throttled. [CONTEXT service_id=264 ]
+01-02 06:42:20.550  1409  3982 I GmsDebugLogger: [83] 1 [maps_core]
+01-02 06:42:20.553  1409  3982 I ChimeraConfigurator: Starting update, reason: 4 urgentFeatures: mlkit.barcode.ui:0
+01-02 06:42:20.566  1409  3982 I ChimeraConfigurator: Detected pending changes for urgent request: [mlkit.barcode.ui]. Pending module sets: container:2423359190800+mlkit.barcode.ui+vision.barcode,tflite_dynamite:2640104055100800+tflite_dynamite
+01-02 06:42:20.571  1409  3982 I GmsDebugLogger: [73] 1801
+01-02 06:42:20.572  1409  3982 W ZappDownloader: No successful Zapp module downloads for requested modules [VisionBarcode.optional:242335100800:permitMetered, TfliteDynamiteDynamite.integ:264010405100800:permitMetered, MlkitBarcodeUi.optional:242335100800:permitMetered].
+01-02 06:42:20.572  1409  3982 I GmsDebugLogger: [30] [VisionBarcode.optional:242335100800],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitBarcodeUi.optional:242335100800]
+01-02 06:42:20.574  1409  3982 W ChimeraConfigService: Retry attempt was throttled. [CONTEXT service_id=264 ]
+01-02 06:42:20.574  1409  3982 I GmsDebugLogger: [83] 1 [mlkit.barcode.ui]
+01-02 06:42:20.576  1409  3076 I ChimeraConfigurator: Starting update, reason: 4 urgentFeatures: maps_core:-1
+01-02 06:42:20.588  1409  3076 I ChimeraConfigurator: Detected pending changes for urgent request: [maps_core]. Pending module sets: container:2423359190800+maps_core
+01-02 06:42:20.597  1409  3076 I GmsDebugLogger: [73] 1801
+01-02 06:42:20.598  1409  3076 W ZappDownloader: No successful Zapp module downloads for requested modules [MapsCoreDynamite.integ:241610202100800:permitMetered].
+01-02 06:42:20.598  1409  3076 I GmsDebugLogger: [30] [MapsCoreDynamite.integ:241610202100800]
+01-02 06:42:20.600  1409  3076 W ChimeraConfigService: Retry attempt was throttled. [CONTEXT service_id=264 ]
+01-02 06:42:20.600  1409  3076 I GmsDebugLogger: [83] 1 [maps_core]
+01-02 06:42:20.603  1409  3076 I ChimeraConfigurator: Starting update, reason: 4 urgentFeatures: tflite_dynamite:-1
+01-02 06:42:20.611  1409  1421 I gle.android.gms: Compiler allocated 4843KB to compile boolean ajkg.j(int, ajjm, java.util.List, ajkf)
+01-02 06:42:20.615  1409  3076 I ChimeraConfigurator: Detected pending changes for urgent request: [tflite_dynamite]. Pending module sets: container:2423359190800,tflite_dynamite:2640104055100800+tflite_dynamite
+01-02 06:42:20.619  1409  3076 I GmsDebugLogger: [73] 1801
+01-02 06:42:20.620  1409  3076 W ZappDownloader: No successful Zapp module downloads for requested modules [TfliteDynamiteDynamite.integ:264010405100800:permitMetered].
+01-02 06:42:20.620  1409  3076 I GmsDebugLogger: [30] [TfliteDynamiteDynamite.integ:264010405100800]
+01-02 06:42:20.623  1409  3076 W ChimeraConfigService: Retry attempt was throttled. [CONTEXT service_id=264 ]
+01-02 06:42:20.624  1409  3076 I GmsDebugLogger: [83] 1 [tflite_dynamite]
+01-02 06:42:20.625  1409  3076 I ChimeraConfigurator: Starting update, reason: 4 urgentFeatures: mlkit.barcode.ui:0
+01-02 06:42:20.630  1409  1421 W gle.android.gms: Missing inline cache for void com.google.android.gms.chimera.debug.ModuleSetJournalUpdate$ModuleSetJournalIntentOperation.a(android.content.Context, byte[], boolean)
+01-02 06:42:20.643  1409  3076 I ChimeraConfigurator: Detected pending changes for urgent request: [mlkit.barcode.ui]. Pending module sets: container:2423359190800+mlkit.barcode.ui+vision.barcode,tflite_dynamite:2640104055100800+tflite_dynamite
+01-02 06:42:20.652  1409  3076 I GmsDebugLogger: [73] 1801
+01-02 06:42:20.653  1409  3076 W ZappDownloader: No successful Zapp module downloads for requested modules [VisionBarcode.optional:242335100800:permitMetered, TfliteDynamiteDynamite.integ:264010405100800:permitMetered, MlkitBarcodeUi.optional:242335100800:permitMetered].
+01-02 06:42:20.653  1409  3076 I GmsDebugLogger: [30] [VisionBarcode.optional:242335100800],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitBarcodeUi.optional:242335100800]
+01-02 06:42:20.655  1409  3076 W ChimeraConfigService: Retry attempt was throttled. [CONTEXT service_id=264 ]
+01-02 06:42:20.655  1409  3076 I GmsDebugLogger: [83] 1 [mlkit.barcode.ui]
+01-02 06:42:20.656  1409  3076 I ChimeraConfigurator: Starting update, reason: 4 urgentFeatures: tflite_dynamite:-1
+01-02 06:42:20.666  1409  3076 I ChimeraConfigurator: Detected pending changes for urgent request: [tflite_dynamite]. Pending module sets: container:2423359190800,tflite_dynamite:2640104055100800+tflite_dynamite
+01-02 06:42:20.671  1409  3076 I GmsDebugLogger: [73] 1801
+01-02 06:42:20.672  1409  3076 W ZappDownloader: No successful Zapp module downloads for requested modules [TfliteDynamiteDynamite.integ:264010405100800:permitMetered].
+01-02 06:42:20.672  1409  3076 I GmsDebugLogger: [30] [TfliteDynamiteDynamite.integ:264010405100800]
+01-02 06:42:20.675  1409  3076 W ChimeraConfigService: Retry attempt was throttled. [CONTEXT service_id=264 ]
+01-02 06:42:20.675  1409  3076 I GmsDebugLogger: [83] 1 [tflite_dynamite]
+01-02 06:42:20.710  1409  1409 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.auth.service.START pkg=com.google.android.gms }
+01-02 06:42:20.722  1409  3982 W ChimeraUtils: Module com.google.android.gms.container missing resource null(0)
+01-02 06:42:20.733  1190  4006 I PTCommittedOperation: Receive new configuration for com.google.android.gms.recaptcha
+01-02 06:42:20.737  1409  3821 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+01-02 06:42:20.737  1409  2488 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+01-02 06:42:20.738  1409  3821 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+01-02 06:42:20.738  1409  3821 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+01-02 06:42:20.739  1409  3821 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.recaptcha [CONTEXT service_id=340 ]
+01-02 06:42:20.739  1409  3801 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+01-02 06:42:20.739  1409  3801 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+01-02 06:42:20.739  1409  3985 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+01-02 06:42:20.740  1409  3985 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+01-02 06:42:20.740  1409  2488 I MdiSyncModule: flag handling is skipping irrelevant intent.
+01-02 06:42:20.740  1190  3823 W PlatformConfigurator: Update for unknown DeviceConfig package com.google.android.gms.recaptcha [CONTEXT service_id=204 ]
+01-02 06:42:20.740  1190  3823 W PlatformConfigurator: daaf: No package exists for config package: com.google.android.gms.recaptcha
+01-02 06:42:20.740  1190  3823 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.b(:com.google.android.gms@242335041@24.23.35 (190800-646585959):233)
+01-02 06:42:20.740  1190  3823 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.a(:com.google.android.gms@242335041@24.23.35 (190800-646585959):29)
+01-02 06:42:20.740  1190  3823 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):207)
+01-02 06:42:20.740  1190  3823 W PlatformConfigurator: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):2)
+01-02 06:42:20.740  1190  3823 W PlatformConfigurator: 	at ajom.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):8)
+01-02 06:42:20.740  1190  3823 W PlatformConfigurator: 	at pkf.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):70)
+01-02 06:42:20.740  1190  3823 W PlatformConfigurator: 	at pke.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):152)
+01-02 06:42:20.740  1190  3823 W PlatformConfigurator: 	at emsz.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):21)
+01-02 06:42:20.740  1190  3823 W PlatformConfigurator: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+01-02 06:42:20.740  1190  3823 W PlatformConfigurator: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+01-02 06:42:20.740  1190  3823 W PlatformConfigurator: 	at java.lang.Thread.run(Thread.java:1012)
+01-02 06:42:20.742  1190  3823 W PlatformConfigurator: Update for unknown DeviceConfig package com.google.android.gms.inappreach#com.google.android.gms [CONTEXT service_id=204 ]
+01-02 06:42:20.742  1190  3823 W PlatformConfigurator: daaf: No package exists for config package: com.google.android.gms.inappreach#com.google.android.gms
+01-02 06:42:20.742  1190  3823 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.b(:com.google.android.gms@242335041@24.23.35 (190800-646585959):233)
+01-02 06:42:20.742  1190  3823 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.a(:com.google.android.gms@242335041@24.23.35 (190800-646585959):29)
+01-02 06:42:20.742  1190  3823 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):207)
+01-02 06:42:20.742  1190  3823 W PlatformConfigurator: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):2)
+01-02 06:42:20.742  1190  3823 W PlatformConfigurator: 	at ajom.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):8)
+01-02 06:42:20.742  1190  3823 W PlatformConfigurator: 	at pkf.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):70)
+01-02 06:42:20.742  1190  3823 W PlatformConfigurator: 	at pke.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):152)
+01-02 06:42:20.742  1190  3823 W PlatformConfigurator: 	at emsz.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):21)
+01-02 06:42:20.742  1190  3823 W PlatformConfigurator: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+01-02 06:42:20.742  1190  3823 W PlatformConfigurator: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+01-02 06:42:20.742  1190  3823 W PlatformConfigurator: 	at java.lang.Thread.run(Thread.java:1012)
+01-02 06:42:20.744  1409  3801 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+01-02 06:42:20.744  1409  1422 I gle.android.gms: Background concurrent mark compact GC freed 19MB AllocSpace bytes, 104(7124KB) LOS objects, 49% free, 17MB/34MB, paused 250us,4.963ms total 107.507ms
+01-02 06:42:20.745  1409  3801 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+01-02 06:42:20.753   550   654 D ActivityManager: freezing 3028 com.android.dynsystem:dynsystem
+01-02 06:42:20.753   550   654 D ActivityManager: freezing 2975 com.android.dynsystem
+01-02 06:42:20.755   550   654 D ActivityManager: freezing 1621 com.android.keychain
+01-02 06:42:20.755   550   654 D ActivityManager: freezing 1959 com.android.localtransport
+01-02 06:42:20.763  1190  3823 W PlatformConfigurator: Update for unknown DeviceConfig package com.google.android.gms.auth.api.credentials [CONTEXT service_id=204 ]
+01-02 06:42:20.763  1190  3823 W PlatformConfigurator: daaf: No package exists for config package: com.google.android.gms.auth.api.credentials
+01-02 06:42:20.763  1190  3823 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.b(:com.google.android.gms@242335041@24.23.35 (190800-646585959):233)
+01-02 06:42:20.763  1190  3823 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.a(:com.google.android.gms@242335041@24.23.35 (190800-646585959):29)
+01-02 06:42:20.763  1190  3823 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):207)
+01-02 06:42:20.763  1190  3823 W PlatformConfigurator: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):2)
+01-02 06:42:20.763  1190  3823 W PlatformConfigurator: 	at ajom.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):8)
+01-02 06:42:20.763  1190  3823 W PlatformConfigurator: 	at pkf.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):70)
+01-02 06:42:20.763  1190  3823 W PlatformConfigurator: 	at pke.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):152)
+01-02 06:42:20.763  1190  3823 W PlatformConfigurator: 	at emsz.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):21)
+01-02 06:42:20.763  1190  3823 W PlatformConfigurator: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+01-02 06:42:20.763  1190  3823 W PlatformConfigurator: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+01-02 06:42:20.763  1190  3823 W PlatformConfigurator: 	at java.lang.Thread.run(Thread.java:1012)
+01-02 06:42:20.765  1190  4020 W PlatformConfigurator: Update for unknown DeviceConfig package com.google.android.gms.security.fmd#com.google.android.gms [CONTEXT service_id=204 ]
+01-02 06:42:20.765  1190  4020 W PlatformConfigurator: daaf: No package exists for config package: com.google.android.gms.security.fmd#com.google.android.gms
+01-02 06:42:20.765  1190  4020 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.b(:com.google.android.gms@242335041@24.23.35 (190800-646585959):233)
+01-02 06:42:20.765  1190  4020 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.a(:com.google.android.gms@242335041@24.23.35 (190800-646585959):29)
+01-02 06:42:20.765  1190  4020 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):207)
+01-02 06:42:20.765  1190  4020 W PlatformConfigurator: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):2)
+01-02 06:42:20.765  1190  4020 W PlatformConfigurator: 	at ajom.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):8)
+01-02 06:42:20.765  1190  4020 W PlatformConfigurator: 	at pkf.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):70)
+01-02 06:42:20.765  1190  4020 W PlatformConfigurator: 	at pke.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):152)
+01-02 06:42:20.765  1190  4020 W PlatformConfigurator: 	at emsz.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):21)
+01-02 06:42:20.765  1190  4020 W PlatformConfigurator: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+01-02 06:42:20.765  1190  4020 W PlatformConfigurator: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+01-02 06:42:20.765  1190  4020 W PlatformConfigurator: 	at java.lang.Thread.run(Thread.java:1012)
+01-02 06:42:20.765   550   564 I system_server: Background concurrent mark compact GC freed 27MB AllocSpace bytes, 4(208KB) LOS objects, 47% free, 26MB/50MB, paused 547us,4.954ms total 175.156ms
+01-02 06:42:20.766  1190  3112 W PlatformConfigurator: Update for unknown DeviceConfig package com.google.android.gms.playlog.uploader [CONTEXT service_id=204 ]
+01-02 06:42:20.766  1190  3112 W PlatformConfigurator: daaf: No package exists for config package: com.google.android.gms.playlog.uploader
+01-02 06:42:20.766  1190  3112 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.b(:com.google.android.gms@242335041@24.23.35 (190800-646585959):233)
+01-02 06:42:20.766  1190  3112 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.a(:com.google.android.gms@242335041@24.23.35 (190800-646585959):29)
+01-02 06:42:20.766  1190  3112 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):207)
+01-02 06:42:20.766  1190  3112 W PlatformConfigurator: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):2)
+01-02 06:42:20.766  1190  3112 W PlatformConfigurator: 	at ajom.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):8)
+01-02 06:42:20.766  1190  3112 W PlatformConfigurator: 	at pkf.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):70)
+01-02 06:42:20.766  1190  3112 W PlatformConfigurator: 	at pke.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):152)
+01-02 06:42:20.766  1190  3112 W PlatformConfigurator: 	at emsz.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):21)
+01-02 06:42:20.766  1190  3112 W PlatformConfigurator: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+01-02 06:42:20.766  1190  3112 W PlatformConfigurator: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+01-02 06:42:20.766  1190  3112 W PlatformConfigurator: 	at java.lang.Thread.run(Thread.java:1012)
+01-02 06:42:20.768  1190  3112 W PlatformConfigurator: Update for unknown DeviceConfig package com.google.android.gms.googlesettings#com.google.android.gms [CONTEXT service_id=204 ]
+01-02 06:42:20.768  1190  3112 W PlatformConfigurator: daaf: No package exists for config package: com.google.android.gms.googlesettings#com.google.android.gms
+01-02 06:42:20.768  1190  3112 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.b(:com.google.android.gms@242335041@24.23.35 (190800-646585959):233)
+01-02 06:42:20.768  1190  3112 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.a(:com.google.android.gms@242335041@24.23.35 (190800-646585959):29)
+01-02 06:42:20.768  1190  3112 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):207)
+01-02 06:42:20.768  1190  3112 W PlatformConfigurator: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):2)
+01-02 06:42:20.768  1190  3112 W PlatformConfigurator: 	at ajom.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):8)
+01-02 06:42:20.768  1190  3112 W PlatformConfigurator: 	at pkf.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):70)
+01-02 06:42:20.768  1190  3112 W PlatformConfigurator: 	at pke.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):152)
+01-02 06:42:20.768  1190  3112 W PlatformConfigurator: 	at emsz.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):21)
+01-02 06:42:20.768  1190  3112 W PlatformConfigurator: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+01-02 06:42:20.768  1190  3112 W PlatformConfigurator: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+01-02 06:42:20.768  1190  3112 W PlatformConfigurator: 	at java.lang.Thread.run(Thread.java:1012)
+01-02 06:42:20.786   550  1109 W BatteryExternalStatsWorker: error reading Bluetooth stats: 11
+01-02 06:42:20.795  1409  3801 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+01-02 06:42:20.797  1190  3823 W PlatformConfigurator: Update for unknown DeviceConfig package com.google.android.gms.smartdevice [CONTEXT service_id=204 ]
+01-02 06:42:20.797  1190  3823 W PlatformConfigurator: daaf: No package exists for config package: com.google.android.gms.smartdevice
+01-02 06:42:20.797  1190  3823 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.b(:com.google.android.gms@242335041@24.23.35 (190800-646585959):233)
+01-02 06:42:20.797  1190  3823 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.a(:com.google.android.gms@242335041@24.23.35 (190800-646585959):29)
+01-02 06:42:20.797  1190  3823 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):207)
+01-02 06:42:20.797  1190  3823 W PlatformConfigurator: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):2)
+01-02 06:42:20.797  1190  3823 W PlatformConfigurator: 	at ajom.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):8)
+01-02 06:42:20.797  1190  3823 W PlatformConfigurator: 	at pkf.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):70)
+01-02 06:42:20.797  1190  3823 W PlatformConfigurator: 	at pke.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):152)
+01-02 06:42:20.797  1190  3823 W PlatformConfigurator: 	at emsz.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):21)
+01-02 06:42:20.797  1190  3823 W PlatformConfigurator: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+01-02 06:42:20.797  1190  3823 W PlatformConfigurator: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+01-02 06:42:20.797  1190  3823 W PlatformConfigurator: 	at java.lang.Thread.run(Thread.java:1012)
+01-02 06:42:20.799  1409  3801 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+01-02 06:42:20.799  1409  3984 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+01-02 06:42:20.799  1409  2488 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+01-02 06:42:20.799  1409  3983 I MdiSyncModule: flag handling is skipping irrelevant intent.
+01-02 06:42:20.799  1409  3983 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+01-02 06:42:20.799  1409  3983 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.smartdevice [CONTEXT service_id=340 ]
+01-02 06:42:20.800  1409  2486 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+01-02 06:42:20.800  1409  2486 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+01-02 06:42:20.801  1409  3985 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+01-02 06:42:20.803  1409  2486 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+01-02 06:42:20.803  1409  2486 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+01-02 06:42:20.804  1190  3823 W PlatformConfigurator: Update for unknown DeviceConfig package com.google.android.gms.test_process_stable [CONTEXT service_id=204 ]
+01-02 06:42:20.804  1190  3823 W PlatformConfigurator: daaf: No package exists for config package: com.google.android.gms.test_process_stable
+01-02 06:42:20.804  1190  3823 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.b(:com.google.android.gms@242335041@24.23.35 (190800-646585959):233)
+01-02 06:42:20.804  1190  3823 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.a(:com.google.android.gms@242335041@24.23.35 (190800-646585959):29)
+01-02 06:42:20.804  1190  3823 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):207)
+01-02 06:42:20.804  1190  3823 W PlatformConfigurator: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):2)
+01-02 06:42:20.804  1190  3823 W PlatformConfigurator: 	at ajom.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):8)
+01-02 06:42:20.804  1190  3823 W PlatformConfigurator: 	at pkf.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):70)
+01-02 06:42:20.804  1190  3823 W PlatformConfigurator: 	at pke.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):152)
+01-02 06:42:20.804  1190  3823 W PlatformConfigurator: 	at emsz.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):21)
+01-02 06:42:20.804  1190  3823 W PlatformConfigurator: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+01-02 06:42:20.804  1190  3823 W PlatformConfigurator: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+01-02 06:42:20.804  1190  3823 W PlatformConfigurator: 	at java.lang.Thread.run(Thread.java:1012)
+01-02 06:42:20.807  1190  3112 I PTCommittedOperation: Receive new configuration for com.google.android.gms.smartdevice
+01-02 06:42:20.818   550   655 I RescueParty: Starting to observe: [com.google.android.providers.media.module, android], updated namespace: storage_native_boot
+01-02 06:42:20.818   550   583 I PackageWatchdog: Syncing state, reason: observing new packages
+01-02 06:42:20.818   550   583 I PackageWatchdog: Not pruning observers, elapsed time: 0ms
+01-02 06:42:20.818   550   583 I PackageWatchdog: Cancelling state sync, nothing to sync
+01-02 06:42:20.818   550   583 D PackageWatchdog: rescue-party-observer added the following packages to monitor [com.google.android.providers.media.module, android]
+01-02 06:42:20.818   550   583 I PackageWatchdog: Syncing state, reason: updated observers
+01-02 06:42:20.818   550   583 I PackageWatchdog: Not pruning observers, elapsed time: 0ms
+01-02 06:42:20.818   550   583 I PackageWatchdog: Saving observer state to file
+01-02 06:42:20.818   550   550 I PackageWatchdog: Syncing health check requests for packages: {com.google.android.providers.media.module, android}
+01-02 06:42:20.820   550   550 I ExplicitHealthCheckController: Service not ready to get health check supported packages. Binding...
+01-02 06:42:20.821   550   550 V GrammaticalInflectionUtils: AttributionSource: AttributionSource { uid = 10188, packageName = null, attributionTag = null, token = android.os.Binder@9c83a74, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+01-02 06:42:20.822  1427  1507 I TranscodeHelper: Empty transcode compat stale
+01-02 06:42:20.822  1427  1507 I TranscodeHelper: Parsed 0 packages from resource
+01-02 06:42:20.822  1427  1507 I TranscodeHelper: Parsed 8 packages from device config
+01-02 06:42:20.822   550   550 I ExplicitHealthCheckController: Explicit health check service is bound
+01-02 06:42:20.824  1427  1565 D PickerSyncLockManager: Trying to acquire lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@6d38d52[Unlocked]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+01-02 06:42:20.824  1427  1565 D CloseableReentrantLock: Successfully acquired lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@6d38d52[Locked by thread fg]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+01-02 06:42:20.824  1427  1565 D CloseableReentrantLock: Successfully released lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@6d38d52[Unlocked]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+01-02 06:42:20.824  1427  1565 D PickerDataLayer: Cloud provider allowlist was changed, and the current cloud provider is no longer on the allowlist. Allowlist: [] Current Provider: null
+01-02 06:42:20.826  1427  1565 D PickerSyncLockManager: Trying to acquire lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@6d38d52[Unlocked]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+01-02 06:42:20.826  1427  1565 D CloseableReentrantLock: Successfully acquired lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@6d38d52[Locked by thread fg]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+01-02 06:42:20.826  1427  1565 D CloseableReentrantLock: Successfully released lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@6d38d52[Unlocked]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+01-02 06:42:20.829  1427  1507 I MediaApplication: PhotoPickerSettingsActivity is now disabled.
+01-02 06:42:20.830  1427  1507 I MediaProvider: Changed PhotoPickerActivity component state to STATE_ENABLED ( 1 )
+01-02 06:42:20.830   360   360 D Zygote  : Forked child process 4053
+01-02 06:42:20.831  1427  1507 I MediaProvider: Changed PhotoPickerGetContentActivity component state to STATE_ENABLED ( 1 )
+01-02 06:42:20.831  1427  1507 I MediaProvider: Changed PhotoPickerUserSelectActivity component state to STATE_ENABLED ( 1 )
+01-02 06:42:20.832  1427  1507 D PickerSyncLockManager: Trying to acquire lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@6d38d52[Unlocked]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+01-02 06:42:20.832  1427  1507 D CloseableReentrantLock: Successfully acquired lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@6d38d52[Locked by thread com.android.providers.media.internal.modules.utils.BackgroundThread]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+01-02 06:42:20.832  1427  1507 D PickerSyncController: Cloud-Media-in-Photo-Picker feature is disabled during PickerSyncController construction.
+01-02 06:42:20.832  1427  1507 D PickerSyncLockManager: Trying to acquire lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@6d38d52[Locked by thread com.android.providers.media.internal.modules.utils.BackgroundThread]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+01-02 06:42:20.832  1427  1507 D CloseableReentrantLock: Successfully acquired lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@6d38d52[Locked by thread com.android.providers.media.internal.modules.utils.BackgroundThread]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+01-02 06:42:20.832  1427  1507 D PickerSyncLockManager: Trying to acquire lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@6d38d52[Locked by thread com.android.providers.media.internal.modules.utils.BackgroundThread]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+01-02 06:42:20.832  1427  1507 D CloseableReentrantLock: Successfully acquired lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@6d38d52[Locked by thread com.android.providers.media.internal.modules.utils.BackgroundThread]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+01-02 06:42:20.836   354   383 I netd    : tetherGetStats() -> {[]} <0.30ms>
+01-02 06:42:20.837   550   585 I ActivityManager: Start proc 4053:com.google.android.ext.services/u0a188 for service {com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+01-02 06:42:20.837  1427  1507 D CloseableReentrantLock: Successfully released lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@6d38d52[Locked by thread com.android.providers.media.internal.modules.utils.BackgroundThread]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+01-02 06:42:20.838  1427  1507 D PickerSyncController: Updated cloud provider to: null
+01-02 06:42:20.838  1427  1507 D PickerSyncController: Ignoring cache media info for null authority with bundle: null
+01-02 06:42:20.839  1190  1651 I PhenotypeResourceReader: unable to find any Phenotype resource metadata for com.google.android.onetimeinitializer
+01-02 06:42:20.839  1427  1507 D PickerNotificationSender: Sending a notification for available providers update
+01-02 06:42:20.841  1427  1507 D CloseableReentrantLock: Successfully released lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@6d38d52[Locked by thread com.android.providers.media.internal.modules.utils.BackgroundThread]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+01-02 06:42:20.841  1427  1507 D CloseableReentrantLock: Successfully released lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@6d38d52[Unlocked]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+01-02 06:42:20.845  4053  4053 I id.ext.services: Using CollectorTypeCMC GC.
+01-02 06:42:20.845  4053  4053 W id.ext.services: Unexpected CPU variant for x86: x86_64.
+01-02 06:42:20.845  4053  4053 W id.ext.services: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, default
+01-02 06:42:20.847  4053  4053 E id.ext.services: Not starting debugger since process cannot load the jdwp agent.
+01-02 06:42:20.848   550  2037 E SettingsToPropertiesMapper: key=persist.device_config.storage_native_boot.transcode_compat_manifest value=com.yelp.android,0,com.yy.biu,0,com.groupme.android,0,air.tv.douyu.android,0,com.baidu.mbaby,0,com.vlocker.locker,0,com.znxh.hyhuo,0,com.yixia.xiaokaxiu,0 exceeds system property max length.
+01-02 06:42:20.848   550  2037 E SettingsToPropertiesMapper: key=persist.device_config.aconfig_flags.storage_native_boot.transcode_compat_manifest value=com.yelp.android,0,com.yy.biu,0,com.groupme.android,0,air.tv.douyu.android,0,com.baidu.mbaby,0,com.vlocker.locker,0,com.znxh.hyhuo,0,com.yixia.xiaokaxiu,0 exceeds system property max length.
+01-02 06:42:20.854  4053  4053 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+01-02 06:42:20.875  4053  4053 D nativeloader: Configuring clns-shared-7 for other apk /apex/com.android.extservices/priv-app/GoogleExtServices@350820300/GoogleExtServices.apk. target_sdk_version=35, uses_libraries=, library_path=/apex/com.android.extservices/priv-app/GoogleExtServices@350820300/lib/x86_64:/apex/com.android.extservices/priv-app/GoogleExtServices@350820300/GoogleExtServices.apk!/lib/x86_64:/system/lib64:/system_ext/lib64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.ext.services:/apex/com.android.extservices/priv-app/GoogleExtServices@350820300:/system/lib64:/system_ext/lib64
+01-02 06:42:20.878  4053  4053 D nativeloader: InitApexLibraries:
+01-02 06:42:20.878  4053  4053 D nativeloader:   com_android_adservices: libhpke_jni.so:libtflite_support_classifiers_native.so
+01-02 06:42:20.878  4053  4053 D nativeloader:   com_android_appsearch: libicing.so
+01-02 06:42:20.878  4053  4053 D nativeloader:   com_android_art: libartservice.so
+01-02 06:42:20.878  4053  4053 D nativeloader:   com_android_btservices: libbluetooth_jni.so
+01-02 06:42:20.878  4053  4053 D nativeloader:   com_android_conscrypt: libjavacrypto.so
+01-02 06:42:20.878  4053  4053 D nativeloader:   com_android_mediaprovider: libpdfclient.so
+01-02 06:42:20.878  4053  4053 D nativeloader:   com_android_nfcservices: libnfc_nci_jni.so
+01-02 06:42:20.878  4053  4053 D nativeloader:   com_android_ondevicepersonalization: libfcp_cpp_dep_jni.so:libfcp_hpke_jni.so
+01-02 06:42:20.878  4053  4053 D nativeloader:   com_android_os_statsd: libstats_jni.so
+01-02 06:42:20.878  4053  4053 D nativeloader:   com_android_tethering: libandroid_net_connectivity_com_android_net_module_util_jni.so:libcrypto.so:libframework-connectivity-jni.so:libframework-connectivity-tiramisu-jni.so:libmainlinecronet.121.0.6167.71.so:libservice-connectivity.so:libservice-thread-jni.so:libssl.so
+01-02 06:42:20.878  4053  4053 D nativeloader:   com_android_uwb: libuwb_uci_jni_rust.so
+01-02 06:42:20.878  4053  4053 D nativeloader:   com_android_virt: libvirtualizationservice_jni.so:libvirtualmachine_jni.so
+01-02 06:42:20.881  4053  4053 D CompatChangeReporter: Compat change id reported: 202956589; UID 10188; state: ENABLED
+01-02 06:42:20.885  4053  4053 V GraphicsEnvironment: Currently set values for:
+01-02 06:42:20.885  4053  4053 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+01-02 06:42:20.885  4053  4053 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+01-02 06:42:20.885  4053  4053 V GraphicsEnvironment: Global.Settings values are invalid: number of packages: 0, number of values: 0
+01-02 06:42:20.885  4053  4053 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+01-02 06:42:20.889   550   550 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+01-02 06:42:20.889   550   550 I ExplicitHealthCheckController: Service initialized, syncing requests
+01-02 06:42:20.889   550   550 I PackageWatchdog: Syncing health check requests for packages: {com.google.android.providers.media.module, android}
+01-02 06:42:20.889   550   550 D ExplicitHealthCheckController: Getting health check supported packages
+01-02 06:42:20.894   550  1109 I ExplicitHealthCheckController: Explicit health check supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-02 06:42:20.894   550  1109 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-02 06:42:20.894   550  1109 I PackageWatchdog: Updated health check state for package com.google.android.providers.media.module: INACTIVE -> PASSED
+01-02 06:42:20.894   550  1109 I PackageWatchdog: Updated health check state for package android: INACTIVE -> PASSED
+01-02 06:42:20.894   550  1109 I PackageWatchdog: Syncing state, reason: updated health check supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-02 06:42:20.894   550  1109 D ExplicitHealthCheckController: Getting health check requested packages
+01-02 06:42:20.894   550   550 I PackageWatchdog: Syncing health check requests for packages: {}
+01-02 06:42:20.895   550   550 D ExplicitHealthCheckController: Getting health check supported packages
+01-02 06:42:20.895   550   583 I PackageWatchdog: Saving observer state to file
+01-02 06:42:20.895   550   639 I ExplicitHealthCheckController: Explicit health check requested packages []
+01-02 06:42:20.895   550   639 I ExplicitHealthCheckController: No more health check requests, unbinding...
+01-02 06:42:20.895   550   639 D CompatChangeReporter: Compat change id reported: 311208629; UID 10188; state: ENABLED
+01-02 06:42:20.895   550  1109 I ExplicitHealthCheckController: Explicit health check supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-02 06:42:20.896   550  1109 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-02 06:42:20.896   550   639 I ExplicitHealthCheckController: Explicit health check service is unbound
+01-02 06:42:20.896   550  1109 I ExplicitHealthCheckController: Service not ready to get health check requested packages. Binding...
+01-02 06:42:20.898   550  1109 E AppOps  : Bad call made by uid 1000. Package "android" does not belong to uid 10188.
+01-02 06:42:20.899   550  1109 E AppOps  : Cannot noteOperation
+01-02 06:42:20.899   550  1109 E AppOps  : java.lang.SecurityException: Specified package "android" under uid 10188 but it is not
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.appop.AppOpsService.verifyAndGetBypass(AppOpsService.java:4668)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.appop.AppOpsService.verifyAndGetBypass(AppOpsService.java:4528)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.appop.AppOpsService.noteOperationUnchecked(AppOpsService.java:3129)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.appop.AppOpsService.noteOperationImpl(AppOpsService.java:3116)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.appop.AppOpsService.-$$Nest$mnoteOperationImpl(AppOpsService.java:0)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.appop.AppOpsService$CheckOpsDelegateDispatcher.$r8$lambda$9t8iLhni7XlJaYUbHyUsLY8CxCM(AppOpsService.java:0)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.appop.AppOpsService$CheckOpsDelegateDispatcher$$ExternalSyntheticLambda1.apply(R8$$SyntheticClass:0)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.policy.AppOpsPolicy.noteOperation(AppOpsPolicy.java:251)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.appop.AppOpsService$CheckOpsDelegateDispatcher.noteOperation(AppOpsService.java:7401)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.appop.AppOpsService.noteOperation(AppOpsService.java:3074)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at android.app.AppOpsManager.noteOpNoThrow(AppOpsManager.java:9062)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at android.app.AppOpsManager.noteOpNoThrow(AppOpsManager.java:9042)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.wm.ActivityTaskManagerService.hasSystemAlertWindowPermission(ActivityTaskManagerService.java:1103)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.wm.ActivityTaskManagerService$LocalService.hasSystemAlertWindowPermission(ActivityTaskManagerService.java:7265)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.am.ActiveServices.shouldAllowFgsStartForegroundNoBindingCheckLocked(ActiveServices.java:8760)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.am.ActiveServices.shouldAllowFgsStartForegroundWithBindingCheckLocked(ActiveServices.java:8645)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.am.ActiveServices.setFgsRestrictionLocked(ActiveServices.java:8288)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.am.ActiveServices.setFgsRestrictionLocked(ActiveServices.java:8243)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.am.ActiveServices.bindServiceLocked(ActiveServices.java:4326)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.am.ActivityManagerService.bindServiceInstance(ActivityManagerService.java:14231)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.am.ActivityManagerService.bindServiceInstance(ActivityManagerService.java:14191)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at android.app.ContextImpl.bindServiceCommon(ContextImpl.java:2156)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at android.app.ContextImpl.bindServiceAsUser(ContextImpl.java:2069)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.ExplicitHealthCheckController.bindService(ExplicitHealthCheckController.java:345)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.ExplicitHealthCheckController.prepareServiceLocked(ExplicitHealthCheckController.java:450)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.ExplicitHealthCheckController.getRequestedPackages(ExplicitHealthCheckController.java:268)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.ExplicitHealthCheckController.lambda$syncRequests$3(ExplicitHealthCheckController.java:153)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.ExplicitHealthCheckController.$r8$lambda$IIsfdI4E19kYetXH_5L-g69gD5U(ExplicitHealthCheckController.java:0)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.ExplicitHealthCheckController$$ExternalSyntheticLambda0.accept(R8$$SyntheticClass:0)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.ExplicitHealthCheckController.lambda$getSupportedPackages$4(ExplicitHealthCheckController.java:251)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.ExplicitHealthCheckController.$r8$lambda$mGwCwsEZmtVNkWk1gYFRO7gIRQk(ExplicitHealthCheckController.java:0)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.ExplicitHealthCheckController$$ExternalSyntheticLambda2.onResult(R8$$SyntheticClass:0)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at android.os.RemoteCallback.sendResult(RemoteCallback.java:76)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at android.os.RemoteCallback$1.sendResult(RemoteCallback.java:53)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at android.os.IRemoteCallback$Stub.onTransact(IRemoteCallback.java:85)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at android.os.Binder.execTransactInternal(Binder.java:1505)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at android.os.Binder.execTransact(Binder.java:1444)
+01-02 06:42:20.899   550  1109 E AppOps  : Bad call made by uid 1000. Package "android" does not belong to uid 10188.
+01-02 06:42:20.899   550  1109 E AppOps  : Cannot checkOperation
+01-02 06:42:20.899   550  1109 E AppOps  : java.lang.SecurityException: Specified package "android" under uid 10188 but it is not
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.appop.AppOpsService.verifyAndGetBypass(AppOpsService.java:4668)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.appop.AppOpsService.verifyAndGetBypass(AppOpsService.java:4528)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.appop.AppOpsService.verifyAndGetBypass(AppOpsService.java:4520)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.appop.AppOpsService.checkOperationUnchecked(AppOpsService.java:2859)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.appop.AppOpsService.checkOperationImpl(AppOpsService.java:2841)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.appop.AppOpsService.-$$Nest$mcheckOperationImpl(AppOpsService.java:0)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.appop.AppOpsService$CheckOpsDelegateDispatcher.$r8$lambda$p7Z0eGBUU1-Gt7vHG9S-93UhGlY(AppOpsService.java:0)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.appop.AppOpsService$CheckOpsDelegateDispatcher$$ExternalSyntheticLambda9.apply(R8$$SyntheticClass:0)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.policy.AppOpsPolicy.checkOperation(AppOpsPolicy.java:235)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.appop.AppOpsService$CheckOpsDelegateDispatcher.checkOperation(AppOpsService.java:7353)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.appop.AppOpsService.checkOperation(AppOpsService.java:2814)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at android.app.AppOpsManager.checkOpNoThrow(AppOpsManager.java:9347)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at android.app.AppOpsManager.checkOpNoThrow(AppOpsManager.java:9340)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.am.ActiveServices.shouldAllowFgsStartForegroundNoBindingCheckLocked(ActiveServices.java:8831)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.am.ActiveServices.shouldAllowFgsStartForegroundWithBindingCheckLocked(ActiveServices.java:8645)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.am.ActiveServices.setFgsRestrictionLocked(ActiveServices.java:8288)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.am.ActiveServices.setFgsRestrictionLocked(ActiveServices.java:8243)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.am.ActiveServices.bindServiceLocked(ActiveServices.java:4326)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.am.ActivityManagerService.bindServiceInstance(ActivityManagerService.java:14231)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.am.ActivityManagerService.bindServiceInstance(ActivityManagerService.java:14191)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at android.app.ContextImpl.bindServiceCommon(ContextImpl.java:2156)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at android.app.ContextImpl.bindServiceAsUser(ContextImpl.java:2069)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.ExplicitHealthCheckController.bindService(ExplicitHealthCheckController.java:345)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.ExplicitHealthCheckController.prepareServiceLocked(ExplicitHealthCheckController.java:450)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.ExplicitHealthCheckController.getRequestedPackages(ExplicitHealthCheckController.java:268)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.ExplicitHealthCheckController.lambda$syncRequests$3(ExplicitHealthCheckController.java:153)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.ExplicitHealthCheckController.$r8$lambda$IIsfdI4E19kYetXH_5L-g69gD5U(ExplicitHealthCheckController.java:0)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.ExplicitHealthCheckController$$ExternalSyntheticLambda0.accept(R8$$SyntheticClass:0)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.ExplicitHealthCheckController.lambda$getSupportedPackages$4(ExplicitHealthCheckController.java:251)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.ExplicitHealthCheckController.$r8$lambda$mGwCwsEZmtVNkWk1gYFRO7gIRQk(ExplicitHealthCheckController.java:0)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.ExplicitHealthCheckController$$ExternalSyntheticLambda2.onResult(R8$$SyntheticClass:0)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at android.os.RemoteCallback.sendResult(RemoteCallback.java:76)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at android.os.RemoteCallback$1.sendResult(RemoteCallback.java:53)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at android.os.IRemoteCallback$Stub.onTransact(IRemoteCallback.java:85)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at android.os.Binder.execTransactInternal(Binder.java:1505)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at android.os.Binder.execTransact(Binder.java:1444)
+01-02 06:42:20.899   550  1109 E AppOps  : Bad call made by uid 1000. Package "android" does not belong to uid 10188.
+01-02 06:42:20.899   550  1109 E AppOps  : Cannot checkOperation
+01-02 06:42:20.899   550  1109 E AppOps  : java.lang.SecurityException: Specified package "android" under uid 10188 but it is not
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.appop.AppOpsService.verifyAndGetBypass(AppOpsService.java:4668)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.appop.AppOpsService.verifyAndGetBypass(AppOpsService.java:4528)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.appop.AppOpsService.verifyAndGetBypass(AppOpsService.java:4520)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.appop.AppOpsService.checkOperationUnchecked(AppOpsService.java:2859)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.appop.AppOpsService.checkOperationImpl(AppOpsService.java:2841)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.appop.AppOpsService.-$$Nest$mcheckOperationImpl(AppOpsService.java:0)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.appop.AppOpsService$CheckOpsDelegateDispatcher.$r8$lambda$p7Z0eGBUU1-Gt7vHG9S-93UhGlY(AppOpsService.java:0)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.appop.AppOpsService$CheckOpsDelegateDispatcher$$ExternalSyntheticLambda9.apply(R8$$SyntheticClass:0)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.policy.AppOpsPolicy.checkOperation(AppOpsPolicy.java:235)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.appop.AppOpsService$CheckOpsDelegateDispatcher.checkOperation(AppOpsService.java:7353)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.appop.AppOpsService.checkOperation(AppOpsService.java:2814)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at android.app.AppOpsManager.checkOpNoThrow(AppOpsManager.java:9347)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at android.app.AppOpsManager.checkOpNoThrow(AppOpsManager.java:9340)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.am.ActiveServices.shouldAllowFgsStartForegroundNoBindingCheckLocked(ActiveServices.java:8840)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.am.ActiveServices.shouldAllowFgsStartForegroundWithBindingCheckLocked(ActiveServices.java:8645)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.am.ActiveServices.setFgsRestrictionLocked(ActiveServices.java:8288)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.am.ActiveServices.setFgsRestrictionLocked(ActiveServices.java:8243)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.am.ActiveServices.bindServiceLocked(ActiveServices.java:4326)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.am.ActivityManagerService.bindServiceInstance(ActivityManagerService.java:14231)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.am.ActivityManagerService.bindServiceInstance(ActivityManagerService.java:14191)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at android.app.ContextImpl.bindServiceCommon(ContextImpl.java:2156)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at android.app.ContextImpl.bindServiceAsUser(ContextImpl.java:2069)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.ExplicitHealthCheckController.bindService(ExplicitHealthCheckController.java:345)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.ExplicitHealthCheckController.prepareServiceLocked(ExplicitHealthCheckController.java:450)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.ExplicitHealthCheckController.getRequestedPackages(ExplicitHealthCheckController.java:268)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.ExplicitHealthCheckController.lambda$syncRequests$3(ExplicitHealthCheckController.java:153)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.ExplicitHealthCheckController.$r8$lambda$IIsfdI4E19kYetXH_5L-g69gD5U(ExplicitHealthCheckController.java:0)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.ExplicitHealthCheckController$$ExternalSyntheticLambda0.accept(R8$$SyntheticClass:0)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.ExplicitHealthCheckController.lambda$getSupportedPackages$4(ExplicitHealthCheckController.java:251)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.ExplicitHealthCheckController.$r8$lambda$mGwCwsEZmtVNkWk1gYFRO7gIRQk(ExplicitHealthCheckController.java:0)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.ExplicitHealthCheckController$$ExternalSyntheticLambda2.onResult(R8$$SyntheticClass:0)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at android.os.RemoteCallback.sendResult(RemoteCallback.java:76)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at android.os.RemoteCallback$1.sendResult(RemoteCallback.java:53)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at android.os.IRemoteCallback$Stub.onTransact(IRemoteCallback.java:85)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at android.os.Binder.execTransactInternal(Binder.java:1505)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at android.os.Binder.execTransact(Binder.java:1444)
+01-02 06:42:20.899   550  1109 E AppOps  : Bad call made by uid 1000. Package "android" does not belong to uid 10188.
+01-02 06:42:20.899   550  1109 E AppOps  : Cannot checkOperation
+01-02 06:42:20.899   550  1109 E AppOps  : java.lang.SecurityException: Specified package "android" under uid 10188 but it is not
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.appop.AppOpsService.verifyAndGetBypass(AppOpsService.java:4668)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.appop.AppOpsService.verifyAndGetBypass(AppOpsService.java:4528)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.appop.AppOpsService.verifyAndGetBypass(AppOpsService.java:4520)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.appop.AppOpsService.checkOperationUnchecked(AppOpsService.java:2859)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.appop.AppOpsService.checkOperationImpl(AppOpsService.java:2841)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.appop.AppOpsService.-$$Nest$mcheckOperationImpl(AppOpsService.java:0)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.appop.AppOpsService$CheckOpsDelegateDispatcher.$r8$lambda$p7Z0eGBUU1-Gt7vHG9S-93UhGlY(AppOpsService.java:0)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.appop.AppOpsService$CheckOpsDelegateDispatcher$$ExternalSyntheticLambda9.apply(R8$$SyntheticClass:0)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.policy.AppOpsPolicy.checkOperation(AppOpsPolicy.java:235)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.appop.AppOpsService$CheckOpsDelegateDispatcher.checkOperation(AppOpsService.java:7353)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.appop.AppOpsService.checkOperation(AppOpsService.java:2814)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at android.app.AppOpsManager.checkOpNoThrow(AppOpsManager.java:9347)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at android.app.AppOpsManager.checkOpNoThrow(AppOpsManager.java:9340)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.am.ActiveServices.shouldAllowFgsStartForegroundNoBindingCheckLocked(ActiveServices.java:8843)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.am.ActiveServices.shouldAllowFgsStartForegroundWithBindingCheckLocked(ActiveServices.java:8645)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.am.ActiveServices.setFgsRestrictionLocked(ActiveServices.java:8288)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.am.ActiveServices.setFgsRestrictionLocked(ActiveServices.java:8243)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.am.ActiveServices.bindServiceLocked(ActiveServices.java:4326)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.am.ActivityManagerService.bindServiceInstance(ActivityManagerService.java:14231)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.am.ActivityManagerService.bindServiceInstance(ActivityManagerService.java:14191)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at android.app.ContextImpl.bindServiceCommon(ContextImpl.java:2156)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at android.app.ContextImpl.bindServiceAsUser(ContextImpl.java:2069)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.ExplicitHealthCheckController.bindService(ExplicitHealthCheckController.java:345)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.ExplicitHealthCheckController.prepareServiceLocked(ExplicitHealthCheckController.java:450)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.ExplicitHealthCheckController.getRequestedPackages(ExplicitHealthCheckController.java:268)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.ExplicitHealthCheckController.lambda$syncRequests$3(ExplicitHealthCheckController.java:153)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.ExplicitHealthCheckController.$r8$lambda$IIsfdI4E19kYetXH_5L-g69gD5U(ExplicitHealthCheckController.java:0)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.ExplicitHealthCheckController$$ExternalSyntheticLambda0.accept(R8$$SyntheticClass:0)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.ExplicitHealthCheckController.lambda$getSupportedPackages$4(ExplicitHealthCheckController.java:251)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.ExplicitHealthCheckController.$r8$lambda$mGwCwsEZmtVNkWk1gYFRO7gIRQk(ExplicitHealthCheckController.java:0)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at com.android.server.ExplicitHealthCheckController$$ExternalSyntheticLambda2.onResult(R8$$SyntheticClass:0)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at android.os.RemoteCallback.sendResult(RemoteCallback.java:76)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at android.os.RemoteCallback$1.sendResult(RemoteCallback.java:53)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at android.os.IRemoteCallback$Stub.onTransact(IRemoteCallback.java:85)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at android.os.Binder.execTransactInternal(Binder.java:1505)
+01-02 06:42:20.899   550  1109 E AppOps  : 	at android.os.Binder.execTransact(Binder.java:1444)
+01-02 06:42:20.899   550  1109 I ExplicitHealthCheckController: Explicit health check service is bound
+01-02 06:42:20.899   550   550 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+01-02 06:42:20.900   550   550 I ExplicitHealthCheckController: Service initialized, syncing requests
+01-02 06:42:20.900   550   550 I PackageWatchdog: Syncing health check requests for packages: {}
+01-02 06:42:20.900   550   550 D ExplicitHealthCheckController: Getting health check supported packages
+01-02 06:42:20.900   550   639 I ExplicitHealthCheckController: Explicit health check supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-02 06:42:20.900   550   639 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-02 06:42:20.900   550   639 D ExplicitHealthCheckController: Getting health check requested packages
+01-02 06:42:20.901   550   639 I ExplicitHealthCheckController: Explicit health check requested packages []
+01-02 06:42:20.901   550   639 I ExplicitHealthCheckController: No more health check requests, unbinding...
+01-02 06:42:20.902   550   639 I ExplicitHealthCheckController: Explicit health check service is unbound
+01-02 06:42:20.915  1190  4020 I PlatformConfigurator: updateFromConfigurations using legacy put method [CONTEXT service_id=204 ]
+01-02 06:42:20.988  1409  2488 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+01-02 06:42:20.990  1409  3801 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+01-02 06:42:20.991  1409  1862 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+01-02 06:42:20.992  1409  2488 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+01-02 06:42:20.993  1409  3984 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+01-02 06:42:20.993  1409  3984 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.platformconfigurator [CONTEXT service_id=340 ]
+01-02 06:42:20.994  1409  1862 I MdiSyncModule: flag handling is skipping irrelevant intent.
+01-02 06:42:20.995  1409  3801 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+01-02 06:42:20.995  1409  1862 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+01-02 06:42:20.996  1409  1862 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+01-02 06:42:20.997  1409  1862 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+01-02 06:42:20.998  1190  3823 I PTCommittedOperation: Receive new configuration for com.google.android.gms.platformconfigurator
+01-02 06:42:21.007  1190  3112 W PlatformConfigurator: Update for unknown DeviceConfig package com.google.android.gms.platformconfigurator [CONTEXT service_id=204 ]
+01-02 06:42:21.007  1190  3112 W PlatformConfigurator: daaf: No package exists for config package: com.google.android.gms.platformconfigurator
+01-02 06:42:21.007  1190  3112 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.b(:com.google.android.gms@242335041@24.23.35 (190800-646585959):233)
+01-02 06:42:21.007  1190  3112 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.a(:com.google.android.gms@242335041@24.23.35 (190800-646585959):29)
+01-02 06:42:21.007  1190  3112 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):207)
+01-02 06:42:21.007  1190  3112 W PlatformConfigurator: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):2)
+01-02 06:42:21.007  1190  3112 W PlatformConfigurator: 	at ajom.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):8)
+01-02 06:42:21.007  1190  3112 W PlatformConfigurator: 	at pkf.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):70)
+01-02 06:42:21.007  1190  3112 W PlatformConfigurator: 	at pke.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):152)
+01-02 06:42:21.007  1190  3112 W PlatformConfigurator: 	at emsz.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):21)
+01-02 06:42:21.007  1190  3112 W PlatformConfigurator: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+01-02 06:42:21.007  1190  3112 W PlatformConfigurator: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+01-02 06:42:21.007  1190  3112 W PlatformConfigurator: 	at java.lang.Thread.run(Thread.java:1012)
+01-02 06:42:21.049  1190  1200 W .gms.persistent: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/YouTube/YouTube.apk' with 1 weak references
+01-02 06:42:21.050  1190  1200 W .gms.persistent: ApkAssets: Deleting an ApkAssets object '<empty> and /product/priv-app/Velvet/Velvet.apk' with 1 weak references
+01-02 06:42:21.050  1190  1200 W .gms.persistent: ApkAssets: Deleting an ApkAssets object '<empty> and /product/priv-app/PrebuiltBugle/PrebuiltBugle.apk' with 1 weak references
+01-02 06:42:21.050  1190  1200 W .gms.persistent: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/SoundPickerPrebuilt/SoundPickerPrebuilt.apk' with 1 weak references
+01-02 06:42:21.050  1190  1200 W .gms.persistent: ApkAssets: Deleting an ApkAssets object '<empty> and /product/priv-app/ConfigUpdater/ConfigUpdater.apk' with 1 weak references
+01-02 06:42:21.050  1190  1200 W .gms.persistent: ApkAssets: Deleting an ApkAssets object '<empty> and /product/priv-app/SafetyHubPrebuilt/SafetyHubPrebuilt.apk' with 1 weak references
+01-02 06:42:21.051  1190  1200 W .gms.persistent: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/talkback/talkback.apk' with 1 weak references
+01-02 06:42:21.051  1190  1200 W .gms.persistent: ApkAssets: Deleting an ApkAssets object '/vendor/overlay/EmulatorTalkBackOverlay/EmulatorTalkBackOverlay.apk' with 1 weak references
+01-02 06:42:21.071  1190  1651 I PhenotypeResourceReader: unable to find any Phenotype resource metadata for com.google.android.devicelockcontroller
+01-02 06:42:21.094  1190  1651 I PhenotypeResourceReader: unable to find any Phenotype resource metadata for com.google.android.modulemetadata
+01-02 06:42:21.123   550  1109 D TelephonyManager: requestModemActivityInfo: Sending result to app: ModemActivityInfo{ mTimestamp=78856 mSleepTimeMs=0 mIdleTimeMs=78854 mActivityStatsTechSpecificInfo=[{mRat=UNKNOWN,mFrequencyRange=UNKNOWN,mTxTimeMs[]=[0, 0, 0, 0, 0],mRxTimeMs=0}]}
+01-02 06:42:21.130  1190  1651 I PhenotypeResourceReader: unable to find any Phenotype resource metadata for com.google.android.gsf
+01-02 06:42:21.130  1190  1651 I PhenotypeResourceReader: unable to find any Phenotype resource metadata for com.google.android.tag
+01-02 06:42:21.139   354   383 I netd    : tetherGetStats() -> {[]} <0.32ms>
+01-02 06:42:21.140  1190  1651 I PhenotypeResourceReader: unable to find any Phenotype resource metadata for com.google.android.apps.nexuslauncher
+01-02 06:42:21.150  1190  1651 I PhenotypeResourceReader: unable to find any Phenotype resource metadata for com.google.android.feedback
+01-02 06:42:21.169  1190  1651 I PhenotypeResourceReader: unable to find any Phenotype resource metadata for com.google.android.gms.supervision
+01-02 06:42:21.174  1190  1651 I PhenotypeResourceReader: unable to find any Phenotype resource metadata for com.android.settings
+01-02 06:42:21.185  1190  1651 I PhenotypeResourceReader: unable to find any Phenotype resource metadata for com.google.android.apps.wallpaper
+01-02 06:42:21.199  1190  1651 I PhenotypeResourceReader: unable to find any Phenotype resource metadata for com.android.systemui
+01-02 06:42:21.204  1409  1862 V Backup  : [CustomDownloadSchedulingIO] Received Action: com.google.android.gms.phenotype.com.google.android.gms.backup.COMMITTED
+01-02 06:42:21.204  1409  1862 V Backup  : [CustomDownloadSchedulingIO] customBackupDownloadEnableSuwTriggerWithGmsUpdateCheck flag on
+01-02 06:42:21.205  1409  1862 W Backup  : [GmsBackupSchedulerIO] Intent not supported: com.google.android.gms.phenotype.com.google.android.gms.backup.COMMITTED
+01-02 06:42:21.206  1409  3801 V Backup  : [G1ModuleInitIntentOperation] Flags updated
+01-02 06:42:21.206  1409  3801 V Backup  : [G1ModuleInitIntentOperation] Running restore operation is disabled by flag
+01-02 06:42:21.206  1409  3801 W ChimeraUtils: Module com.google.android.gms.backup_g1 missing resource null(0)
+01-02 06:42:21.210  1409  3801 W ChimeraUtils: Module com.google.android.gms.backup_g1 missing resource null(0)
+01-02 06:42:21.211  1190  4020 W PlatformConfigurator: Update for unknown DeviceConfig package com.google.android.gms.backup [CONTEXT service_id=204 ]
+01-02 06:42:21.211  1190  4020 W PlatformConfigurator: daaf: No package exists for config package: com.google.android.gms.backup
+01-02 06:42:21.211  1190  4020 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.b(:com.google.android.gms@242335041@24.23.35 (190800-646585959):233)
+01-02 06:42:21.211  1190  4020 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.a(:com.google.android.gms@242335041@24.23.35 (190800-646585959):29)
+01-02 06:42:21.211  1190  4020 W PlatformConfigurator: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):207)
+01-02 06:42:21.211  1190  4020 W PlatformConfigurator: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):2)
+01-02 06:42:21.211  1190  4020 W PlatformConfigurator: 	at ajom.onHandleIntent(:com.google.android.gms@242335041@24.23.35 (190800-646585959):8)
+01-02 06:42:21.211  1190  4020 W PlatformConfigurator: 	at pkf.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):70)
+01-02 06:42:21.211  1190  4020 W PlatformConfigurator: 	at pke.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):152)
+01-02 06:42:21.211  1190  4020 W PlatformConfigurator: 	at emsz.run(:com.google.android.gms@242335041@24.23.35 (190800-646585959):21)
+01-02 06:42:21.211  1190  4020 W PlatformConfigurator: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+01-02 06:42:21.211  1190  4020 W PlatformConfigurator: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+01-02 06:42:21.211  1190  4020 W PlatformConfigurator: 	at java.lang.Thread.run(Thread.java:1012)
+01-02 06:42:21.213  1409  3801 W ChimeraUtils: Module com.google.android.gms.backup_g1 missing resource null(0)
+01-02 06:42:21.217   550   655 I RescueParty: Starting to observe: [android], updated namespace: clipboard
+01-02 06:42:21.218   550   583 I PackageWatchdog: Syncing state, reason: observing new packages
+01-02 06:42:21.218   550   583 D PackageWatchdog: rescue-party-observer added the following packages to monitor [android]
+01-02 06:42:21.218   550   583 I PackageWatchdog: Syncing state, reason: updated observers
+01-02 06:42:21.218   550   583 I PackageWatchdog: Not pruning observers, elapsed time: 0ms
+01-02 06:42:21.218   550   583 I PackageWatchdog: Saving observer state to file
+01-02 06:42:21.220   550   550 I PackageWatchdog: Syncing health check requests for packages: {}
+01-02 06:42:21.220   550   550 I ExplicitHealthCheckController: Service not ready to get health check supported packages. Binding...
+01-02 06:42:21.223   550   550 I ExplicitHealthCheckController: Explicit health check service is bound
+01-02 06:42:21.223   550   550 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+01-02 06:42:21.223   550   550 I ExplicitHealthCheckController: Service initialized, syncing requests
+01-02 06:42:21.224   550   550 I PackageWatchdog: Syncing health check requests for packages: {}
+01-02 06:42:21.224   550   550 D ExplicitHealthCheckController: Getting health check supported packages
+01-02 06:42:21.225   550  1109 I ExplicitHealthCheckController: Explicit health check supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-02 06:42:21.225   550  1109 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-02 06:42:21.225   550  1109 D ExplicitHealthCheckController: Getting health check requested packages
+01-02 06:42:21.227   550   654 D ActivityManager: freezing 3097 com.android.shell
+01-02 06:42:21.227   550  1109 I ExplicitHealthCheckController: Explicit health check requested packages []
+01-02 06:42:21.227   550  1109 I ExplicitHealthCheckController: No more health check requests, unbinding...

@@ -1,0 +1,61 @@
+--------- beginning of main
+01-02 06:41:45.754  2735  2735 I moud.downloader: Using CollectorTypeCMC GC.
+01-02 06:41:45.755  2735  2735 W moud.downloader: Unexpected CPU variant for x86: x86_64.
+01-02 06:41:45.755  2735  2735 W moud.downloader: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, default
+01-02 06:41:45.817  2735  2735 I berberis: Initialized Berberis (aarch64), version 0.2.3
+01-02 06:41:45.929  2735  2735 E moud.downloader: Not starting debugger since process cannot load the jdwp agent.
+01-02 06:41:45.931  2735  2735 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+01-02 06:41:46.420  2735  2735 D nativeloader: Configuring clns-7 for other apk /data/app/~~IVwWFArGNwseTIuYISKWPw==/app.mahmoud.downloader-uPFWqbc444QDLuLBKUNDdw==/base.apk. target_sdk_version=33, uses_libraries=, library_path=/data/app/~~IVwWFArGNwseTIuYISKWPw==/app.mahmoud.downloader-uPFWqbc444QDLuLBKUNDdw==/lib/arm64:/data/app/~~IVwWFArGNwseTIuYISKWPw==/app.mahmoud.downloader-uPFWqbc444QDLuLBKUNDdw==/base.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand:/data/user/0/app.mahmoud.downloader
+01-02 06:41:46.437  2735  2735 V GraphicsEnvironment: Currently set values for:
+01-02 06:41:46.441  2735  2735 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+01-02 06:41:46.442  2735  2735 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+01-02 06:41:46.442  2735  2735 V GraphicsEnvironment: Global.Settings values are invalid: number of packages: 0, number of values: 0
+01-02 06:41:46.442  2735  2735 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+--------- beginning of system
+01-02 06:41:46.477  2735  2735 V ActivityThread: getPackageInfo() caused update to cached ApplicationInfo for package app.mahmoud.downloader
+01-02 06:41:46.636  2735  2735 D CompatChangeReporter: Compat change id reported: 210923482; UID 10209; state: ENABLED
+01-02 06:41:46.662  2735  2735 I WebViewFactory: Loading com.google.android.webview version 124.0.6367.219 (code 636771938)
+01-02 06:41:46.663  2735  2735 V ResourcesManager: The following library key has been added: ResourcesKey{ mHash=3664ab14 mResDir=null mSplitDirs=[] mOverlayDirs=[/product/overlay/EmulationPixel5/EmulationPixel5Overlay.apk,/product/overlay/NavigationBarModeGestural/NavigationBarModeGesturalOverlay.apk] mLibDirs=[/data/app/~~MtpkyL7f4suFG4Y8NeUiRA==/com.google.android.webview-pn-9nMrkVSbGayAmvSjkLw==/WebViewGoogle.apk,/data/app/~~auH2jP9RSNv88Mucnk8PiA==/com.google.android.trichromelibrary_636771938-BHNpLmq3KHYaMd5ez4ALVQ==/TrichromeLibrary.apk,/system_ext/framework/androidx.window.extensions.jar] mDisplayId=0 mOverrideConfig=v35 mCompatInfo={440dpi always-compat} mLoaders=[]}
+01-02 06:41:46.672  2735  2735 W ziparchive: Unable to open '/data/app/~~auH2jP9RSNv88Mucnk8PiA==/com.google.android.trichromelibrary_636771938-BHNpLmq3KHYaMd5ez4ALVQ==/TrichromeLibrary.dm': No such file or directory
+01-02 06:41:46.673  2735  2735 W ziparchive: Unable to open '/data/app/~~auH2jP9RSNv88Mucnk8PiA==/com.google.android.trichromelibrary_636771938-BHNpLmq3KHYaMd5ez4ALVQ==/TrichromeLibrary.dm': No such file or directory
+01-02 06:41:46.673  2735  2735 W moud.downloader: Entry not found
+01-02 06:41:46.673  2735  2735 D nativeloader: Configuring clns-8 for other apk /data/app/~~auH2jP9RSNv88Mucnk8PiA==/com.google.android.trichromelibrary_636771938-BHNpLmq3KHYaMd5ez4ALVQ==/TrichromeLibrary.apk. target_sdk_version=34, uses_libraries=ALL, library_path=/data/app/~~MtpkyL7f4suFG4Y8NeUiRA==/com.google.android.webview-pn-9nMrkVSbGayAmvSjkLw==/lib/x86_64:/data/app/~~MtpkyL7f4suFG4Y8NeUiRA==/com.google.android.webview-pn-9nMrkVSbGayAmvSjkLw==/WebViewGoogle.apk!/lib/x86_64:/data/app/~~auH2jP9RSNv88Mucnk8PiA==/com.google.android.trichromelibrary_636771938-BHNpLmq3KHYaMd5ez4ALVQ==/TrichromeLibrary.apk!/lib/x86_64, permitted_path=/data:/mnt/expand
+01-02 06:41:46.674  2735  2735 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
+01-02 06:41:46.676  2735  2735 D nativeloader: Configuring clns-9 for other apk /data/app/~~MtpkyL7f4suFG4Y8NeUiRA==/com.google.android.webview-pn-9nMrkVSbGayAmvSjkLw==/WebViewGoogle.apk. target_sdk_version=34, uses_libraries=, library_path=/data/app/~~MtpkyL7f4suFG4Y8NeUiRA==/com.google.android.webview-pn-9nMrkVSbGayAmvSjkLw==/lib/x86_64:/data/app/~~MtpkyL7f4suFG4Y8NeUiRA==/com.google.android.webview-pn-9nMrkVSbGayAmvSjkLw==/WebViewGoogle.apk!/lib/x86_64:/data/app/~~auH2jP9RSNv88Mucnk8PiA==/com.google.android.trichromelibrary_636771938-BHNpLmq3KHYaMd5ez4ALVQ==/TrichromeLibrary.apk!/lib/x86_64, permitted_path=/data:/mnt/expand
+01-02 06:41:46.718  2735  2735 I cr_WVCFactoryProvider: Loaded version=124.0.6367.219 minSdkVersion=29 isBundle=false multiprocess=true packageId=2
+01-02 06:41:46.732  2735  2735 D nativeloader: Load /data/app/~~auH2jP9RSNv88Mucnk8PiA==/com.google.android.trichromelibrary_636771938-BHNpLmq3KHYaMd5ez4ALVQ==/TrichromeLibrary.apk!/lib/x86_64/libmonochrome_64.so using ns clns-9 from class loader (caller=/data/app/~~MtpkyL7f4suFG4Y8NeUiRA==/com.google.android.webview-pn-9nMrkVSbGayAmvSjkLw==/WebViewGoogle.apk): ok
+01-02 06:41:46.737  2735  2735 D nativeloader: Load /system/lib64/libwebviewchromium_plat_support.so using ns clns-9 from class loader (caller=/data/app/~~MtpkyL7f4suFG4Y8NeUiRA==/com.google.android.webview-pn-9nMrkVSbGayAmvSjkLw==/WebViewGoogle.apk): ok
+01-02 06:41:46.745  2735  2799 I chromium: [0102/064146.745086:INFO:variations_seed_loader.cc(66)] Failed to open file for reading.: No such file or directory (2)
+01-02 06:41:46.745  2735  2799 I cr_VariationsUtils: Failed reading seed file "/data/user/0/app.mahmoud.downloader/app_webview/variations_seed_new"
+01-02 06:41:46.746  2735  2799 I chromium: [0102/064146.745987:INFO:variations_seed_loader.cc(66)] Failed to open file for reading.: No such file or directory (2)
+01-02 06:41:46.746  2735  2799 I cr_VariationsUtils: Failed reading seed file "/data/user/0/app.mahmoud.downloader/app_webview/variations_seed"
+01-02 06:41:46.746  2735  2799 I cr_VariationsUtils: Requesting new seed from IVariationsSeedServer
+01-02 06:41:46.748  2735  2735 I cr_LibraryLoader: Successfully loaded native library
+01-02 06:41:46.751  2735  2735 I cr_CachingUmaRecorder: Flushed 6 samples from 6 histograms, 0 samples were dropped.
+01-02 06:41:46.754  2735  2735 I cr_CombinedPProvider: #registerProvider() provider:WV.V7@651f899 isPolicyCacheEnabled:false policyProvidersSize:0
+01-02 06:41:46.900  2735  2735 I cr_PolicyProvider: #setManagerAndSource() 0
+01-02 06:41:46.951  2735  2735 I cr_CombinedPProvider: #linkNativeInternal() 1
+01-02 06:41:46.951  2735  2735 D CompatChangeReporter: Compat change id reported: 183155436; UID 10209; state: ENABLED
+01-02 06:41:46.952  2735  2735 I cr_AppResProvider: #getApplicationRestrictionsFromUserManager() Bundle[EMPTY_PARCEL]
+01-02 06:41:46.952  2735  2735 I cr_PolicyProvider: #notifySettingsAvailable() 0
+01-02 06:41:46.952  2735  2735 I cr_CombinedPProvider: #onSettingsAvailable() 0
+01-02 06:41:46.952  2735  2735 I cr_CombinedPProvider: #flushPolicies()
+01-02 06:41:47.766  2735  2898 E chromium: [ERROR:simple_file_enumerator.cc(21)] opendir /data/user/0/app.mahmoud.downloader/cache/WebView/Default/HTTP Cache/Code Cache/js: No such file or directory (2)
+01-02 06:41:47.766  2735  2898 E chromium: [ERROR:simple_index_file.cc(614)] Could not reconstruct index from disk
+01-02 06:41:47.767  2735  2898 E chromium: [ERROR:simple_file_enumerator.cc(21)] opendir /data/user/0/app.mahmoud.downloader/cache/WebView/Default/HTTP Cache/Code Cache/wasm: No such file or directory (2)
+01-02 06:41:47.767  2735  2898 E chromium: [ERROR:simple_index_file.cc(614)] Could not reconstruct index from disk
+01-02 06:41:47.921  2735  2735 D CompatChangeReporter: Compat change id reported: 214741472; UID 10209; state: ENABLED
+01-02 06:41:48.576  2735  2735 W HWUI    : Unknown dataspace 0
+01-02 06:41:48.667  2735  2735 D CompatChangeReporter: Compat change id reported: 193247900; UID 10209; state: ENABLED
+01-02 06:41:48.670  2735  2735 D AutofillManager: view not autofillable - not passing ime action check
+01-02 06:41:48.728  2735  2769 I EGL_emulation: Opening libGLESv1_CM_emulation.so
+01-02 06:41:48.728  2735  2769 I EGL_emulation: Opening libGLESv2_emulation.so
+01-02 06:41:48.752  2735  2769 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+01-02 06:41:48.793  2735  2769 I Gralloc4: mapper 4.x is not supported
+01-02 06:41:49.362  2735  2735 I Choreographer: Skipped 41 frames!  The application may be doing too much work on its main thread.
+01-02 06:41:49.400  2735  2749 I HWUI    : Davey! duration=831ms; Flags=1, FrameTimelineVsyncId=5026, IntendedVsync=46278270514, Vsync=46394937176, InputEventId=0, HandleInputStart=46398010440, AnimationStart=46398011188, PerformTraversalsStart=46398060415, DrawStart=46563613608, FrameDeadline=46294937180, FrameInterval=46397871496, FrameStartTime=16666666, SyncQueued=46565590641, SyncStart=46567471347, IssueDrawCommandsStart=46569389861, SwapBuffers=46956893546, FrameCompleted=47111737049, DequeueBufferDuration=2788, QueueBufferDuration=182546, GpuCompleted=47111737049, SwapBuffersCompleted=47090328560, DisplayPresentTime=0, CommandSubmissionCompleted=46956893546, 
+01-02 06:41:49.936  2735  2783 D TrafficStats: tagSocket(90) with statsTag=0xffffffff, statsUid=-1
+01-02 06:41:50.010  2735  2783 D TrafficStats: tagSocket(192) with statsTag=0xffffffff, statsUid=-1
+01-02 06:41:50.086  2735  2783 D TrafficStats: tagSocket(199) with statsTag=0xffffffff, statsUid=-1
+01-02 06:41:50.401  2735  2769 D EGL_emulation: app_time_stats: avg=135.77ms min=33.22ms max=587.20ms count=7
+01-02 06:42:04.472  2735  2746 W moud.downloader: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~MtpkyL7f4suFG4Y8NeUiRA==/com.google.android.webview-pn-9nMrkVSbGayAmvSjkLw==/WebViewGoogle.apk' with 2 weak references
