@@ -1,0 +1,100 @@
+## files under the app data dir (depth 3)
+/data/data/com.abobasha.store/cache/WebView/font_unique_name_table.pb
+/data/data/com.abobasha.store/shared_prefs/WebViewChromiumPrefs.xml
+/data/data/com.abobasha.store/shared_prefs/AwOriginVisitLoggerPrefs.xml
+/data/data/com.abobasha.store/app_webview/webview_data.lock
+/data/data/com.abobasha.store/app_webview/variations_seed_new
+/data/data/com.abobasha.store/app_webview/variations_stamp
+/data/data/com.abobasha.store/app_webview/pref_store
+/data/data/com.abobasha.store/app_webview/Default/Web Data
+/data/data/com.abobasha.store/app_webview/Default/Web Data-journal
+/data/data/com.abobasha.store/app_webview/BrowserMetrics-spare.pma
+/data/data/com.abobasha.store/databases/abobasha-state.db
+/data/data/com.abobasha.store/databases/abobasha-state.db-journal
+## page image count (p*.webp)
+0
+## du + ls of files dir
+## shared_prefs (the app stores lastResult here)
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <long name="sites_visited_weekly_time" value="1798871780529" />
+    <string name="origins_visited_date">1/2/27</string>
+    <set name="sites_visited_weekly_set">
+        <string>1573170231</string>
+    </set>
+    <set name="origins_visited_set">
+        <string>3656467447</string>
+    </set>
+</map>
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <int name="lastVersionCodeUsed" value="567263637" />
+</map>
+## full tree with sizes (depth 2)
+/data/data/com.abobasha.store:
+total 48
+drwxrwx--x 2 u0_a192 u0_a192       4096 2027-01-02 06:36 app_textures
+drwx------ 3 u0_a192 u0_a192       4096 2027-01-02 06:36 app_webview
+drwxrws--x 4 u0_a192 u0_a192_cache 4096 2027-01-02 06:36 cache
+drwxrws--x 2 u0_a192 u0_a192_cache 4096 2027-01-02 06:36 code_cache
+drwxrwx--x 2 u0_a192 u0_a192       4096 2027-01-02 06:36 databases
+drwxrwx--x 2 u0_a192 u0_a192       4096 2027-01-02 06:36 shared_prefs
+
+/data/data/com.abobasha.store/app_textures:
+total 0
+
+/data/data/com.abobasha.store/app_webview:
+total 4132
+-rw------- 1 u0_a192 u0_a192 4194304 2027-01-02 06:36 BrowserMetrics-spare.pma
+drwx------ 5 u0_a192 u0_a192    4096 2027-01-02 06:36 Default
+-rw------- 1 u0_a192 u0_a192     187 2027-01-02 06:36 pref_store
+-rwx------ 1 u0_a192 u0_a192       0 2027-01-02 06:36 variations_seed_new
+-rw------- 1 u0_a192 u0_a192       0 2027-01-02 06:36 variations_stamp
+-rw------- 1 u0_a192 u0_a192      24 2027-01-02 06:36 webview_data.lock
+
+/data/data/com.abobasha.store/app_webview/Default:
+total 120
+drwx------ 3 u0_a192 u0_a192  4096 2027-01-02 06:36 Local Storage
+drwx------ 2 u0_a192 u0_a192  4096 2027-01-02 06:36 Session Storage
+-rw------- 1 u0_a192 u0_a192 90112 2027-01-02 06:36 Web Data
+-rw------- 1 u0_a192 u0_a192     0 2027-01-02 06:36 Web Data-journal
+drwx------ 3 u0_a192 u0_a192  4096 2027-01-02 06:36 blob_storage
+
+/data/data/com.abobasha.store/app_webview/Default/Local Storage:
+total 8
+drwx------ 2 u0_a192 u0_a192 4096 2027-01-02 06:36 leveldb
+
+/data/data/com.abobasha.store/app_webview/Default/Local Storage/leveldb:
+total 36
+-rw------- 1 u0_a192 u0_a192 225 2027-01-02 06:36 000003.log
+-rw------- 1 u0_a192 u0_a192  16 2027-01-02 06:36 CURRENT
+-rw------- 1 u0_a192 u0_a192   0 2027-01-02 06:36 LOCK
+-rw------- 1 u0_a192 u0_a192 271 2027-01-02 06:36 LOG
+-rw------- 1 u0_a192 u0_a192  41 2027-01-02 06:36 MANIFEST-000001
+
+/data/data/com.abobasha.store/app_webview/Default/Session Storage:
+total 36
+-rw------- 1 u0_a192 u0_a192 154 2027-01-02 06:36 000003.log
+-rw------- 1 u0_a192 u0_a192  16 2027-01-02 06:36 CURRENT
+-rw------- 1 u0_a192 u0_a192   0 2027-01-02 06:36 LOCK
+-rw------- 1 u0_a192 u0_a192 259 2027-01-02 06:36 LOG
+-rw------- 1 u0_a192 u0_a192  41 2027-01-02 06:36 MANIFEST-000001
+
+/data/data/com.abobasha.store/app_webview/Default/blob_storage:
+total 8
+drwx------ 2 u0_a192 u0_a192 4096 2027-01-02 06:36 efea24c0-f494-46bd-9bfb-2e396b2db2ba
+
+/data/data/com.abobasha.store/app_webview/Default/blob_storage/efea24c0-f494-46bd-9bfb-2e396b2db2ba:
+total 0
+
+/data/data/com.abobasha.store/cache:
+total 16
+drwx--S--- 6 u0_a192 u0_a192_cache 4096 2027-01-02 06:36 WebView
+drwx--S--- 3 u0_a192 u0_a192_cache 4096 2027-01-02 06:36 oat_primary
+## cache/pack listing (the staging copies) + sizes
+## sha256 of every file in cache/pack
+## expected part size from the apk: 22895036 bytes each
+## sha256 of anything the app wrote (.bin/.pack/.zip, depth 1-2)
+installed apk: /data/app/~~fMr-oBaNA-izacbN7saMPQ==/com.abobasha.store-ZJV52BWVGGPAFEDb2Qc-MQ==/base.apk
+no assets/pack/part1.bin inside the installed APK
+/tmp/apkx
